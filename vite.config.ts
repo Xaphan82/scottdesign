@@ -1,7 +1,9 @@
 import react from '@vitejs/plugin-react'
 import { mkdir, readFile, writeFile } from 'node:fs/promises'
 import path from 'node:path'
-import { defineConfig, type Plugin } from 'vite'
+import type { Plugin } from 'vite'
+// vitest/config's defineConfig is Vite's, plus the `test` settings below.
+import { defineConfig } from 'vitest/config'
 import { allPageMeta, homePageMeta, SITE_URL, type PageMeta } from './src/content/pageMeta.ts'
 
 /*
@@ -83,4 +85,10 @@ function linkPreviews(): Plugin {
 // https://vite.dev/config/
 export default defineConfig({
   plugins: [react(), linkPreviews()],
+  // Tests (npm test). They run in jsdom, a simulated browser, so pages can be drawn and clicked.
+  test: {
+    environment: 'jsdom',
+    include: ['src/**/*.test.{ts,tsx}'],
+    setupFiles: ['./src/test/setup.ts'],
+  },
 })

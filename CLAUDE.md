@@ -32,6 +32,9 @@ The design files contain markup that exists only for the design canvas. Translat
 - Vite + React + TypeScript (the repo was created from the `react-ts` template), strict TS.
 - `react-router-dom` for routes. No other UI or CSS libraries.
 - Plain CSS: global tokens and base styles in `src/index.css`, one CSS file per component next to it.
+- Tests: Vitest, React Testing Library and jsdom (dev only). Component tests sit next to the component
+  (`SiteHeader.test.tsx`); site-wide checks (links, images, content, build output) are in `src/site-tests/`;
+  shared helpers in `src/test/`. GitHub Actions (`.github/workflows/ci.yml`) runs lint, build and tests on every push.
 - Fonts: Inter Tight (400, 500, 600) and JetBrains Mono (400, 500). Self-host with `@fontsource/inter-tight`
   and `@fontsource/jetbrains-mono` (no third-party requests).
 - Deploy: a Cloudflare **Worker with static assets** (not Pages), connected to this GitHub repo through Workers Builds
@@ -120,7 +123,7 @@ Layout
 - Tap targets ≥ 44px on mobile. Visible focus styles. Color contrast AA (white on #C2410C passes).
 - `width`/`height` on images to avoid layout shift; `loading="lazy"` below the fold.
 - Lighthouse: aim for 95+ in Performance, Accessibility, Best Practices, SEO.
-- `npm run build` and `npm run lint` must pass before every commit.
+- `npm run build`, `npm run lint` and `npm test` must pass before every commit.
 
 ## How to work with Scott
 

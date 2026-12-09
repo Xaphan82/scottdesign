@@ -1,0 +1,22 @@
+# Checks every push and pull request: lint, build, then the tests (npm test).
+# Results show as a ✓ or ✗ next to each commit on GitHub, under the Actions tab.
+name: Checks
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm run lint
+      - run: npm run build
+      - run: npm test
