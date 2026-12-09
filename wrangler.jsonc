@@ -1,0 +1,10 @@
+{
+  // Must match the Worker's name in the Cloudflare dashboard
+  "name": "scottdesign",
+  "compatibility_date": "2026-12-08",
+  "assets": {
+    "directory": "./dist",
+    // Serve index.html for any path that isn't a file, so /work/... links work
+    "not_found_handling": "single-page-application"
+  }
+}
