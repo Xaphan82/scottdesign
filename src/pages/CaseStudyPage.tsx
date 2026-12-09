@@ -2,6 +2,7 @@ import { useParams } from 'react-router-dom'
 import { CaseStudyLayout } from '../components/case-study/CaseStudyLayout'
 import type { CaseStudy } from '../content/caseStudyTypes'
 import { caseStudies } from '../content/case-studies'
+import { caseStudyMeta } from '../content/pageMeta'
 import { getProject, type Project } from '../content/projects'
 import { usePageMeta } from '../hooks/usePageMeta'
 import { NotFoundPage } from './NotFoundPage'
@@ -22,6 +23,7 @@ export function CaseStudyPage() {
 
 // A separate component so usePageMeta is never called conditionally (a React rule for hooks).
 function CaseStudyContent({ project, study }: { project: Project; study: CaseStudy }) {
-  usePageMeta(`${project.name} case study · Scott Andersen`, project.card.headline)
+  const meta = caseStudyMeta(project)
+  usePageMeta(meta.title, meta.description)
   return <CaseStudyLayout project={project} study={study} />
 }

@@ -5,7 +5,8 @@ import { HowIWork } from '../components/home/HowIWork'
 import { MoreProjects } from '../components/home/MoreProjects'
 import { ProjectCard } from '../components/home/ProjectCard'
 import { SectionHeading } from '../components/SectionHeading'
-import { homeMeta, selectedWork } from '../content/home'
+import { selectedWork } from '../content/home'
+import { homePageMeta } from '../content/pageMeta'
 import { projects } from '../content/projects'
 import { anchors } from '../content/site'
 import { usePageMeta } from '../hooks/usePageMeta'
@@ -13,7 +14,7 @@ import './HomePage.css'
 
 /** The home page: designs 01-home-desktop and 02-home-mobile. */
 export function HomePage() {
-  usePageMeta(homeMeta.title, homeMeta.description)
+  usePageMeta(homePageMeta.title, homePageMeta.description)
 
   // Which project's Quick look panel is open (its slug), or null when none is.
   // Keeping this here, above the cards, is what makes "only one open at a time" work:
