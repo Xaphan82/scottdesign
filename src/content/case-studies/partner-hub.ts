@@ -1,0 +1,364 @@
+/*
+ * Partner Hub case study. Copied verbatim from 08-partner-hub-desktop and 09-partner-hub-mobile,
+ * except the starting SUS score: 57 here (the designs say 58), as Scott asked on Dec 9, 2026.
+ */
+import type { CaseStudy } from '../caseStudyTypes'
+import type { ImageInfo } from '../projects'
+
+function image(file: string, alt: string, width: number, height: number): ImageInfo {
+  return { src: `/images/partner-hub/${file}`, alt, width, height }
+}
+
+export const partnerHub: CaseStudy = {
+  slug: 'partner-hub',
+  title: 'Rebuilt Starbucks’ intranet around top tasks, while moving it to a new platform in 8 months.',
+  intro:
+    'Partner Hub is where 90,000+ North American partners find store tools, pay, benefits and company news. It had to move to SharePoint Online before the old site lost support. I led UX strategy to turn that move into a ground-up redesign.',
+  heroFigures: [
+    {
+      image: image(
+        'home-morning-afternoon-evening.jpg',
+        'The redesigned Partner Hub home screen in its morning, afternoon and evening states, each greeting the partner and showing top-task links and alerts',
+        2910,
+        1314,
+      ),
+      caption: 'The new home screen greets partners and adapts through the day',
+      width: 1120,
+      grow: true,
+    },
+  ],
+  atAGlance: [
+    { label: 'Role', value: 'Lead UX: strategy, information architecture, interaction design, usability' },
+    { label: 'Team', value: 'Product manager, visual designer, UX researcher, development team' },
+    { label: 'Timeline', value: 'About 8 months, 2024' },
+    { label: 'Platform', value: 'On-premise SharePoint to SharePoint Online' },
+  ],
+  stats: [
+    { value: '57 → 76', label: 'SUS score, D+ to B' },
+    { value: '+48%', label: 'Partner approval of the site' },
+    { value: '~10', label: 'Content teams moved to new templates' },
+  ],
+  inShort: [
+    {
+      lead: 'Problem.',
+      text: '73% of partners said it was hard to find what they needed, and the site had to move platforms on a fixed deadline.',
+    },
+    {
+      lead: 'Approach.',
+      text: 'A sitemap rebuilt around top tasks and tested with store leaders, a task-first home screen, and templates every content team could use.',
+    },
+    {
+      lead: 'Result.',
+      text: 'Usability rose from below to above the industry average, and partner approval rose 48%.',
+    },
+  ],
+  sections: [
+    {
+      id: 'problem',
+      navLabel: 'Problem',
+      label: '// the problem',
+      title: 'A platform move with a deadline, and a site partners couldn’t navigate',
+      blocks: [
+        {
+          type: 'paragraphs',
+          paragraphs: [
+            'The on-premise SharePoint site was losing support, so Partner Hub had to move to SharePoint Online. That was the initial goal. The opportunity was to fix the site’s biggest usability problems and make it feel like Starbucks while we moved it.',
+          ],
+        },
+        {
+          type: 'stats',
+          stats: [
+            { value: '73%', label: 'Found it hard to find what they needed' },
+            { value: '42%', label: 'Weren’t satisfied with Partner Hub' },
+          ],
+        },
+        {
+          type: 'paragraphs',
+          paragraphs: [
+            'The Health Tracker Survey pointed to four problems: ineffective search, content for top tasks that was hard to find, inconsistent content formats, and a site that didn’t feel like Starbucks.',
+          ],
+        },
+        {
+          type: 'figures',
+          layout: 'stack',
+          figures: [
+            {
+              image: image(
+                'old-home.jpg',
+                'The old Partner Hub home page: five columns of store links, news tiles, quick links and discussion threads',
+                1709,
+                739,
+              ),
+              caption: 'Before: disparate links, buried content, no focus on who was using it',
+              width: 856,
+            },
+            {
+              image: image(
+                'old-mega-menu.jpg',
+                'The old Benefits mega menu, with more than 35 links across six groups',
+                1546,
+                747,
+              ),
+              caption: 'Before: mega menus that made content hard to discover',
+              width: 775,
+            },
+          ],
+        },
+      ],
+    },
+    {
+      id: 'moving-pieces',
+      navLabel: 'Moving pieces',
+      label: '// moving pieces',
+      title: 'Many teams, one deadline',
+      blocks: [
+        {
+          type: 'paragraphs',
+          paragraphs: [
+            'The move touched every team that published on Partner Hub or kept it running. Each had different needs, and all of them had to land at the same time.',
+          ],
+        },
+        {
+          type: 'numberedList',
+          items: [
+            {
+              title: 'Content teams',
+              text: 'About 10 teams, each making content their own way. I interviewed them to learn what their pages needed.',
+            },
+            {
+              title: 'SharePoint development team',
+              text: 'Built the new site and automated moving old pages into the new templates.',
+            },
+            {
+              title: 'SharePoint IT',
+              text: 'Ran the platform and set its limits, including how far pages could be customized.',
+            },
+            {
+              title: 'Starbucks Operations',
+              text: 'A key stakeholder for the store content coffeehouse leaders use every day.',
+            },
+            {
+              title: 'Partners',
+              text: '90,000+ people across North America who couldn’t lose access to their tools during the move.',
+            },
+          ],
+        },
+      ],
+    },
+    {
+      id: 'research',
+      navLabel: 'Research',
+      label: '// research',
+      title: 'A sitemap rebuilt from the ground up around top tasks',
+      blocks: [
+        {
+          type: 'paragraphs',
+          paragraphs: [
+            'Instead of moving the old structure as-is, I rebuilt the sitemap around what partners actually use the site for. I planned the research and reviewed the findings together with our UX researcher, and each round changed the map.',
+            'We focused the MVP on coffeehouse leaders, our largest and most frequent users, with support partners as the secondary persona.',
+          ],
+        },
+        {
+          type: 'steps',
+          items: [
+            { title: 'Usage data', text: 'Partner Snapshot: what partners actually opened, before we started' },
+            { title: 'Interviews and surveys', text: 'With our UX researcher, to rank top tasks and pain points' },
+            { title: 'Task-first sitemap', text: 'I rebuilt the map around the top tasks partners came for' },
+            {
+              title: 'Tree testing',
+              text: 'Store managers and shift supervisors found tasks in the new structure',
+            },
+            { title: 'Iterate', text: 'Findings fed new versions of the sitemap' },
+          ],
+        },
+        {
+          type: 'figures',
+          spacing: 'large',
+          figures: [
+            {
+              image: image(
+                'sitemap.jpg',
+                'The full sticky-note sitemap: top-level sections branching from the home page, with color-coded pages beneath each',
+                3030,
+                873,
+              ),
+              caption: 'My sitemap, rebuilt around partners’ top tasks',
+              width: 1120,
+              grow: true,
+            },
+          ],
+        },
+      ],
+    },
+    {
+      id: 'decisions',
+      navLabel: 'Decisions',
+      label: '// key decisions',
+      title: 'Designed for the tasks partners come for',
+      blocks: [
+        {
+          type: 'decisions',
+          items: [
+            {
+              title: 'Put top tasks one tap from the home screen',
+              paragraphs: [
+                'The home screen leads with links to the tools coffeehouse leaders use most, then the top alert with a way to see more, then stories that affect their coffeehouse. On a phone, the same tasks stack first.',
+              ],
+              figures: [
+                {
+                  image: image(
+                    'home-phone.jpg',
+                    'The new home screen on a phone, with top-task links stacked first, then alerts and stories',
+                    430,
+                    1480,
+                  ),
+                  width: 217,
+                  cropHeight: 740,
+                },
+                {
+                  image: image(
+                    'home-desktop.jpg',
+                    'The new home screen on desktop, with a grid of top-task links, the top alert and stories',
+                    1070,
+                    1480,
+                  ),
+                  width: 537,
+                  cropHeight: 740,
+                },
+              ],
+              caption: 'Top tasks, then alerts, then stories',
+            },
+            {
+              title: 'Replace mega menus with focused navigation and quick links',
+              paragraphs: [
+                'Five top-level sections replaced the old mega menus. Each opens a short list of areas next to contextual quick links to that section’s most-used tools, so a store leader can get to Cash Management or My Daily from anywhere.',
+              ],
+              figures: [
+                {
+                  image: image(
+                    'navigation.jpg',
+                    'The new Store navigation: five areas such as Coffee and Beverage and Ops Excellence, with quick links to tools like Cash Management and Decision Center',
+                    2108,
+                    1129,
+                  ),
+                  width: '88%',
+                },
+              ],
+              caption: 'Focused navigation with contextual quick links',
+            },
+            {
+              title: 'Give every content team templates that work within SharePoint’s limits',
+              paragraphs: [
+                'SharePoint Online couldn’t produce highly customized pages, and about 10 teams each made content differently. I designed a standard and an advanced template that worked for most content, on every screen size. Engineering automated moving old pages into them.',
+                'I taught teams to build effective pages with the templates through documentation and live sessions, and they went on to build the pages they needed without custom development.',
+              ],
+              figures: [
+                {
+                  image: image(
+                    'page-templates.jpg',
+                    'The standard and advanced page templates, each shown on phone and desktop',
+                    2700,
+                    1493,
+                  ),
+                  width: 1120,
+                  grow: true,
+                },
+              ],
+              caption: 'Standard template (left) and advanced template (right)',
+            },
+          ],
+        },
+      ],
+    },
+    {
+      id: 'outcome',
+      navLabel: 'Outcome',
+      label: '// the outcome',
+      title: 'From below average to above it',
+      blocks: [
+        {
+          type: 'paragraphs',
+          paragraphs: [
+            'The UX benchmarking study measured Partner Hub before the redesign and again after launch. The System Usability Scale (SUS) score rose 32%, passing the industry average of 68. Many top tasks reached a 100% completion rate.',
+          ],
+        },
+        {
+          type: 'scoreChart',
+          description:
+            'SUS score rose from 57, grade D plus, in September 2023 to 76, grade B, in April 2024. Industry average is 68.',
+          from: { value: 57, label: 'Sept 2023 · D+' },
+          to: { value: 76, label: 'Apr 2024 · B' },
+          reference: { value: 68, label: 'Industry avg 68' },
+        },
+        {
+          type: 'stats',
+          spacing: 'large',
+          stats: [
+            { value: '+32%', label: 'SUS score' },
+            { value: '5.6 → 8.3', label: '“How much do you like Partner Hub?” out of 10' },
+          ],
+        },
+        {
+          type: 'ratings',
+          title: 'SUS question highlights, average rating out of 10',
+          rows: [
+            { label: 'Easy to learn', before: 5.8, after: 7.8 },
+            { label: 'Confident using it', before: 5.6, after: 7.6 },
+            { label: 'Not cumbersome to use', before: 5.3, after: 7.5 },
+            { label: 'Consistent', before: 5.1, after: 7.2 },
+          ],
+          legend: { before: 'Old Partner Hub', after: 'New Partner Hub' },
+        },
+        {
+          type: 'quotes',
+          featured: {
+            text: '“I like quick buttons to find things easier, I like the way info is organized much better… I think it’s miles above what it used to be.”',
+            attribution: '— Store manager',
+          },
+          others: [
+            { text: '“Content is so easy to find, there is no guesswork.”', attribution: '— Partner' },
+            { text: '“Easy to navigate to as my task is very front and center.”', attribution: '— Partner' },
+            { text: '“It’s much more functional than the old Partner Hub.”', attribution: '— Partner' },
+          ],
+        },
+      ],
+    },
+    {
+      // Not in "Jump to" in the design, so it has no navLabel.
+      id: 'next',
+      label: '// what came next',
+      title: 'Search came next',
+      blocks: [
+        {
+          type: 'paragraphs',
+          paragraphs: [
+            'Search was one of the four problems partners named. The team replaced SharePoint’s default search with Elastic, a third-party search engine that met partners’ needs better.',
+            'Based on research with partners, I created a roadmap to make top tasks easier to find through search and to add AI-generated answers to search results.',
+          ],
+        },
+      ],
+    },
+    {
+      id: 'learned',
+      navLabel: 'What I learned',
+      label: '// what I learned',
+      title: 'Two things I’d do again',
+      blocks: [
+        {
+          type: 'numberedList',
+          titleWidth: 300,
+          items: [
+            {
+              title: 'Keep the MVP focused',
+              text: 'There’s no guarantee the budget continues after launch, so the first release has to fix the problems that matter most.',
+            },
+            {
+              title: 'Talk feasibility early and often',
+              text: 'Early conversations with the SharePoint development and IT teams about what the platform could do saved headaches later.',
+            },
+          ],
+        },
+      ],
+    },
+  ],
+}

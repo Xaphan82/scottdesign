@@ -5,6 +5,17 @@
   gap: 24px;
 }
 
+/* One figure above the other, each image at its own width. */
+.figure-row--stack {
+  flex-direction: column;
+  flex-wrap: nowrap;
+  gap: 32px;
+}
+
+.figure-row--stack .figure-row__figure {
+  align-self: stretch;
+}
+
 .figure-row__figure {
   margin: 0;
   /* Lets a figure shrink below its image's natural width. */
@@ -21,7 +32,66 @@
   border-radius: var(--radius);
 }
 
+/* Wide screens: show only the top of a tall screenshot (the height comes from the content file). */
+.figure-row__image--cropped {
+  height: var(--crop-height);
+  object-fit: cover;
+  object-position: top;
+}
+
 .figure-row__caption {
   margin-top: 16px;
   color: var(--text-3);
+}
+
+/* A short title with a sentence under it, instead of a mono caption. */
+.figure-row__titled-caption {
+  margin-top: 16px;
+}
+
+.figure-row__title {
+  display: block;
+  font-size: 17px;
+  font-weight: 500;
+  margin-bottom: 4px;
+}
+
+.figure-row__text {
+  display: block;
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--text-2);
+}
+
+/* The symbol between two figures, e.g. ⇄. */
+.figure-row__separator {
+  flex: 0 0 auto;
+  align-self: center;
+  font-size: 28px;
+  line-height: 1;
+  color: var(--accent);
+}
+
+.figure-row__separator-narrow {
+  display: none;
+}
+
+@media (max-width: 767px) {
+  .figure-row__image--cropped {
+    height: auto;
+  }
+
+  /* The figures stack here, so the symbol gets a line of its own and points down. */
+  .figure-row__separator {
+    flex-basis: 100%;
+    font-size: 22px;
+  }
+
+  .figure-row__separator-wide {
+    display: none;
+  }
+
+  .figure-row__separator-narrow {
+    display: inline;
+  }
 }

@@ -21,6 +21,36 @@
   color: var(--text-3);
 }
 
+/* ---------- Stats inside a section ---------- */
+.block-stats--normal {
+  margin: 64px 0;
+}
+
+.block-stats--large {
+  margin-top: 72px;
+}
+
+/* ---------- Text beside one figure ---------- */
+.text-with-figure {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 48px 64px;
+}
+
+.text-with-figure__text {
+  flex: 1 1 420px;
+  max-width: 640px;
+}
+
+.text-with-figure__text .body-text:last-child {
+  margin-bottom: 0;
+}
+
+.text-with-figure__figure {
+  flex: 0 0 260px;
+}
+
 /* ---------- Numbered list with rules ---------- */
 .numbered-list {
   list-style: none;
@@ -131,6 +161,11 @@
   margin-top: 40px;
 }
 
+.decision__caption {
+  margin: 16px 0 0;
+  color: var(--text-3);
+}
+
 /* ---------- Outcome: text beside a very large stat ---------- */
 .outcome {
   display: flex;
@@ -138,6 +173,10 @@
   align-items: flex-end;
   gap: 48px 96px;
   margin-top: 56px;
+}
+
+.outcome--tight {
+  margin-top: 48px;
 }
 
 .outcome__text {
@@ -167,10 +206,66 @@
   color: var(--text-3);
 }
 
+/* ---------- Quotes ---------- */
+.quotes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 48px 64px;
+  margin-top: 96px;
+}
+
+.quote {
+  flex: 1 1 260px;
+  margin: 0;
+  padding-top: 24px;
+  border-top: 1px solid var(--line);
+}
+
+.quote--featured {
+  flex-basis: 100%;
+  padding-top: 0;
+  border-top: 0;
+}
+
+.quote__text {
+  margin: 0;
+}
+
+.quote__text p {
+  font-size: 20px;
+  line-height: 1.45;
+  margin: 0 0 12px;
+}
+
+.quote--featured .quote__text p {
+  font-size: 34px;
+  font-weight: 500;
+  letter-spacing: -0.025em;
+  line-height: 1.3;
+  margin-bottom: 16px;
+  max-width: 880px;
+}
+
+.quote__attribution {
+  color: var(--text-3);
+}
+
 /* ---------- Phones ---------- */
 @media (max-width: 767px) {
   .block-figures--large {
     margin-top: 48px;
+  }
+
+  .block-stats--large {
+    margin-top: 48px;
+  }
+
+  .text-with-figure {
+    gap: 32px;
+  }
+
+  .text-with-figure__figure {
+    flex: 1 1 100%;
   }
 
   .numbered-list__item {
@@ -189,5 +284,18 @@
 
   .outcome {
     gap: 32px;
+  }
+
+  .quotes {
+    gap: 32px;
+    margin-top: 56px;
+  }
+
+  .quote__text p {
+    font-size: 18px;
+  }
+
+  .quote--featured .quote__text p {
+    font-size: 26px;
   }
 }

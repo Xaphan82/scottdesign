@@ -172,7 +172,7 @@ export const projects: readonly Project[] = [
         height: 1480,
       },
       imageStyle: 'bleed',
-      stat: '58 → 76',
+      stat: '57 → 76',
       statLabel: 'Usability score (SUS), D+ to B',
       headline: 'Rebuilt Starbucks’ intranet around top tasks for 90,000+ partners.',
       problem:
@@ -183,7 +183,7 @@ export const projects: readonly Project[] = [
         'Usability rose from below the industry average to above it, and partner approval rose 48%.',
       trickyPart:
         'Moving every department’s content to a new platform on a fixed deadline, while also changing how it’s organized.',
-      cta: 'See how usability went from 58 to 76',
+      cta: 'See how usability went from 57 to 76',
       quickLook: {
         role: 'Lead UX: strategy, information architecture, interaction design, usability',
         teamAndTimeline: 'PM, visual designer, UX researcher, development team · about 8 months',

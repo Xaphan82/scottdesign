@@ -29,6 +29,8 @@
   --success: #15803d;
   --status-dot: #16a34a;
   --error: #b42318;
+  --chart-track: #e0e0db; /* empty part of a bar or scale */
+  --chart-before: #8f8f89; /* "before" values in charts */
 
   /* Type */
   --font-sans: 'Inter Tight', system-ui, sans-serif;

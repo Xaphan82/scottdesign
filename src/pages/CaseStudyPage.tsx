@@ -1,10 +1,10 @@
-import { Link, useParams } from 'react-router-dom'
+import { useParams } from 'react-router-dom'
 import { CaseStudyLayout } from '../components/case-study/CaseStudyLayout'
+import type { CaseStudy } from '../content/caseStudyTypes'
 import { caseStudies } from '../content/case-studies'
-import { getProject, projectCardId, type Project } from '../content/projects'
+import { getProject, type Project } from '../content/projects'
 import { usePageMeta } from '../hooks/usePageMeta'
 import { NotFoundPage } from './NotFoundPage'
-import './placeholder.css'
 
 /**
  * One route, /work/:slug, serves all four case studies. The slug in the URL picks the project,
@@ -13,25 +13,15 @@ import './placeholder.css'
 export function CaseStudyPage() {
   const { slug } = useParams()
   const project = getProject(slug)
+  const study = project && caseStudies[project.slug]
 
-  if (!project) return <NotFoundPage />
+  if (!project || !study) return <NotFoundPage />
   // `key` makes React start fresh when going from one case study straight to another.
-  return <CaseStudyContent key={project.slug} project={project} />
+  return <CaseStudyContent key={project.slug} project={project} study={study} />
 }
 
 // A separate component so usePageMeta is never called conditionally (a React rule for hooks).
-function CaseStudyContent({ project }: { project: Project }) {
+function CaseStudyContent({ project, study }: { project: Project; study: CaseStudy }) {
   usePageMeta(`${project.name} case study · Scott Andersen`, project.card.headline)
-  const study = caseStudies[project.slug]
-
-  if (study) return <CaseStudyLayout project={project} study={study} />
-
-  // TEMPORARY: case studies not built yet (phase 4).
-  return (
-    <div className="placeholder">
-      <Link to={`/#${projectCardId(project.slug)}`}>← All work</Link>
-      <h1>{project.name}</h1>
-      <p>Placeholder for phase 4.</p>
-    </div>
-  )
+  return <CaseStudyLayout project={project} study={study} />
 }

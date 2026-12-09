@@ -5,6 +5,7 @@ import { SectionHeading } from '../SectionHeading'
 import { BlockView } from './Blocks'
 import { FigureRow } from './FigureRow'
 import { NextProject } from './NextProject'
+import { StatRow } from './StatRow'
 import './CaseStudyLayout.css'
 
 type CaseStudyLayoutProps = {
@@ -19,7 +20,10 @@ type CaseStudyLayoutProps = {
 export function CaseStudyLayout({ project, study }: CaseStudyLayoutProps) {
   return (
     <>
-      <section className="case-intro" aria-labelledby="case-title">
+      <section
+        className={study.narrowIntro ? 'case-intro case-intro--narrow' : 'case-intro'}
+        aria-labelledby="case-title"
+      >
         {/* Back to the home page, scrolled to this project's card. */}
         <Link to={`/#${projectCardId(project.slug)}`} className="mono case-intro__back">
           ← All work
@@ -43,14 +47,7 @@ export function CaseStudyLayout({ project, study }: CaseStudyLayoutProps) {
             </div>
           ))}
         </dl>
-        <div className="case-glance__stats">
-          {study.stats.map((stat) => (
-            <div key={stat.label} className="case-glance__stat">
-              <p className="case-glance__stat-value">{stat.value}</p>
-              <p className="mono case-glance__stat-label">{stat.label}</p>
-            </div>
-          ))}
-        </div>
+        <StatRow stats={study.stats} minWidth={study.statMinWidth} className="case-glance__stats" />
       </section>
 
       <section className="case-summary" aria-label="Summary">
@@ -65,13 +62,16 @@ export function CaseStudyLayout({ project, study }: CaseStudyLayoutProps) {
         <nav className="case-summary__jump" aria-label="In this case study">
           <p className="mono case-summary__label">Jump to</p>
           <ul className="case-summary__links">
-            {study.sections.map((section) => (
-              <li key={section.id}>
-                <Link to={`#${section.id}`} className="mono case-summary__link">
-                  {section.navLabel}
-                </Link>
-              </li>
-            ))}
+            {/* Sections without a navLabel are left out of Jump to. */}
+            {study.sections
+              .filter((section) => section.navLabel)
+              .map((section) => (
+                <li key={section.id}>
+                  <Link to={`#${section.id}`} className="mono case-summary__link">
+                    {section.navLabel}
+                  </Link>
+                </li>
+              ))}
           </ul>
         </nav>
       </section>

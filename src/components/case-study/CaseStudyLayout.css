@@ -35,6 +35,15 @@
   max-width: 700px;
 }
 
+/* A slightly narrower title and intro, for a design whose lines break earlier. */
+.case-intro--narrow .case-intro__title {
+  max-width: 980px;
+}
+
+.case-intro--narrow .case-intro__text {
+  max-width: 680px;
+}
+
 /* ---------- At a glance + stats ---------- */
 .case-glance {
   padding-bottom: 120px;
@@ -66,29 +75,7 @@
 }
 
 .case-glance__stats {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 40px 96px;
   margin-top: 80px;
-}
-
-.case-glance__stat {
-  flex: 0 1 auto;
-  min-width: 180px;
-}
-
-.case-glance__stat-value {
-  font-size: clamp(40px, 3.9vw, 56px);
-  font-weight: 500;
-  letter-spacing: -0.03em;
-  line-height: 1;
-  margin: 0;
-  color: var(--accent);
-}
-
-.case-glance__stat-label {
-  margin: 12px 0 0;
-  color: var(--text-3);
 }
 
 /* ---------- In short + Jump to ---------- */
@@ -184,12 +171,7 @@
   }
 
   .case-glance__stats {
-    gap: 28px 40px;
     margin-top: 48px;
-  }
-
-  .case-glance__stat {
-    min-width: 140px;
   }
 
   .case-summary {

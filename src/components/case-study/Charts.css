@@ -1,0 +1,202 @@
+/* ---------- Score chart: a 0–100 scale ---------- */
+.score-chart {
+  position: relative;
+  height: 150px;
+  max-width: 900px;
+  margin-top: 56px;
+}
+
+.score-chart > * {
+  position: absolute;
+  margin: 0;
+}
+
+/* The gray line from 0 to 100. */
+.score-chart__track {
+  left: 0;
+  right: 0;
+  top: 70px;
+  height: 4px;
+  border-radius: 2px;
+  background: var(--chart-track);
+}
+
+/* The orange stretch from the old score to the new one. */
+.score-chart__range {
+  left: var(--from);
+  width: calc(var(--to) - var(--from));
+  top: 70px;
+  height: 4px;
+  background: var(--accent);
+}
+
+/* Round markers, centered on their value. */
+.score-chart__marker {
+  left: var(--at);
+  top: 63px;
+  width: 18px;
+  height: 18px;
+  margin-left: -9px;
+  border-radius: 50%;
+}
+
+.score-chart__marker--from {
+  background: var(--bg);
+  border: 2px solid var(--text-3);
+}
+
+.score-chart__marker--to {
+  background: var(--accent);
+}
+
+/* The reference mark (industry average). */
+.score-chart__tick {
+  left: var(--at);
+  top: 58px;
+  width: 2px;
+  height: 28px;
+  margin-left: -1px;
+  background: var(--text);
+}
+
+/* The old score sits to the left of its marker, the new one to the right. */
+.score-chart__label {
+  left: var(--at);
+  top: 0;
+}
+
+.score-chart__label--from {
+  transform: translateX(-100%);
+  padding-right: 4px;
+  text-align: right;
+  color: var(--text-3);
+}
+
+.score-chart__label--to {
+  padding-left: 4px;
+  color: var(--accent);
+}
+
+.score-chart__value {
+  font-size: 32px;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  line-height: 1;
+  margin: 0;
+}
+
+.score-chart__caption {
+  margin: 8px 0 0;
+  color: inherit;
+}
+
+.score-chart__axis {
+  top: 100px;
+  color: var(--text-3);
+}
+
+.score-chart__axis--reference {
+  left: var(--at);
+  transform: translateX(-50%);
+  color: var(--text);
+}
+
+.score-chart__axis--min {
+  left: 0;
+}
+
+.score-chart__axis--max {
+  right: 0;
+}
+
+/* ---------- Ratings: before/after bars ---------- */
+.ratings {
+  max-width: 900px;
+  margin-top: 72px;
+}
+
+.ratings__title {
+  margin: 0 0 24px;
+  color: var(--text-3);
+}
+
+.ratings__row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 24px;
+  padding: 14px 0;
+  border-top: 1px solid var(--line);
+}
+
+/* Closes the last row with a rule. */
+.ratings__row:last-of-type {
+  border-bottom: 1px solid var(--line);
+}
+
+.ratings__label {
+  flex: 0 0 240px;
+  font-size: 17px;
+}
+
+.ratings__bar {
+  position: relative;
+  flex: 1 1 300px;
+  height: 10px;
+  border-radius: 5px;
+  background: var(--chart-track);
+}
+
+.ratings__fill {
+  position: absolute;
+  left: 0;
+  top: 0;
+  height: 10px;
+  border-radius: 5px;
+}
+
+.ratings__fill--after,
+.ratings__swatch--after {
+  background: var(--accent);
+}
+
+.ratings__fill--before,
+.ratings__swatch--before {
+  background: var(--chart-before);
+}
+
+.ratings__values {
+  flex: 0 0 110px;
+}
+
+.ratings__before {
+  color: var(--text-3);
+}
+
+.ratings__legend {
+  margin: 16px 0 0;
+  color: var(--text-3);
+}
+
+.ratings__swatch {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  margin-right: 6px;
+  border-radius: 2px;
+}
+
+@media (max-width: 767px) {
+  .score-chart__value {
+    font-size: 26px;
+  }
+
+  .ratings {
+    margin-top: 48px;
+  }
+
+  /* The label gets its own line, above the bar. */
+  .ratings__label {
+    flex: 1 1 100%;
+  }
+}

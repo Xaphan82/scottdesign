@@ -1,6 +1,10 @@
 import type { CSSProperties } from 'react'
-import type { Block, Decision, ListItem, Stat } from '../../content/caseStudyTypes'
+import type { Block, Decision, Figure, ListItem, Quote, Stat } from '../../content/caseStudyTypes'
+import { Ratings, ScoreChart } from './Charts'
 import { FigureRow } from './FigureRow'
+import { ScanForm } from './ScanForm'
+import { StatRow } from './StatRow'
+import { Workflow } from './Workflow'
 import './Blocks.css'
 
 /** Two-digit number: 1 → "01". */
@@ -18,10 +22,14 @@ export function BlockView({ block }: { block: Block }) {
     case 'figures':
       return (
         <div className={`block-figures block-figures--${block.spacing ?? 'normal'}`}>
-          <FigureRow figures={block.figures} />
+          <FigureRow figures={block.figures} layout={block.layout} separator={block.separator} />
           {block.caption && <p className="mono block-figures__caption">{block.caption}</p>}
         </div>
       )
+    case 'textWithFigure':
+      return <TextWithFigure paragraphs={block.paragraphs} figure={block.figure} />
+    case 'stats':
+      return <StatRow stats={block.stats} className={`block-stats block-stats--${block.spacing ?? 'normal'}`} />
     case 'numberedList':
       return <NumberedList items={block.items} titleWidth={block.titleWidth} />
     case 'steps':
@@ -29,7 +37,15 @@ export function BlockView({ block }: { block: Block }) {
     case 'decisions':
       return <Decisions items={block.items} />
     case 'outcome':
-      return <Outcome paragraphs={block.paragraphs} stat={block.stat} />
+      return <Outcome paragraphs={block.paragraphs} stat={block.stat} spacing={block.spacing ?? 'normal'} />
+    case 'scoreChart':
+      return <ScoreChart description={block.description} from={block.from} to={block.to} reference={block.reference} />
+    case 'ratings':
+      return <Ratings title={block.title} rows={block.rows} legend={block.legend} />
+    case 'quotes':
+      return <Quotes featured={block.featured} others={block.others} />
+    case 'workflow':
+      return <Workflow stages={block.stages} caption={block.caption} />
   }
 }
 
@@ -42,6 +58,17 @@ function Paragraphs({ paragraphs }: { paragraphs: string[] }) {
         </p>
       ))}
     </>
+  )
+}
+
+function TextWithFigure({ paragraphs, figure }: { paragraphs: string[]; figure: Figure }) {
+  return (
+    <div className="text-with-figure">
+      <div className="text-with-figure__text">
+        <Paragraphs paragraphs={paragraphs} />
+      </div>
+      <FigureRow figures={[figure]} className="text-with-figure__figure" />
+    </div>
   )
 }
 
@@ -84,16 +111,18 @@ function Decisions({ items }: { items: Decision[] }) {
           <p className="mono decision__label">Decision {pad(index + 1)}</p>
           <h3 className="decision__title">{decision.title}</h3>
           <Paragraphs paragraphs={decision.paragraphs} />
-          {decision.figures.length > 0 && <FigureRow figures={decision.figures} className="decision__figures" />}
+          {decision.figures && <FigureRow figures={decision.figures} className="decision__figures" />}
+          {decision.scanForm && <ScanForm form={decision.scanForm} />}
+          {decision.caption && <p className="mono decision__caption">{decision.caption}</p>}
         </div>
       ))}
     </div>
   )
 }
 
-function Outcome({ paragraphs, stat }: { paragraphs: string[]; stat: Stat }) {
+function Outcome({ paragraphs, stat, spacing }: { paragraphs: string[]; stat: Stat; spacing: 'normal' | 'tight' }) {
   return (
-    <div className="outcome">
+    <div className={`outcome outcome--${spacing}`}>
       <div className="outcome__text">
         <Paragraphs paragraphs={paragraphs} />
       </div>
@@ -102,5 +131,28 @@ function Outcome({ paragraphs, stat }: { paragraphs: string[]; stat: Stat }) {
         <p className="mono outcome__label">{stat.label}</p>
       </div>
     </div>
+  )
+}
+
+/** One large quote, then smaller ones side by side. */
+function Quotes({ featured, others }: { featured: Quote; others: Quote[] }) {
+  return (
+    <div className="quotes">
+      <QuoteView quote={featured} className="quote quote--featured" />
+      {others.map((quote) => (
+        <QuoteView key={quote.text} quote={quote} className="quote" />
+      ))}
+    </div>
+  )
+}
+
+function QuoteView({ quote, className }: { quote: Quote; className: string }) {
+  return (
+    <figure className={className}>
+      <blockquote className="quote__text">
+        <p>{quote.text}</p>
+      </blockquote>
+      <figcaption className="mono quote__attribution">{quote.attribution}</figcaption>
+    </figure>
   )
 }

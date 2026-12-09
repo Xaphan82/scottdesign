@@ -62,7 +62,7 @@ export const moreWork = {
   title: 'More projects',
   items: [
     { name: 'Speed Dating', context: 'Starbucks · Hack Week award', result: 'Task time down 82%' },
-    { name: 'Managed Desktop assessment', context: 'Microsoft · Intune', result: 'Assessment time cut 50%' },
+    { name: 'Microsoft Managed Desktop', context: 'Microsoft · Intune', result: 'Assessment time cut 53%' },
     { name: 'My Time', context: 'FINRA', result: 'Time on task down 58%, 3,000+ users' },
     { name: 'Digital Datalog Management', context: 'Digital Control Inc.', result: 'Data entry time down 92%' },
   ],

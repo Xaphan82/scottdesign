@@ -1,0 +1,250 @@
+/* ---------- Shared ---------- */
+.workflow-scroll {
+  margin-top: 72px;
+  /* On screens a little too narrow for the diagram, it scrolls sideways instead of squashing. */
+  overflow-x: auto;
+}
+
+.workflow {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.workflow p {
+  margin: 0;
+}
+
+.workflow__stage--error {
+  --outcome-color: var(--accent);
+}
+
+.workflow__stage--success {
+  --outcome-color: var(--success);
+}
+
+.workflow__number {
+  margin-right: 8px;
+  color: var(--accent);
+}
+
+.workflow__title-text {
+  font-weight: 500;
+}
+
+.workflow__steps {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.workflow__step {
+  font-size: 15px;
+  color: var(--text-2);
+}
+
+.workflow__lead {
+  font-weight: 600;
+}
+
+.workflow__condition {
+  color: var(--outcome-color);
+}
+
+.workflow-caption {
+  margin: 24px 0 0;
+  color: var(--text-3);
+}
+
+/* ---------- Wide screens: a flow diagram ---------- */
+@media (min-width: 768px) {
+  .workflow {
+    position: relative;
+    width: 960px;
+    height: 472px;
+  }
+
+  .workflow__down,
+  .workflow__condition {
+    display: none;
+  }
+
+  /* Each stage is a column; everything in it is placed from the column's top. */
+  .workflow__stage {
+    position: absolute;
+    top: 0;
+    left: var(--column-left);
+    width: 288px;
+    height: 100%;
+  }
+
+  .workflow__owner {
+    position: absolute;
+    top: 0;
+    color: var(--text-3);
+  }
+
+  /* Title, step and outcome boxes share these. */
+  .workflow__title,
+  .workflow__step,
+  .workflow__outcome {
+    display: flex;
+    align-items: center;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+  }
+
+  .workflow__title {
+    position: absolute;
+    top: 32px;
+    width: 100%;
+    height: 60px;
+    padding: 8px 16px;
+    background: var(--surface-subtle);
+  }
+
+  .workflow__title-text {
+    font-size: 17px;
+  }
+
+  .workflow__steps {
+    position: absolute;
+    top: 108px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .workflow__step {
+    height: 44px;
+    padding: 4px 16px;
+    line-height: 18px;
+  }
+
+  .workflow__outcome {
+    position: absolute;
+    top: 400px;
+    width: 100%;
+    height: 72px;
+    padding: 8px 16px;
+    background: var(--surface-subtle);
+    border-color: var(--outcome-color);
+    font-size: 15px;
+    line-height: 20px;
+  }
+
+  .workflow__arrow {
+    position: absolute;
+    overflow: visible;
+  }
+
+  .workflow__arrow-line {
+    fill: none;
+    stroke-width: 2;
+    stroke-linecap: round;
+  }
+
+  /* Down to the outcome: dashed orange for errors, solid green for success. */
+  .workflow__arrow--down {
+    left: 140px;
+    top: var(--arrow-top);
+    color: var(--outcome-color);
+  }
+
+  .workflow__stage--error .workflow__arrow--down .workflow__arrow-line {
+    stroke-dasharray: 6 6;
+  }
+
+  /* Across to the next stage. */
+  .workflow__arrow--next {
+    left: 288px;
+    top: 58px;
+    color: var(--text-3);
+  }
+
+  .workflow__arrow-line {
+    stroke: currentColor;
+  }
+
+  .workflow__arrow-head {
+    fill: currentColor;
+  }
+
+  .workflow__arrow-label {
+    position: absolute;
+    left: 158px;
+    top: var(--arrow-label-top);
+    color: var(--outcome-color);
+  }
+}
+
+/* ---------- Phones: a column of cards ---------- */
+@media (max-width: 767px) {
+  .workflow-scroll {
+    margin-top: 48px;
+    overflow: visible;
+  }
+
+  .workflow {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .workflow__arrow,
+  .workflow__arrow-label {
+    display: none;
+  }
+
+  .workflow__down {
+    text-align: center;
+    font-size: 20px;
+    line-height: 1;
+    color: var(--accent);
+  }
+
+  .workflow__stage {
+    padding: 20px;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    background: var(--surface-subtle);
+  }
+
+  .workflow .workflow__owner {
+    margin-bottom: 10px;
+    color: var(--text-3);
+  }
+
+  .workflow .workflow__title {
+    margin-bottom: 14px;
+    font-size: 19px;
+    font-weight: 500;
+    letter-spacing: -0.01em;
+  }
+
+  .workflow .workflow__number {
+    font-size: 14px;
+  }
+
+  .workflow__step {
+    padding: 8px 0;
+    line-height: 1.45;
+    border-top: 1px solid var(--line-soft);
+  }
+
+  .workflow .workflow__outcome {
+    margin-top: 14px;
+    padding: 12px 14px;
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    background: var(--surface);
+    font-size: 15px;
+    line-height: 1.45;
+  }
+
+  .workflow__condition {
+    display: block;
+    margin-bottom: 4px;
+  }
+}

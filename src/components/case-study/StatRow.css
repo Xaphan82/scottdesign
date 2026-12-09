@@ -1,0 +1,35 @@
+/* Spacing above and below a stat row is set by whoever uses it. */
+.stat-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px 96px;
+}
+
+.stat-row__stat {
+  flex: 0 1 auto;
+  min-width: var(--stat-min-width, 180px);
+}
+
+.stat-row__value {
+  font-size: clamp(40px, 3.9vw, 56px);
+  font-weight: 500;
+  letter-spacing: -0.03em;
+  line-height: 1;
+  margin: 0;
+  color: var(--accent);
+}
+
+.stat-row__label {
+  margin: 12px 0 0;
+  color: var(--text-3);
+}
+
+@media (max-width: 767px) {
+  .stat-row {
+    gap: 28px 40px;
+  }
+
+  .stat-row__stat {
+    min-width: var(--stat-min-width, 140px);
+  }
+}
