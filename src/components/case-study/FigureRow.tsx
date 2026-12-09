@@ -52,7 +52,11 @@ function FigureView({ figure, eager, stacked }: { figure: Figure; eager: boolean
     Object.assign(imageStyle, { '--crop-height': `${figure.cropHeight}px` })
   }
 
-  const imageClasses = ['figure-row__image', figure.cropHeight && 'figure-row__image--cropped']
+  const imageClasses = [
+    'figure-row__image',
+    figure.cropHeight && 'figure-row__image--cropped',
+    figure.bare && 'figure-row__image--bare',
+  ]
 
   return (
     <figure className="figure-row__figure" style={figureStyle}>

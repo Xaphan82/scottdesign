@@ -22,6 +22,11 @@ export type Figure = {
   width: number | `${number}%`
   /** Grow to share any spare space in the row (instead of stopping at `width`). */
   grow?: boolean
+  /**
+   * No white box or border: for images with a transparent background, which sit
+   * directly on the page (like the project card images on the home page).
+   */
+  bare?: boolean
   /** Show the screenshot inside a white mat: this many px of white padding inside the border. */
   mat?: number
   /** On wide screens, show only the top part of the image at this height in px. */

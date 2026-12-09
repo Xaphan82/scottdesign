@@ -17,14 +17,15 @@ export const partnerHub: CaseStudy = {
   heroFigures: [
     {
       image: image(
-        'home-morning-afternoon-evening.jpg',
+        'home-morning-afternoon-evening.png',
         'The redesigned Partner Hub home screen in its morning, afternoon and evening states, each greeting the partner and showing top-task links and alerts',
-        2910,
-        1314,
+        2899,
+        1306,
       ),
       caption: 'The new home screen greets partners and adapts through the day',
       width: 1120,
       grow: true,
+      bare: true,
     },
   ],
   atAGlance: [
@@ -255,13 +256,14 @@ export const partnerHub: CaseStudy = {
               figures: [
                 {
                   image: image(
-                    'page-templates.jpg',
+                    'page-templates.png',
                     'The standard and advanced page templates, each shown on phone and desktop',
-                    2700,
-                    1493,
+                    2696,
+                    1482,
                   ),
                   width: 1120,
                   grow: true,
+                  bare: true,
                 },
               ],
               caption: 'Standard template (left) and advanced template (right)',

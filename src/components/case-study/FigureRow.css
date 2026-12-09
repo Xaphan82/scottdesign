@@ -32,6 +32,13 @@
   border-radius: var(--radius);
 }
 
+/* Transparent images (screens with see-through gaps) sit straight on the page. */
+.figure-row__image--bare {
+  background: none;
+  border: 0;
+  border-radius: 0;
+}
+
 /* Wide screens: show only the top of a tall screenshot (the height comes from the content file). */
 .figure-row__image--cropped {
   height: var(--crop-height);
