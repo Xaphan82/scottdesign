@@ -173,7 +173,7 @@ export const projects: readonly Project[] = [
       },
       imageStyle: 'bleed',
       stat: '57 → 76',
-      statLabel: 'Usability score (SUS), D+ to B',
+      statLabel: 'Usability score (SUS), D to B',
       headline: 'Rebuilt Starbucks’ intranet around top tasks for 90,000+ partners.',
       problem:
         '73% of partners found it hard to find what they needed, and the site had to move to a new platform on a fixed deadline.',
