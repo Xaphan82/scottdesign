@@ -37,7 +37,7 @@
   --mono-tracking: 0.02em;
 
   /* Layout */
-  --content-max: 1120px;
+  --content-max: 1120px; /* width of the content itself, not counting side padding */
   --gutter: 32px; /* side padding */
   --radius: 8px;
 
@@ -127,9 +127,9 @@ button {
 
 /* ---------- Shared helpers ---------- */
 
-/* Centers content at the max width with side padding. */
+/* Centers content at the max width, with side padding outside it. */
 .container {
-  max-width: var(--content-max);
+  max-width: calc(var(--content-max) + 2 * var(--gutter));
   margin: 0 auto;
   padding: 0 var(--gutter);
 }

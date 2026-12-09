@@ -1,0 +1,320 @@
+/* No hover effect on the card itself (decided). */
+.project-card {
+  margin-bottom: 176px;
+}
+
+/* ---------- Number + name + company ---------- */
+.project-card__name {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 14px;
+  margin: 0 0 32px;
+  font-size: 28px;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+}
+
+.project-card__number {
+  color: var(--accent);
+  font-size: 16px;
+}
+
+.project-card__company {
+  color: var(--text-3);
+  font-weight: 400;
+}
+
+/* ---------- Main image ---------- */
+.project-card__image-link {
+  display: block;
+  margin-right: 12%;
+  text-decoration: none;
+}
+
+.project-card__image-link img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* White UI screenshot: centered, white mat inside a thin border.
+   Width is set (not left to "auto") so the browser reserves the right space before the
+   image loads. 724px makes it 500px tall at full width, like the design. */
+.project-card__image-link--matted img {
+  width: 100%;
+  max-width: 724px;
+  margin: 0 auto;
+  padding: 20px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+
+.project-card__image--mobile-only {
+  display: none !important;
+}
+
+/* ---------- Stat + summary ---------- */
+.project-card__body {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 32px 80px;
+  margin: 72px 12% 0 0;
+}
+
+.project-card__stat-block {
+  flex: 0 0 auto;
+  min-width: 200px;
+}
+
+.project-card__stat {
+  font-size: clamp(44px, 3.9vw, 56px);
+  font-weight: 500;
+  letter-spacing: -0.03em;
+  line-height: 1;
+  margin: 0;
+  color: var(--accent);
+}
+
+.project-card__stat-label {
+  margin: 12px 0 0;
+  color: var(--text-3);
+}
+
+.project-card__content {
+  flex: 1 1 380px;
+  max-width: 600px;
+}
+
+.project-card__headline {
+  font-size: clamp(24px, 2.1vw, 30px);
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+  margin: 0 0 16px;
+}
+
+.project-card__facts {
+  margin: 0 0 28px;
+}
+
+.project-card__facts > div {
+  display: flex;
+  gap: 24px;
+  padding: 10px 0;
+}
+
+.project-card__facts dt {
+  flex: 0 0 96px;
+  padding-top: 3px;
+  color: var(--text-3);
+}
+
+.project-card__facts dd {
+  margin: 0;
+  font-size: 17px;
+  line-height: 1.6;
+  color: var(--text-2);
+}
+
+.project-card__tricky-label {
+  margin: 0 0 8px;
+  color: var(--accent);
+}
+
+.project-card__tricky {
+  font-size: 17px;
+  line-height: 1.6;
+  margin: 0 0 32px;
+}
+
+.project-card__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 16px;
+}
+
+.project-card__toggle-sign {
+  font-size: 18px;
+  line-height: 1;
+}
+
+/* ---------- Quick look panel ---------- */
+.quick-look {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px 64px;
+  margin: 48px 12% 0 0;
+  padding-top: 40px;
+  border-top: 1px solid var(--line);
+}
+
+/* display: flex above would otherwise override the hidden attribute. */
+.quick-look[hidden] {
+  display: none;
+}
+
+.quick-look__column--about {
+  flex: 1 1 220px;
+}
+
+.quick-look__column--decision {
+  flex: 2 1 340px;
+}
+
+.quick-look__column--highlight {
+  flex: 1 1 240px;
+}
+
+.quick-look p {
+  margin: 0;
+}
+
+.quick-look .quick-look__label {
+  margin-bottom: 8px;
+  color: var(--text-3);
+}
+
+.quick-look__text {
+  font-size: 16px;
+  line-height: 1.55;
+}
+
+.quick-look .quick-look__text--spaced {
+  margin-bottom: 20px;
+}
+
+.quick-look .quick-look__decision {
+  margin-bottom: 16px;
+}
+
+/* The "before" screenshot: fixed height, white box, thin border. */
+.quick-look__before {
+  display: block;
+  height: 200px;
+  width: auto;
+  max-width: 100%;
+  object-fit: contain;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+
+.quick-look__before--padded {
+  padding: 10px;
+}
+
+.quick-look .quick-look__caption {
+  margin-top: 8px;
+  color: var(--text-3);
+}
+
+.quick-look .quick-look__highlight {
+  font-size: 20px;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  line-height: 1.4;
+  margin-bottom: 12px;
+}
+
+.quick-look__note {
+  color: var(--text-3);
+}
+
+/* ---------- Phones: one column ---------- */
+@media (max-width: 767px) {
+  .project-card {
+    margin-bottom: 96px;
+  }
+
+  .project-card__name {
+    margin-bottom: 24px;
+    font-size: 22px;
+  }
+
+  .project-card__image-link {
+    margin-right: 0;
+  }
+
+  .project-card__image-link--matted img {
+    max-width: none;
+    padding: 8px;
+  }
+
+  .project-card__image--desktop-only {
+    display: none !important;
+  }
+
+  .project-card__image--mobile-only {
+    display: block !important;
+  }
+
+  /* Phone version of the Partner Hub image: cropped to the top 240px. */
+  .project-card__image-link img.project-card__image--mobile-only {
+    height: 240px;
+    object-fit: cover;
+    object-position: top;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+  }
+
+  .project-card__body {
+    display: block;
+    margin: 44px 0 0;
+  }
+
+  .project-card__stat-label {
+    margin: 10px 0 28px;
+  }
+
+  .project-card__headline {
+    line-height: 1.25;
+    margin-bottom: 12px;
+  }
+
+  .project-card__facts > div {
+    display: block;
+  }
+
+  .project-card__facts dt {
+    padding: 0;
+    margin: 0 0 4px;
+  }
+
+  .project-card__facts dd {
+    font-size: 16px;
+    line-height: 1.55;
+  }
+
+  .project-card__tricky {
+    font-size: 16px;
+  }
+
+  /* Full-width buttons, stacked. */
+  .project-card__actions {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+  }
+
+  .quick-look {
+    gap: 28px;
+    margin: 32px 0 0;
+    padding-top: 28px;
+  }
+
+  .quick-look__before {
+    height: 160px;
+  }
+
+  .quick-look__before--padded {
+    padding: 8px;
+  }
+
+  .quick-look .quick-look__highlight {
+    font-size: 18px;
+  }
+}

@@ -1,0 +1,225 @@
+.about__text {
+  max-width: 540px;
+}
+
+.about__lead {
+  font-size: clamp(24px, 2.1vw, 30px);
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  line-height: 1.3;
+  margin: 0 0 28px;
+}
+
+.about__paragraph {
+  font-size: 18px;
+  line-height: 1.7;
+  color: var(--text-2);
+  margin: 0 0 16px;
+}
+
+.about__paragraph:last-child {
+  margin-bottom: 0;
+}
+
+/* ---------- Dots (both timelines) ---------- */
+.timeline-dot {
+  display: block;
+  flex: none;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--bg);
+  border: 2px solid var(--text-3);
+}
+
+.timeline-dot--designer {
+  border-color: var(--accent);
+}
+
+.timeline-dot--current {
+  width: 16px;
+  height: 16px;
+  border: none;
+  background: var(--accent);
+}
+
+/* ---------- Milestone text (both timelines) ---------- */
+.milestone p {
+  margin: 0;
+}
+
+.milestone .milestone__years {
+  margin-bottom: 8px;
+  color: var(--text-3);
+}
+
+.milestone .milestone__years--designer {
+  color: var(--accent);
+}
+
+.milestone .milestone__title {
+  font-size: 17px;
+  font-weight: 500;
+  line-height: 1.3;
+  margin-bottom: 6px;
+}
+
+.milestone__place {
+  font-size: 15px;
+  line-height: 1.45;
+  color: var(--text-2);
+}
+
+/* ---------- Desktop: one row ---------- */
+.timeline-row {
+  overflow-x: auto;
+  margin-top: 88px;
+}
+
+.timeline-row__inner {
+  min-width: 900px;
+}
+
+.timeline-row__eras,
+.timeline-row__list {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+}
+
+.timeline-row__eras {
+  margin-bottom: 24px;
+}
+
+.timeline-row__era {
+  margin: 0;
+  padding-bottom: 12px;
+  border-bottom: 2px solid;
+}
+
+.timeline-row__era--engineer {
+  margin-right: 8px;
+  color: var(--text-3);
+}
+
+.timeline-row__era--designer {
+  color: var(--accent);
+}
+
+.timeline-row__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.timeline-row__item {
+  padding-right: 20px;
+}
+
+.timeline-row__dot {
+  display: flex;
+  align-items: center;
+  height: 16px;
+  margin-bottom: 20px;
+}
+
+.timeline-lists {
+  display: none;
+}
+
+/* ---------- Phones: two vertical lists ---------- */
+@media (max-width: 767px) {
+  .about__lead {
+    margin-bottom: 20px;
+  }
+
+  .about__paragraph {
+    font-size: 16px;
+    margin-bottom: 12px;
+  }
+
+  .timeline-row {
+    display: none;
+  }
+
+  .timeline-lists {
+    display: block;
+    margin-top: 48px;
+  }
+
+  .timeline-lists__group + .timeline-lists__group {
+    margin-top: 36px;
+  }
+
+  .timeline-lists__era {
+    margin: 0 0 20px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid;
+  }
+
+  .timeline-lists__era--engineer {
+    color: var(--text-3);
+  }
+
+  .timeline-lists__era--designer {
+    color: var(--accent);
+  }
+
+  .timeline-lists__list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  .timeline-lists__item {
+    display: flex;
+    gap: 14px;
+  }
+
+  .timeline-lists__rail {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex: 0 0 16px;
+    padding-top: 2px;
+  }
+
+  .timeline-lists__rail .timeline-dot:not(.timeline-dot--current) {
+    margin: 2px;
+  }
+
+  /* The thin line from each dot down to the next; none after the last in a group. */
+  .timeline-lists__line {
+    flex: 1 1 auto;
+    width: 1px;
+    margin-top: 4px;
+    background: var(--line);
+  }
+
+  .timeline-lists__item:last-child .timeline-lists__line {
+    background: transparent;
+  }
+
+  .timeline-lists__item .milestone {
+    padding-bottom: 18px;
+  }
+
+  .timeline-lists__item:last-child .milestone {
+    padding-bottom: 0;
+  }
+
+  .milestone .milestone__years {
+    margin-bottom: 4px;
+  }
+
+  .milestone .milestone__title {
+    font-size: 16px;
+    line-height: 1.35;
+    margin-bottom: 0;
+  }
+
+  .milestone .milestone__place {
+    font-size: 14px;
+    line-height: normal;
+    margin-top: 2px;
+  }
+}

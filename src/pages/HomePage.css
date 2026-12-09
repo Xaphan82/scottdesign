@@ -1,0 +1,60 @@
+/*
+ * A flex column, because in a flex container the bottom margin of one section and the
+ * top margin of the next add up instead of overlapping ("margin collapsing").
+ */
+.home {
+  display: flex;
+  flex-direction: column;
+}
+
+/*
+ * Space between home page sections. Sections are separated by space only, no rules.
+ * Spacing uses margin (not padding) so that when a link scrolls to a section,
+ * its label lands just below the sticky header.
+ */
+.home-section {
+  margin-top: 64px;
+  margin-bottom: 160px;
+}
+
+.selected-work {
+  margin-bottom: 0;
+}
+
+.selected-work__header {
+  margin-bottom: 72px;
+}
+
+.selected-work__header .section-heading__title {
+  margin-bottom: 0;
+}
+
+/* The last section: its bottom space is the gap above the footer. */
+.about {
+  margin-bottom: 0;
+  padding-bottom: 160px;
+}
+
+@media (max-width: 767px) {
+  .home-section {
+    margin-top: 0;
+    margin-bottom: 128px;
+  }
+
+  .selected-work {
+    margin-bottom: 0;
+  }
+
+  .selected-work__header {
+    margin-bottom: 48px;
+  }
+
+  .more-projects {
+    margin-top: 32px;
+  }
+
+  .about {
+    margin-bottom: 0;
+    padding-bottom: 88px;
+  }
+}

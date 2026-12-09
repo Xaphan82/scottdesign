@@ -13,7 +13,7 @@ export function CaseStudyPage() {
   const project = getProject(slug)
 
   if (!project) return <NotFoundPage />
-  return <CaseStudyPlaceholder name={project.name} slug={project.slug} summary={project.summary} />
+  return <CaseStudyPlaceholder name={project.name} slug={project.slug} summary={project.card.headline} />
 }
 
 // A separate component so usePageMeta is never called conditionally (a React rule for hooks).

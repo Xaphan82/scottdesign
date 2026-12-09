@@ -1,0 +1,28 @@
+.contact-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 32px;
+}
+
+.contact-links__row {
+  display: inline-flex;
+  align-items: center;
+}
+
+.contact-links__email {
+  gap: 12px;
+}
+
+/* Phones: stacked rows, each 44px tall with 8px between them. */
+@media (max-width: 767px) {
+  .contact-links {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .contact-links__row {
+    min-height: 44px;
+  }
+}

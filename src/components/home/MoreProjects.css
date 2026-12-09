@@ -1,0 +1,58 @@
+.more-projects__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.more-projects__row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 8px 24px;
+  padding: 24px 0;
+  border-top: 1px solid var(--line);
+}
+
+.more-projects__name {
+  flex: 1 1 260px;
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.more-projects__context {
+  flex: 1 1 220px;
+  font-size: 16px;
+  color: var(--text-3);
+}
+
+.more-projects__result {
+  flex: 1 1 240px;
+  font-size: 16px;
+}
+
+/* Phones: the three parts stack. */
+@media (max-width: 767px) {
+  .more-projects__row {
+    display: block;
+    padding: 20px 0;
+  }
+
+  .more-projects__row > span {
+    display: block;
+  }
+
+  .more-projects__name {
+    font-size: 18px;
+  }
+
+  .more-projects__context {
+    margin-top: 4px;
+    font-size: 14px;
+  }
+
+  .more-projects__result {
+    margin-top: 2px;
+    font-size: 15px;
+  }
+}

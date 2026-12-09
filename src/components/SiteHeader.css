@@ -11,7 +11,7 @@
 }
 
 .site-header__bar {
-  max-width: var(--content-max);
+  max-width: calc(var(--content-max) + 2 * var(--gutter));
   margin: 0 auto;
   padding: 22px var(--gutter);
   display: flex;
