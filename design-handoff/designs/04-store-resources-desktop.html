@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- Design reference exported from the Claude Design canvas. Canvas-only markup (x-dc, helmet, sc-if, {{ }} bindings, DCLogic script) is NOT part of the site: see CLAUDE.md. -->
+<meta charset="utf-8">
+<title>Store Resources case study</title>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap">
+<style>
+html{scroll-behavior:smooth}@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}[id]{scroll-margin-top:88px}
+body{margin:0;background:#F1F1EE}
+a{color:#1A1A1A}a:hover{color:#C2410C}
+.mono{font-family:'JetBrains Mono',monospace;font-size:13px;letter-spacing:0.02em;color:#1A1A1A}
+.ph{background:#E5E5E1;border-radius:6px;display:flex;align-items:flex-end;padding:24px;box-sizing:border-box;font-family:'JetBrains Mono',monospace;font-size:13px;color:#6B6B66}
+.more{font-size:16px;font-weight:500;text-decoration:none;border-bottom:1px solid #1A1A1A;padding-bottom:3px}
+.tbd{background:#FEF3C7;color:#78350F;border-radius:3px;padding:0 4px}
+.copy{font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:0.02em;color:#1A1A1A;background:transparent;border:1px solid #DADAD5;border-radius:999px;display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;padding:0;cursor:pointer;transition:all .18s ease}
+.copy:hover,.copy:focus-visible{border-color:#C2410C;color:#C2410C}.copy svg{display:block}
+.shot{display:block;width:100%;height:auto;box-sizing:border-box;background:#FFFFFF;border:1px solid #DADAD5;border-radius:8px;padding:16px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+</style>
+</helmet>
+<div style="font-family: 'Inter Tight', system-ui, sans-serif; color: #1A1A1A; background: #F1F1EE; width: 100%;">
+
+<header style="position: sticky; top: 0; z-index: 10; background: #F1F1EE; border-bottom: 1px solid #DADAD5;">
+<div style="max-width: 1120px; margin: 0 auto; padding: 22px 32px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px;">
+<a href="01-home-desktop.html" style="font-size: 16px; font-weight: 600; text-decoration: none;">Scott Andersen</a>
+<nav aria-label="Main" style="display: flex; align-items: center; flex-wrap: wrap; gap: 32px; font-size: 15px;">
+<a href="01-home-desktop.html#selected-work" style="text-decoration: none;">Work</a>
+<a href="01-home-desktop.html#about" style="text-decoration: none;">About</a>
+<a href="../../public/Scott-Andersen-Resume.pdf" target="_blank" rel="noopener" aria-label="Resume (PDF, opens in a new tab)" style="display: inline-flex; align-items: baseline; gap: 6px; text-decoration: none;">Resume<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#C2410C" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" style="flex: none; display: block; width: 0.72em; height: 0.72em;"><path d="M2 22L22 2M8 2h14v14"></path></svg></a>
+<a href="#contact" style="text-decoration: none; color: #C2410C;">Get in touch</a>
+</nav>
+</div>
+</header>
+
+<main style="max-width: 1120px; margin: 0 auto; padding: 0 32px;">
+
+<section style="padding: 96px 0 120px;">
+<a href="01-home-desktop.html#work-store-resources" class="mono" style="display: inline-block; text-decoration: none; color: #6B6B66; margin-bottom: 64px;">← All work</a>
+<p class="mono" style="margin: 0 0 28px;">Store Resources <span style="color: #6B6B66;">/ Starbucks</span></p>
+<h1 style="font-size: clamp(44px, 6vw, 76px); font-weight: 500; letter-spacing: -0.035em; line-height: 1.04; margin: 0 0 36px; max-width: 1000px;">Cut $5M a year in licensing by redesigning a core store app</h1>
+<p style="font-size: 21px; line-height: 1.6; color: #55554F; margin: 0 0 80px; max-width: 700px;">Store Resources is the iPad app partners in about 11,000 Starbucks coffeehouses. It's used to find recipes, promotions, standards and training. I designed its replacement, built in-house, to retire a costly licensed app by a fixed date and fixed some of its biggest usability problems along the way.</p>
+<div style="display: flex; flex-wrap: wrap; align-items: flex-start; gap: 24px;"><figure style="flex: 0 1 440px; margin: 0; min-width: 0;"><img src="../../public/images/store-resources/menu.png" alt="Store Resources menu listing seven categories: Communications and Promotions, Beverage, Food, Starbucks Standards, Training, Equipment and Technology, Testing and Innovation" class="shot" style="padding: 0; width: 100%; height: auto;"><p class="mono" style="margin: 16px 0 0; color: #6B6B66;">Seven clear categories, one menu</p></figure><figure style="flex: 0 1 440px; margin: 0; min-width: 0;"><img src="../../public/images/store-resources/food.png" alt="Food category page with featured offerings, Starbucks Standards and Resources sections" class="shot" style="padding: 0; width: 100%; height: auto;"><p class="mono" style="margin: 16px 0 0; color: #6B6B66;">A first-level page: Food<br></p></figure></div>
+</section>
+
+<section aria-label="At a glance" style="padding-bottom: 120px;">
+<div style="display: flex; flex-wrap: wrap; gap: 32px 48px; padding: 32px 0; border-top: 1px solid #DADAD5; border-bottom: 1px solid #DADAD5;">
+<div style="flex: 1 1 200px;"><p class="mono" style="margin: 0 0 8px; color: #6B6B66;">Role</p><p style="font-size: 17px; line-height: 1.5; margin: 0;">Lead product designer</p></div>
+<div style="flex: 1 1 200px;"><p class="mono" style="margin: 0 0 8px; color: #6B6B66;">Team</p><p style="font-size: 17px; line-height: 1.5; margin: 0;">Product manager, UX researcher, 10 engineers, 6 content teams</p></div>
+<div style="flex: 1 1 200px;"><p class="mono" style="margin: 0 0 8px; color: #6B6B66;">Timeline</p><p style="font-size: 17px; line-height: 1.5; margin: 0;">2025 · about 6 months, with a fixed end date</p></div>
+<div style="flex: 1 1 200px;"><p class="mono" style="margin: 0 0 8px; color: #6B6B66;">Platform</p><p style="font-size: 17px; line-height: 1.5; margin: 0;">iPad app in about 11,000 coffeehouses</p></div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 40px 96px; margin-top: 80px;">
+<div style="flex: 0 1 auto; min-width: 180px;"><p style="font-size: 56px; font-weight: 500; letter-spacing: -0.03em; line-height: 1; margin: 0; color: #C2410C;">~$5M</p><p class="mono" style="margin: 12px 0 0; color: #6B6B66;">Yearly licensing cost removed</p></div>
+<div style="flex: 0 1 auto; min-width: 180px;"><p style="font-size: 56px; font-weight: 500; letter-spacing: -0.03em; line-height: 1; margin: 0; color: #C2410C;">10.9K</p><p class="mono" style="margin: 12px 0 0; color: #6B6B66;">Stores using the app</p></div>
+<div style="flex: 0 1 auto; min-width: 180px;"><p style="font-size: 56px; font-weight: 500; letter-spacing: -0.03em; line-height: 1; margin: 0; color: #C2410C;">530K</p><p class="mono" style="margin: 12px 0 0; color: #6B6B66;">Sessions a year, before the redesign</p></div>
+</div>
+</section>
+
+<section aria-label="Summary" style="padding-bottom: 160px; display: flex; flex-wrap: wrap; gap: 48px 96px;">
+<div style="flex: 2 1 520px; max-width: 640px;">
+<p class="mono" style="margin: 0 0 24px; color: #6B6B66;">In short</p>
+<p style="font-size: 22px; line-height: 1.55; margin: 0 0 18px;"><span style="color: rgb(107, 107, 102)">Problem.</span>&nbsp;The old licensed app cost about $5M a year, climbed with every device, and partners struggled to find anything in it.</p>
+<p style="font-size: 22px; line-height: 1.55; margin: 0 0 18px;"><span style="color: rgb(107, 107, 102)">Approach.</span> Started with an ambitious design consultant led concept, then scoped it down to a realistic MVP that still met partners’ needs.</p>
+<p style="font-size: 22px; line-height: 1.55; margin: 0;"><span style="color: #6B6B66;">Result.</span> Shipped on time and on budget, with clear categories and search one tap away on every screen.</p>
+</div>
+<nav aria-label="In this case study" style="flex: 1 1 220px;">
+<p class="mono" style="margin: 0 0 24px; color: #6B6B66;">Jump to</p>
+<div style="display: flex; flex-direction: column; align-items: flex-start; gap: 14px;"><a href="#problem" class="mono" style="text-decoration: none; border-bottom: 1px solid #DADAD5; padding-bottom: 2px;">Problem</a> <a href="#research" class="mono" style="text-decoration: none; border-bottom: 1px solid #DADAD5; padding-bottom: 2px;">Research</a> <a href="#decisions" class="mono" style="text-decoration: none; border-bottom: 1px solid #DADAD5; padding-bottom: 2px;">Decisions</a> <a href="#outcome" class="mono" style="text-decoration: none; border-bottom: 1px solid #DADAD5; padding-bottom: 2px;">Outcome</a> <a href="#learned" class="mono" style="text-decoration: none; border-bottom: 1px solid #DADAD5; padding-bottom: 2px;">What I learned</a></div>
+</nav>
+</section>
+
+<div>
+<section id="problem" style="position: relative; margin-bottom: 160px;">
+<p class="mono" style="margin: 0 0 16px; color: #C2410C;">// the problem</p>
+<h2 style="font-size: 44px; font-weight: 500; letter-spacing: -0.03em; line-height: 1.12; margin: 0 0 32px; max-width: 760px;">An expensive app that was hard to use</h2>
+<p style="font-size: 19px; line-height: 1.7; color: #55554F; margin: 0 0 16px; max-width: 640px;">Store partners opened the old app about 530,000 times a year across North America. It was one of Starbucks’ most used store apps. It was also licensed from a vendor for about $5M a year, a cost that grew with every device, and the license had a fixed end date.</p>
+<p style="font-size: 19px; line-height: 1.7; color: #55554F; margin: 0 0 16px; max-width: 640px;">The challenge: replace it before that date, while eliminating its major usability issues.</p>
+<p style="font-size: 19px; line-height: 1.7; color: #55554F; margin: 0 0 16px; max-width: 640px;">When I joined, a design consultant Starbucks was working with had already created an ambitious concept, with custom screens for each area of the app. Partners liked it, but it was far more than the CMS and the team could build before the license ran out.</p>
+<div style="display: flex; flex-wrap: wrap; align-items: flex-start; gap: 24px; margin-top: 56px;">
+<figure style="flex: 1 1 360px; margin: 0; min-width: 0;"><img src="../../public/images/store-resources/old-home.jpg" alt="The old app’s home screen: rows of identical green category tiles" class="shot" style="padding: 0; width: 100%; height: auto;"></figure>
+
+<figure style="flex: 1 1 360px; margin: 0; min-width: 0;"><img src="../../public/images/store-resources/old-folder.jpg" alt="The old app’s Train a Barista folder: a grid of identical PDF icons" class="shot" style="padding: 0; width: 100%; height: auto;"></figure>
+</div>
+<p class="mono" style="margin: 16px 0 0; color: #6B6B66;">The old app: Long flat menus that led to grids of identical document icons</p>
+<ol style="list-style: none; margin: 48px 0 0; padding: 0; border-bottom: 1px solid #DADAD5;"><li style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 32px; padding: 28px 0; border-top: 1px solid #DADAD5;"><span class="mono" style="flex: 0 0 40px; color: #6B6B66;">01</span><span style="flex: 0 0 280px; font-size: 22px; font-weight: 500; letter-spacing: -0.02em;">A flat structure</span><span style="flex: 1 1 320px; font-size: 18px; line-height: 1.6; color: #55554F;">Just two levels: dozens of folders, each holding a long grid of files.</span></li><li style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 32px; padding: 28px 0; border-top: 1px solid #DADAD5;"><span class="mono" style="flex: 0 0 40px; color: #6B6B66;">02</span><span style="flex: 0 0 280px; font-size: 22px; font-weight: 500; letter-spacing: -0.02em;">Everything looked the same</span><span style="flex: 1 1 320px; font-size: 18px; line-height: 1.6; color: #55554F;">Identical icons gave partners nothing to scan for. They had to read every title.</span></li><li style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 32px; padding: 28px 0; border-top: 1px solid #DADAD5;"><span class="mono" style="flex: 0 0 40px; color: #6B6B66;">03</span><span style="flex: 0 0 280px; font-size: 22px; font-weight: 500; letter-spacing: -0.02em;">Search didn’t help</span><span style="flex: 1 1 320px; font-size: 18px; line-height: 1.6; color: #55554F;">Results were hard to read and often missed what partners were looking for.</span></li></ol>
+</section>
+<section id="research" style="position: relative; margin-bottom: 160px;">
+<p class="mono" style="margin: 0 0 16px; color: #C2410C;">// research</p>
+<h2 style="font-size: 44px; font-weight: 500; letter-spacing: -0.03em; line-height: 1.12; margin: 0 0 32px; max-width: 760px;">Testing the structure first</h2>
+<p style="font-size: 19px; line-height: 1.7; color: #55554F; margin: 0 0 16px; max-width: 640px;">With our UX researcher, I ran a tree test of a new category structure with store partners before designing screens. The consultant’s concept tested well with partners, but it was too complex to build by the deadline. So I reworked the design around what the CMS and the team could deliver, and took Figma prototypes into coffeehouses to test with partners.</p>
+<ol style="list-style: none; margin: 48px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 12px;"><li style="flex: 1 1 170px; box-sizing: border-box; padding: 20px; border: 1px solid #DADAD5; border-radius: 8px; background: #FAFAF8;"><p class="mono" style="margin: 0 0 12px; color: #C2410C;">01</p><p style="font-size: 18px; font-weight: 500; letter-spacing: -0.01em; line-height: 1.3; margin: 0 0 8px;">Audit</p><p style="font-size: 15px; line-height: 1.5; color: #55554F; margin: 0;">Usage data and the old app’s structure, content and search</p></li><li style="flex: 1 1 170px; box-sizing: border-box; padding: 20px; border: 1px solid #DADAD5; border-radius: 8px; background: #FAFAF8;"><p class="mono" style="margin: 0 0 12px; color: #C2410C;">02</p><p style="font-size: 18px; font-weight: 500; letter-spacing: -0.01em; line-height: 1.3; margin: 0 0 8px;">Tree test</p><p style="font-size: 15px; line-height: 1.5; color: #55554F; margin: 0;">A new navigation tested with store partners</p></li><li style="flex: 1 1 170px; box-sizing: border-box; padding: 20px; border: 1px solid #DADAD5; border-radius: 8px; background: #FAFAF8;"><p class="mono" style="margin: 0 0 12px; color: #C2410C;">03</p><p style="font-size: 18px; font-weight: 500; letter-spacing: -0.01em; line-height: 1.3; margin: 0 0 8px;">Agency concept</p><p style="font-size: 15px; line-height: 1.5; color: #55554F; margin: 0;">Tested well, but too complex to build by the deadline</p></li><li style="flex: 1 1 170px; box-sizing: border-box; padding: 20px; border: 1px solid #DADAD5; border-radius: 8px; background: #FAFAF8;"><p class="mono" style="margin: 0 0 12px; color: #C2410C;">04</p><p style="font-size: 18px; font-weight: 500; letter-spacing: -0.01em; line-height: 1.3; margin: 0 0 8px;">Two templates</p><p style="font-size: 15px; line-height: 1.5; color: #55554F; margin: 0;">Rebuilt the design around what the CMS and team could ship</p></li><li style="flex: 1 1 170px; box-sizing: border-box; padding: 20px; border: 1px solid #DADAD5; border-radius: 8px; background: #FAFAF8;"><p class="mono" style="margin: 0 0 12px; color: #C2410C;">05</p><p style="font-size: 18px; font-weight: 500; letter-spacing: -0.01em; line-height: 1.3; margin: 0 0 8px;">Prototypes in stores</p><p style="font-size: 15px; line-height: 1.5; color: #55554F; margin: 0;">Figma prototypes tested with partners in coffeehouses</p></li></ol>
+<div style="display: flex; flex-wrap: wrap; align-items: flex-start; gap: 24px; margin-top: 72px;">
+<figure style="flex: 0 1 440px; margin: 0; min-width: 0;"><img src="../../public/images/store-resources/prototype-second-level.jpg" alt="Prototype of a second-level page: Fall content grouped into Promotional Guides, Promotional Tools, Promotional Training, Monthly Update and Communications Video" class="shot" style="padding: 0; width: 100%; height: auto;"><p class="mono" style="margin: 16px 0 0; color: #6B6B66;">A prototype second-level page, grouped by content type</p></figure>
+</div>
+</section>
+<section id="decisions" style="position: relative; margin-bottom: 160px;">
+<p class="mono" style="margin: 0 0 16px; color: #C2410C;">// key decisions</p>
+<h2 style="font-size: 44px; font-weight: 500; letter-spacing: -0.03em; line-height: 1.12; margin: 0 0 32px; max-width: 760px; margin-bottom: 72px;">Designed to ship by a fixed date</h2>
+<div style="margin-bottom: 120px;"><p class="mono" style="margin: 0 0 16px; color: #6B6B66;">Decision 01</p><h3 style="font-size: 30px; font-weight: 500; letter-spacing: -0.02em; line-height: 1.2; margin: 0 0 24px; max-width: 700px;">Two templates instead of many custom screens</h3><p style="font-size: 19px; line-height: 1.7; color: #55554F; margin: 0 0 16px; max-width: 640px;">Instead of the consultant’s custom screens, every page uses one of two templates. A first-level page, like Food, shows featured items and groups of resources. A second-level page, like Food Cards, lists content in labeled groups. Six content teams could fill them through the CMS, and engineers could build them in time.</p><div style="margin-top: 40px;"><div style="display: flex; flex-wrap: wrap; align-items: flex-start; gap: 24px;"><figure style="flex: 0 1 440px; margin: 0; min-width: 0;"><img src="../../public/images/store-resources/food.png" alt="Food, a first-level page with featured offerings and groups of resources" class="shot" style="padding: 0; width: 100%; height: auto;"><p class="mono" style="margin: 16px 0 0; color: #6B6B66;">First level: Food</p></figure><figure style="flex: 0 1 440px; margin: 0; min-width: 0;"><img src="../../public/images/store-resources/food-cards.png" alt="Food Cards, a second-level page listing items under Bagels, Egg Bites and Bakes, Breakfast Sandwiches and more" class="shot" style="padding: 0; width: 100%; height: auto;"><p class="mono" style="margin: 16px 0 0; color: #6B6B66;">Second level: Food Cards</p></figure></div></div></div><div style="margin-bottom: 120px;"><p class="mono" style="margin: 0 0 16px; color: #6B6B66;">Decision 02</p><h3 style="font-size: 30px; font-weight: 500; letter-spacing: -0.02em; line-height: 1.2; margin: 0 0 24px; max-width: 700px;">Categories partners recognize</h3><p style="font-size: 19px; line-height: 1.7; color: #55554F; margin: 0 0 16px; max-width: 640px;">Seven top-level categories, checked in the tree test, run from Beverage and Food to Training and Equipment. They live in a menu that opens from every screen, so partners can jump between areas without starting over.</p><div style="margin-top: 40px;"><div style="display: flex; flex-wrap: wrap; align-items: flex-start; gap: 24px;"><figure style="flex: 0 1 536px; margin: 0; min-width: 0;"><img src="../../public/images/store-resources/menu.png" alt="Menu with seven categories" class="shot" style="padding: 0; width: 100%; height: auto;"><p class="mono" style="margin: 16px 0 0; color: #6B6B66;">The menu, open from any screen</p></figure></div></div></div><div style="margin-bottom: 0px;"><p class="mono" style="margin: 0 0 16px; color: #6B6B66;">Decision 03</p><h3 style="font-size: 30px; font-weight: 500; letter-spacing: -0.02em; line-height: 1.2; margin: 0 0 24px; max-width: 700px;">Search one tap away, with results you can read</h3><p style="font-size: 19px; line-height: 1.7; color: #55554F; margin: 0 0 16px; max-width: 640px;">Search sits in the header of every screen. Behind it, a better search engine and cleaner results help partners find a recipe or a guide by name instead of digging through folders.</p><div style="margin-top: 40px;"><div style="display: flex; flex-wrap: wrap; align-items: flex-start; gap: 24px;"><figure style="flex: 0 1 536px; margin: 0; min-width: 0;"><img src="../../public/images/store-resources/beverage.png" alt="Beverage page with search and menu buttons in the header, featured offerings, Starbucks Standards and Resources" class="shot" style="padding: 0; width: 100%; height: auto;"><p class="mono" style="margin: 16px 0 0; color: #6B6B66;">Search in the header of every page</p></figure></div></div></div>
+</section>
+<section id="outcome" style="position: relative; margin-bottom: 160px;">
+<p class="mono" style="margin: 0 0 16px; color: #C2410C;">// the outcome</p>
+<h2 style="font-size: 44px; font-weight: 500; letter-spacing: -0.03em; line-height: 1.12; margin: 0 0 32px; max-width: 760px;">Shipped on time and on budget</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 48px 96px; margin: 56px 0 0; align-items: flex-end;">
+<div style="flex: 1 1 380px; max-width: 560px;">
+<p style="font-size: 19px; line-height: 1.7; color: #55554F; margin: 0 0 16px; max-width: 640px;">The new Store Resources replaced the licensed app before the license ended, removing about $5M a year in licensing costs that would only have grown.</p>
+<p style="font-size: 19px; line-height: 1.7; color: #55554F; margin: 0 0 16px; max-width: 640px; margin-bottom: 0;">Partners got clear categories, pages they can scan, and search on every screen. Because Starbucks now owns the app, it can keep improving it. AI-powered search is on the roadmap.</p>
+</div>
+<div style="flex: 0 1 auto;"><p style="font-size: 96px; font-weight: 500; letter-spacing: -0.04em; line-height: 1; margin: 0; color: #C2410C;">~$5M</p><p class="mono" style="margin: 12px 0 0; color: #6B6B66;">A year in licensing removed</p></div>
+</div>
+</section>
+<section id="learned" style="position: relative; margin-bottom: 120px;">
+<p class="mono" style="margin: 0 0 16px; color: #C2410C;">// what I learned</p>
+<h2 style="font-size: 44px; font-weight: 500; letter-spacing: -0.03em; line-height: 1.12; margin: 0 0 32px; max-width: 760px;">Two things I’d carry forward</h2>
+<ol style="list-style: none; margin: 48px 0 0; padding: 0; border-bottom: 1px solid #DADAD5;"><li style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 32px; padding: 28px 0; border-top: 1px solid #DADAD5;"><span class="mono" style="flex: 0 0 40px; color: #6B6B66;">01</span><span style="flex: 0 0 300px; font-size: 22px; font-weight: 500; letter-spacing: -0.02em;">A deadline is a design input</span><span style="flex: 1 1 320px; font-size: 18px; line-height: 1.6; color: #55554F;">Choosing two templates over a concept we couldn’t finish is why the app shipped on time.</span></li><li style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 32px; padding: 28px 0; border-top: 1px solid #DADAD5;"><span class="mono" style="flex: 0 0 40px; color: #6B6B66;">02</span><span style="flex: 0 0 300px; font-size: 22px; font-weight: 500; letter-spacing: -0.02em;">Templates need guardrails</span><span style="flex: 1 1 320px; font-size: 18px; line-height: 1.6; color: #55554F;">Without content governance, some lists grew too long. Next time I’d set limits with content teams from the start.</span></li></ol>
+</section>
+</div>
+
+<a href="06-playbuilder-desktop.html" style="display: block; text-decoration: none; padding: 64px 0 120px; border-top: 1px solid #DADAD5;">
+<p class="mono" style="margin: 0 0 20px; color: #6B6B66;">Next — Playbuilder</p>
+<p style="font-size: 44px; font-weight: 500; letter-spacing: -0.03em; line-height: 1.1; margin: 0 0 24px; max-width: 760px;">Transformed coffeehouse play calling with drag and drop simplicity. <span style="color: #C2410C;">→</span></p>
+<p class="mono" style="margin: 0; color: #C2410C;">Starbucks store iPad app</p>
+</a>
+
+</main>
+
+<footer id="contact" style="max-width: 1120px; margin: 0 auto; padding: 120px 32px 64px; border-top: 1px solid #DADAD5;">
+<p class="mono" style="margin: 0 0 32px; color: #6B6B66;">// say hello</p>
+<p style="font-size: clamp(40px, 5vw, 68px); font-weight: 500; letter-spacing: -0.035em; line-height: 1.08; margin: 0 0 40px; max-width: 900px;">Hiring a senior product designer? I'd like to hear about your team.</p>
+<p style="display: flex; flex-wrap: wrap; align-items: center; gap: 32px; margin: 0 0 120px; font-size: 20px;">
+<span style="display: inline-flex; align-items: center; gap: 12px;"><a href="mailto:contact@scottdesign.info" class="more" style="color: #C2410C; border-color: #C2410C; font-size: 20px;">contact@scottdesign.info</a><button type="button" class="copy" onClick="{{ copyEmail }}" aria-label="{{ copyAria }}" title="{{ copyAria }}"><sc-if value="{{ copyIdle }}" hint-placeholder-val="{{ true }}"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"></rect><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"></path></svg></sc-if><sc-if value="{{ copyDone }}" hint-placeholder-val="{{ false }}"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"></path></svg></sc-if></button><span class="sr" aria-live="polite">{{ copyStatus }}</span></span>
+<a href="https://www.linkedin.com/in/scottdandersen/" target="_blank" rel="noopener" class="more" style="font-size: 20px;">LinkedIn</a>
+<a href="../../public/Scott-Andersen-Resume.pdf" target="_blank" rel="noopener" aria-label="Resume (PDF, opens in a new tab)" class="more" style="display: inline-flex; align-items: baseline; gap: 6px; font-size: 20px;">Resume<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#C2410C" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" style="flex: none; display: block; width: 0.72em; height: 0.72em;"><path d="M2 22L22 2M8 2h14v14"></path></svg></a>
+</p>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px;">
+<p class="mono" style="margin: 0; color: #6B6B66;">Designed by me in Figma. Built in React and TypeScript, pairing with Claude Code.</p>
+<p class="mono" style="margin: 0; color: #6B6B66;">Seattle, WA</p>
+</div>
+</footer>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":9800}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const EMAIL = 'contact@scottdesign.info';
+    const copied = (this.state || {}).copied || null;
+    const copyEmail = async () => {
+      try { await navigator.clipboard.writeText(EMAIL); this.setState({ copied: 'ok' }); }
+      catch (e) { this.setState({ copied: 'fail' }); }
+      clearTimeout(this._copyTimer);
+      this._copyTimer = setTimeout(() => this.setState({ copied: null }), 2000);
+    };
+    const copyAria = copied === 'ok' ? 'Email address copied' : copied === 'fail' ? 'Copy failed, select the address instead' : 'Copy email address';
+    const copyVals = { copyEmail, copyIdle: copied !== 'ok', copyDone: copied === 'ok', copyAria, copyStatus: copied ? copyAria : '' };
+    return copyVals;
+  }
+}
+</script>
+</body>
+</html>

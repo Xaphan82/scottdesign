@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- Design reference exported from the Claude Design canvas. Canvas-only markup (x-dc, helmet, sc-if, {{ }} bindings, DCLogic script) is NOT part of the site: see CLAUDE.md. -->
+<meta charset="utf-8">
+<title>Eagle Prep case study</title>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap">
+<style>
+html{scroll-behavior:smooth}@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}[id]{scroll-margin-top:88px}
+body{margin:0;background:#F1F1EE}
+a{color:#1A1A1A}a:hover{color:#C2410C}
+.mono{font-family:'JetBrains Mono',monospace;font-size:13px;letter-spacing:0.02em;color:#1A1A1A}
+.ph{background:#E5E5E1;border-radius:6px;display:flex;align-items:flex-end;padding:24px;box-sizing:border-box;font-family:'JetBrains Mono',monospace;font-size:13px;color:#6B6B66}
+.more{font-size:16px;font-weight:500;text-decoration:none;border-bottom:1px solid #1A1A1A;padding-bottom:3px}
+.tbd{background:#FEF3C7;color:#78350F;border-radius:3px;padding:0 4px}
+.copy{font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:0.02em;color:#1A1A1A;background:transparent;border:1px solid #DADAD5;border-radius:999px;display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;padding:0;cursor:pointer;transition:all .18s ease}
+.copy:hover,.copy:focus-visible{border-color:#C2410C;color:#C2410C}.copy svg{display:block}
+.shot{display:block;width:100%;height:auto;box-sizing:border-box;background:#FFFFFF;border:1px solid #DADAD5;border-radius:8px;padding:16px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+</style>
+</helmet>
+<div style="font-family: 'Inter Tight', system-ui, sans-serif; color: #1A1A1A; background: #F1F1EE; width: 100%;">
+
+<header style="position: sticky; top: 0; z-index: 10; background: #F1F1EE; border-bottom: 1px solid #DADAD5;">
+<div style="max-width: 1120px; margin: 0 auto; padding: 22px 32px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px;">
+<a href="01-home-desktop.html" style="font-size: 16px; font-weight: 600; text-decoration: none;">Scott Andersen</a>
+<nav aria-label="Main" style="display: flex; align-items: center; flex-wrap: wrap; gap: 32px; font-size: 15px;">
+<a href="01-home-desktop.html#selected-work" style="text-decoration: none;">Work</a>
+<a href="01-home-desktop.html#about" style="text-decoration: none;">About</a>
+<a href="../../public/Scott-Andersen-Resume.pdf" target="_blank" rel="noopener" aria-label="Resume (PDF, opens in a new tab)" style="display: inline-flex; align-items: baseline; gap: 6px; text-decoration: none;">Resume<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#C2410C" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" style="flex: none; display: block; width: 0.72em; height: 0.72em;"><path d="M2 22L22 2M8 2h14v14"></path></svg></a>
+<a href="#contact" style="text-decoration: none; color: #C2410C;">Get in touch</a>
+</nav>
+</div>
+</header>
+
+<main style="max-width: 1120px; margin: 0 auto; padding: 0 32px;">
+
+<section style="padding: 96px 0 120px;">
+<a href="01-home-desktop.html#work-eagle-prep" class="mono" style="display: inline-block; text-decoration: none; color: #6B6B66; margin-bottom: 64px;">← All work</a>
+<p class="mono" style="margin: 0 0 28px;">Eagle Prep <span style="color: #6B6B66;">/ Digital Control Inc</span></p>
+<h1 style="font-size: clamp(44px, 6vw, 76px); font-weight: 500; letter-spacing: -0.035em; line-height: 1.04; margin: 0 0 36px; max-width: 980px;">Cut device assembly time by 51% with one guided workflow.</h1>
+<p style="font-size: 21px; line-height: 1.6; color: #55554F; margin: 0 0 80px; max-width: 680px;">I redesigned the software Digital Control uses to set up, test and configure its AIM device in manufacturing, turning a flat list of 15 functions into a three-step process with real-time scan feedback.</p>
+<img src="../../public/images/eagle-prep/assembly-setup.png" alt="The redesigned Assembly setup screen, with a three-step progress bar and fields for serial number and MAC addresses" class="shot" style="padding: 24px; width: 980px; height: 667px">
+<p class="mono" style="margin: 16px 0 0; color: #6B6B66;">Step 1 of 3, Assembly setup</p>
+</section>
+
+<section aria-label="At a glance" style="padding-bottom: 120px;">
+<div style="display: flex; flex-wrap: wrap; gap: 32px 48px; padding: 32px 0; border-top: 1px solid #DADAD5; border-bottom: 1px solid #DADAD5;">
+<div style="flex: 1 1 200px;"><p class="mono" style="margin: 0 0 8px; color: #6B6B66;">Role</p><p style="font-size: 17px; line-height: 1.5; margin: 0;">Sole UX designer, research through developer handoff</p></div>
+<div style="flex: 1 1 200px;"><p class="mono" style="margin: 0 0 8px; color: #6B6B66;">Team</p><p style="font-size: 17px; line-height: 1.5; margin: 0;">Product managers, engineers, software QA</p></div>
+<div style="flex: 1 1 200px;"><p class="mono" style="margin: 0 0 8px; color: #6B6B66;">Timeline</p><p style="font-size: 17px; line-height: 1.5; margin: 0;">6-month MVP, 2019–2020</p></div>
+<div style="flex: 1 1 200px;"><p class="mono" style="margin: 0 0 8px; color: #6B6B66;">Tools</p><p style="font-size: 17px; line-height: 1.5; margin: 0;">Sketch, InVision, Adobe InDesign</p></div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 40px 96px; margin-top: 80px;">
+<div style="flex: 0 1 auto; min-width: 200px;"><p style="font-size: 56px; font-weight: 500; letter-spacing: -0.03em; line-height: 1; margin: 0; color: #C2410C;">51%</p><p class="mono" style="margin: 12px 0 0; color: #6B6B66;">Less assembly time</p></div>
+<div style="flex: 0 1 auto; min-width: 200px;"><p style="font-size: 56px; font-weight: 500; letter-spacing: -0.03em; line-height: 1; margin: 0; color: #C2410C;">15 → 3</p><p class="mono" style="margin: 12px 0 0; color: #6B6B66;">Loose functions to guided steps</p></div>
+<div style="flex: 0 1 auto; min-width: 200px;"><p style="font-size: 56px; font-weight: 500; letter-spacing: -0.03em; line-height: 1; margin: 0; color: #C2410C;">3</p><p class="mono" style="margin: 12px 0 0; color: #6B6B66;">Departments on one workflow</p></div>
+</div>
+</section>
+
+<section aria-label="Summary" style="padding-bottom: 160px; display: flex; flex-wrap: wrap; gap: 48px 96px;">
+<div style="flex: 2 1 520px; max-width: 640px;">
+<p class="mono" style="margin: 0 0 24px; color: #6B6B66;">In short</p>
+<p style="font-size: 22px; line-height: 1.55; margin: 0 0 18px;"><span style="color: #6B6B66;">Problem.</span> Three departments shared one tool with 15 unordered functions and failures that explained nothing.</p>
+<p style="font-size: 22px; line-height: 1.55; margin: 0 0 18px;"><span style="color: #6B6B66;">Approach.</span> Interviews and a day on the floor with each department, then a shared map of who does what, in what order.</p>
+<p style="font-size: 22px; line-height: 1.55; margin: 0;"><span style="color: #6B6B66;">Result.</span> A guided three-step workflow built for bar code scanners, and 51% less assembly time.</p>
+</div>
+<nav aria-label="In this case study" style="flex: 1 1 220px;">
+<p class="mono" style="margin: 0 0 24px; color: #6B6B66;">Jump to</p>
+<div style="display: flex; flex-direction: column; align-items: flex-start; gap: 14px;"><a href="#problem" class="mono" style="text-decoration: none; border-bottom: 1px solid #DADAD5; padding-bottom: 2px;">Problem</a> <a href="#research" class="mono" style="text-decoration: none; border-bottom: 1px solid #DADAD5; padding-bottom: 2px;">Research</a> <a href="#workflow" class="mono" style="text-decoration: none; border-bottom: 1px solid #DADAD5; padding-bottom: 2px;">Workflow</a> <a href="#decisions" class="mono" style="text-decoration: none; border-bottom: 1px solid #DADAD5; padding-bottom: 2px;">Decisions</a> <a href="#engineering" class="mono" style="text-decoration: none; border-bottom: 1px solid #DADAD5; padding-bottom: 2px;">Engineering lens</a> <a href="#outcome" class="mono" style="text-decoration: none; border-bottom: 1px solid #DADAD5; padding-bottom: 2px;">Outcome</a> <a href="#reflection" class="mono" style="text-decoration: none; border-bottom: 1px solid #DADAD5; padding-bottom: 2px;">What I'd do today</a></div>
+</nav>
+</section>
+
+<div>
+<section id="problem" style="position: relative; margin-bottom: 160px;">
+<p class="mono" style="margin: 0 0 16px; color: #C2410C;">// the problem</p>
+<h2 style="font-size: 44px; font-weight: 500; letter-spacing: -0.03em; line-height: 1.12; margin: 0 0 32px; max-width: 760px;">Fifteen buttons and no workflow</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 48px 64px; align-items: flex-start;">
+<div style="flex: 1 1 420px; max-width: 640px;">
+<p style="font-size: 19px; line-height: 1.7; color: #55554F; margin: 0 0 16px; max-width: 640px;">Developers built the original setup tool. It did its job, but it was one long list of 15 functions, each separate from the others, in no particular order.</p>
+<p style="font-size: 19px; line-height: 1.7; color: #55554F; margin: 0 0 16px; max-width: 640px;">Each department had to know which buttons were theirs and remember the order to use them. Nothing showed where a device was in the build.</p>
+<p style="font-size: 19px; line-height: 1.7; color: #55554F; margin: 0 0 16px; max-width: 640px; margin-bottom: 0;">When an input or step failed, the app reported the failure with little or no explanation.</p>
+</div>
+<figure style="flex: 0 0 260px; margin: 0;"><img src="../../public/images/eagle-prep/original-app.png" alt="The original Eagle Prep app: a single list of 15 function buttons" class="shot"><p class="mono" style="margin: 16px 0 0; color: #6B6B66;">Before: the original app</p></figure>
+</div>
+</section>
+<section id="research" style="position: relative; margin-bottom: 160px;">
+<p class="mono" style="margin: 0 0 16px; color: #C2410C;">// what I learned</p>
+<h2 style="font-size: 44px; font-weight: 500; letter-spacing: -0.03em; line-height: 1.12; margin: 0 0 32px; max-width: 760px;">Interviews and shadowing on the floor</h2>
+<p style="font-size: 19px; line-height: 1.7; color: #55554F; margin: 0 0 16px; max-width: 640px;">I interviewed managers and employees in assembly, quality assurance and customer support, then spent a full day observing one person in each department.</p>
+<ol style="list-style: none; margin: 48px 0 0; padding: 0; border-bottom: 1px solid #DADAD5;"><li style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 32px; padding: 28px 0; border-top: 1px solid #DADAD5;"><span class="mono" style="flex: 0 0 40px; color: #6B6B66;">01</span><span style="flex: 0 0 300px; font-size: 22px; font-weight: 500; letter-spacing: -0.02em;">Builds happen in batches</span><span style="flex: 1 1 320px; font-size: 18px; line-height: 1.6; color: #55554F;">Assemblers build at least five units at a time, so every repeated action is multiplied. Automation matters.</span></li><li style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 32px; padding: 28px 0; border-top: 1px solid #DADAD5;"><span class="mono" style="flex: 0 0 40px; color: #6B6B66;">02</span><span style="flex: 0 0 300px; font-size: 22px; font-weight: 500; letter-spacing: -0.02em;">Scanners, not keyboards</span><span style="flex: 1 1 320px; font-size: 18px; line-height: 1.6; color: #55554F;">Most data is entered with a bar code scanner. Every input screen had to be built for scanning.</span></li><li style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 32px; padding: 28px 0; border-top: 1px solid #DADAD5;"><span class="mono" style="flex: 0 0 40px; color: #6B6B66;">03</span><span style="flex: 0 0 300px; font-size: 22px; font-weight: 500; letter-spacing: -0.02em;">Unclear steps cause errors</span><span style="flex: 1 1 320px; font-size: 18px; line-height: 1.6; color: #55554F;">When steps and responsibilities weren't clear, the result was mistakes and extra training.</span></li><li style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 32px; padding: 28px 0; border-top: 1px solid #DADAD5;"><span class="mono" style="flex: 0 0 40px; color: #6B6B66;">04</span><span style="flex: 0 0 300px; font-size: 22px; font-weight: 500; letter-spacing: -0.02em;">Made to work, not to test or repair</span><span style="flex: 1 1 320px; font-size: 18px; line-height: 1.6; color: #55554F;">Quality assurance and customer support were frustrated by products built to work, but not to be tested or repaired.</span></li></ol>
+</section>
+<section id="workflow" style="position: relative; margin-bottom: 160px;">
+<p class="mono" style="margin: 0 0 16px; color: #C2410C;">// the workflow</p>
+<h2 style="font-size: 44px; font-weight: 500; letter-spacing: -0.03em; line-height: 1.12; margin: 0 0 32px; max-width: 760px;">Three steps, each with a clear owner</h2>
+<p style="font-size: 19px; line-height: 1.7; color: #55554F; margin: 0 0 16px; max-width: 640px;">Each department mapped the features they used on sticky notes, then connected them in the order they used them. A company-wide workflow emerged: three core steps, each broken into sub-steps.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 24px; margin: 56px 0 0;">
+<img src="../../public/images/eagle-prep/workflow-sticky-notes.jpg" alt="Sticky notes arranged in columns, mapping each department's steps in sequence" class="shot" style="flex: 1 1 400px; width: auto; min-width: 0; padding: 0; aspect-ratio: 830 / 403; object-fit: cover;">
+<img src="../../public/images/eagle-prep/feature-usage-sticky-notes.jpg" alt="Printed screens of the original app annotated with sticky notes about feature use" class="shot" style="flex: 1 1 400px; width: auto; min-width: 0; padding: 0; aspect-ratio: 830 / 403; object-fit: cover;">
+</div>
+<p class="mono" style="margin: 16px 0 0; color: #6B6B66;">Mapping exercises with each department</p>
+<div style="overflow-x: auto; margin: 72px 0 0;"><div style="position: relative; width: 960px; height: 472px;">
+<svg role="img" aria-label="From Assembly setup to Finished goods testing, when setup is done" width="48" height="8" viewBox="0 0 48 8" preserveAspectRatio="none" style="position: absolute; left: 288px; top: 58px; width: 48px; height: 8px; overflow: visible; fill: none; stroke: #6B6B66; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><defs><marker id="eagle-arrow-1" orient="auto" markerWidth="5" markerHeight="5" refX="2" refY="2" overflow="visible"><path d="M0 0 L4 2 L0 4 Z" fill="#6B6B66" stroke="none" style="stroke: none; fill: #6B6B66"></path></marker></defs><path d="M 0 4 L 44 4" marker-end="url(#eagle-arrow-1)"></path></svg>
+<svg role="img" aria-label="From Finished goods testing to Configuration, when tests pass" width="48" height="8" viewBox="0 0 48 8" preserveAspectRatio="none" style="position: absolute; left: 624px; top: 58px; width: 48px; height: 8px; overflow: visible; fill: none; stroke: #6B6B66; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><defs><marker id="eagle-arrow-2" orient="auto" markerWidth="5" markerHeight="5" refX="2" refY="2" overflow="visible"><path d="M0 0 L4 2 L0 4 Z" fill="#6B6B66" stroke="none" style="stroke: none; fill: #6B6B66"></path></marker></defs><path d="M 0 4 L 44 4" marker-end="url(#eagle-arrow-2)"></path></svg>
+<svg role="img" aria-label="From Assembly setup to Bad scan, on a scan error" width="8" height="86" viewBox="0 0 8 86" preserveAspectRatio="none" style="position: absolute; left: 140px; top: 314px; width: 8px; height: 86px; overflow: visible; fill: none; stroke: #C2410C; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 6 6"><defs><marker id="eagle-arrow-3" orient="auto" markerWidth="5" markerHeight="5" refX="2" refY="2" overflow="visible"><path d="M0 0 L4 2 L0 4 Z" fill="#C2410C" stroke="none" style="stroke: none; fill: #C2410C"></path></marker></defs><path d="M 4 0 L 4 82" marker-end="url(#eagle-arrow-3)"></path></svg>
+<svg role="img" aria-label="From Finished goods testing to Failed test, when a test fails" width="8" height="140" viewBox="0 0 8 140" preserveAspectRatio="none" style="position: absolute; left: 476px; top: 260px; width: 8px; height: 140px; overflow: visible; fill: none; stroke: #C2410C; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 6 6"><defs><marker id="eagle-arrow-4" orient="auto" markerWidth="5" markerHeight="5" refX="2" refY="2" overflow="visible"><path d="M0 0 L4 2 L0 4 Z" fill="#C2410C" stroke="none" style="stroke: none; fill: #C2410C"></path></marker></defs><path d="M 4 0 L 4 136" marker-end="url(#eagle-arrow-4)"></path></svg>
+<svg role="img" aria-label="From Configuration to Shipped, when configuration is complete" width="8" height="86" viewBox="0 0 8 86" preserveAspectRatio="none" style="position: absolute; left: 812px; top: 314px; width: 8px; height: 86px; overflow: visible; fill: none; stroke: #15803D; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><defs><marker id="eagle-arrow-5" orient="auto" markerWidth="5" markerHeight="5" refX="2" refY="2" overflow="visible"><path d="M0 0 L4 2 L0 4 Z" fill="#15803D" stroke="none" style="stroke: none; fill: #15803D"></path></marker></defs><path d="M 4 0 L 4 82" marker-end="url(#eagle-arrow-5)"></path></svg>
+<div style="position: absolute; box-sizing: border-box; display: flex; align-items: center; border-radius: 8px; left: 0px; top: 32px; width: 288px; height: 60px; padding: 8px 16px; background: #FAFAF8; border: 1px solid #DADAD5;"><span><span class="mono" style="color: #C2410C;">1</span>&nbsp; <b style="font-size: 17px; font-weight: 500;">Assembly setup</b></span></div>
+<div style="position: absolute; box-sizing: border-box; display: flex; align-items: center; border-radius: 8px; left: 0px; top: 108px; width: 288px; height: 44px; padding: 4px 16px; border: 1px solid #DADAD5; font-size: 15px; line-height: 18px; color: #55554F;">Scan serial number</div>
+<div style="position: absolute; box-sizing: border-box; display: flex; align-items: center; border-radius: 8px; left: 0px; top: 162px; width: 288px; height: 44px; padding: 4px 16px; border: 1px solid #DADAD5; font-size: 15px; line-height: 18px; color: #55554F;">Scan Ethernet, Wi-Fi and Bluetooth MACs</div>
+<div style="position: absolute; box-sizing: border-box; display: flex; align-items: center; border-radius: 8px; left: 0px; top: 216px; width: 288px; height: 44px; padding: 4px 16px; border: 1px solid #DADAD5; font-size: 15px; line-height: 18px; color: #55554F;">Enter main board revision</div>
+<div style="position: absolute; box-sizing: border-box; display: flex; align-items: center; border-radius: 8px; left: 0px; top: 270px; width: 288px; height: 44px; padding: 4px 16px; border: 1px solid #DADAD5; font-size: 15px; line-height: 18px; color: #55554F;">Automated device setup</div>
+<div style="position: absolute; box-sizing: border-box; display: flex; align-items: center; border-radius: 8px; left: 336px; top: 32px; width: 288px; height: 60px; padding: 8px 16px; background: #FAFAF8; border: 1px solid #DADAD5;"><span><span class="mono" style="color: #C2410C;">2</span>&nbsp; <b style="font-size: 17px; font-weight: 500;">Finished goods testing</b></span></div>
+<div style="position: absolute; box-sizing: border-box; display: flex; align-items: center; border-radius: 8px; left: 336px; top: 108px; width: 288px; height: 44px; padding: 4px 16px; border: 1px solid #DADAD5; font-size: 15px; line-height: 18px; color: #55554F;">Run self test</div>
+<div style="position: absolute; box-sizing: border-box; display: flex; align-items: center; border-radius: 8px; left: 336px; top: 162px; width: 288px; height: 44px; padding: 4px 16px; border: 1px solid #DADAD5; font-size: 15px; line-height: 18px; color: #55554F;">Run manufacturing test</div>
+<div style="position: absolute; box-sizing: border-box; display: flex; align-items: center; border-radius: 8px; left: 336px; top: 216px; width: 288px; height: 44px; padding: 4px 16px; border: 1px solid #DADAD5; font-size: 15px; line-height: 18px; color: #55554F;">Review test results</div>
+<div style="position: absolute; box-sizing: border-box; display: flex; align-items: center; border-radius: 8px; left: 672px; top: 32px; width: 288px; height: 60px; padding: 8px 16px; background: #FAFAF8; border: 1px solid #DADAD5;"><span><span class="mono" style="color: #C2410C;">3</span>&nbsp; <b style="font-size: 17px; font-weight: 500;">Configuration</b></span></div>
+<div style="position: absolute; box-sizing: border-box; display: flex; align-items: center; border-radius: 8px; left: 672px; top: 108px; width: 288px; height: 44px; padding: 4px 16px; border: 1px solid #DADAD5; font-size: 15px; line-height: 18px; color: #55554F;">Install licenses</div>
+<div style="position: absolute; box-sizing: border-box; display: flex; align-items: center; border-radius: 8px; left: 672px; top: 162px; width: 288px; height: 44px; padding: 4px 16px; border: 1px solid #DADAD5; font-size: 15px; line-height: 18px; color: #55554F;">Edit configuration</div>
+<div style="position: absolute; box-sizing: border-box; display: flex; align-items: center; border-radius: 8px; left: 672px; top: 216px; width: 288px; height: 44px; padding: 4px 16px; border: 1px solid #DADAD5; font-size: 15px; line-height: 18px; color: #55554F;">Update software and firmware</div>
+<div style="position: absolute; box-sizing: border-box; display: flex; align-items: center; border-radius: 8px; left: 672px; top: 270px; width: 288px; height: 44px; padding: 4px 16px; border: 1px solid #DADAD5; font-size: 15px; line-height: 18px; color: #55554F;">Lock device</div>
+<div style="position: absolute; box-sizing: border-box; display: flex; align-items: center; border-radius: 8px; left: 0px; top: 400px; width: 288px; height: 72px; padding: 8px 16px; background: #FAFAF8; border: 1px solid #C2410C; font-size: 15px; line-height: 20px;"><span><b style="font-weight: 600;">Bad scan:</b> explains the problem and shows the correct format</span></div>
+<div style="position: absolute; box-sizing: border-box; display: flex; align-items: center; border-radius: 8px; left: 336px; top: 400px; width: 288px; height: 72px; padding: 8px 16px; background: #FAFAF8; border: 1px solid #C2410C; font-size: 15px; line-height: 20px;"><span><b style="font-weight: 600;">Failed test:</b> clearly explains the problem and steps to take</span></div>
+<div style="position: absolute; box-sizing: border-box; display: flex; align-items: center; border-radius: 8px; left: 672px; top: 400px; width: 288px; height: 72px; padding: 8px 16px; background: #FAFAF8; border: 1px solid #15803D; font-size: 15px; line-height: 20px;"><span><b style="font-weight: 600;">Shipped:</b> product is locked and on its way to the customer</span></div>
+<div class="mono" style="position: absolute; left: 0px; top: 0px; color: #6B6B66;">Assembly</div>
+<div class="mono" style="position: absolute; left: 336px; top: 0px; color: #6B6B66;">Quality assurance</div>
+<div class="mono" style="position: absolute; left: 672px; top: 0px; color: #6B6B66;">Device configuration</div>
+<div class="mono" style="position: absolute; left: 158px; top: 348px; color: #C2410C;">scan error</div>
+<div class="mono" style="position: absolute; left: 494px; top: 321px; color: #C2410C;">fails</div>
+<div class="mono" style="position: absolute; left: 830px; top: 348px; color: #15803D;">complete</div>
+</div></div>
+<p class="mono" style="margin: 24px 0 0; color: #6B6B66;">Every step has an owner and a next step. Failures explain themselves; success ends with a locked, shipped unit.</p>
+</section>
+<section id="decisions" style="position: relative; margin-bottom: 160px;">
+<p class="mono" style="margin: 0 0 16px; color: #C2410C;">// key decisions</p>
+<h2 style="font-size: 44px; font-weight: 500; letter-spacing: -0.03em; line-height: 1.12; margin: 0 0 32px; max-width: 760px; margin-bottom: 72px;">Designed for the factory floor</h2>
+<div style="margin-bottom: 120px;"><p class="mono" style="margin: 0 0 16px; color: #6B6B66;">Decision 01</p><h3 style="font-size: 30px; font-weight: 500; letter-spacing: -0.02em; line-height: 1.2; margin: 0 0 24px; max-width: 700px;">Guide each step instead of listing every function</h3><p style="font-size: 19px; line-height: 1.7; color: #55554F; margin: 0 0 16px; max-width: 640px; margin-bottom: 40px;">The new app walks a device through Assembly setup, Finished goods testing and Configuration, with a progress bar showing where it is. Repeated actions run automatically, so assemblers building five units at a time no longer click through each one in order.</p><img src="../../public/images/eagle-prep/assembly-setup.png" alt="Assembly setup screen with the three-step progress bar at the top" class="shot" style="padding: 24px; width: 88%;"><p class="mono" style="margin: 16px 0 0; color: #6B6B66;">The progress bar keeps every unit’s place in the build visible</p></div><div style="margin-bottom: 120px;"><p class="mono" style="margin: 0 0 16px; color: #6B6B66;">Decision 02</p><h3 style="font-size: 30px; font-weight: 500; letter-spacing: -0.02em; line-height: 1.2; margin: 0 0 24px; max-width: 700px;">Make scanning the main input, with instant feedback</h3><p style="font-size: 19px; line-height: 1.7; color: #55554F; margin: 0 0 16px; max-width: 640px; margin-bottom: 40px;">Every input screen was built for bar code scanners. Each scan is checked as it happens and the cursor moves to the next field on its own. When a scan is wrong, the app explains the problem and shows the correct format. The original app only reported a failure.</p><div style="background: #FFFFFF; border: 1px solid #DADAD5; border-radius: 10px; padding: 32px 36px; margin: 0 12% 0 0;"><p class="mono" style="margin: 0 0 24px; color: #6B6B66;">Assembly setup</p><div style="display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 12px 20px; align-items: center;"><span style="font-size: 16px;">Serial number</span><div style="display: flex; align-items: center; gap: 8px; height: 44px; box-sizing: border-box; padding: 0 14px; border: 1px solid #DADAD5; border-radius: 6px; background: #FFFFFF;"><span style="flex: 1 1 auto; font-family: 'JetBrains Mono', monospace; font-size: 15px; color: #1A1A1A;">90001102</span><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#15803D" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"></path></svg></div><span style="font-size: 16px;">Ethernet MAC address</span><div style="display: flex; align-items: center; gap: 8px; height: 44px; box-sizing: border-box; padding: 0 14px; border: 1px solid #DADAD5; border-radius: 6px; background: #FFFFFF;"><span style="flex: 1 1 auto; font-family: 'JetBrains Mono', monospace; font-size: 15px; color: #1A1A1A;">00:1B:63:84:45:E6</span><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#15803D" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"></path></svg></div><span style="font-size: 16px;">Wi-Fi MAC address</span><div style="display: flex; align-items: center; gap: 8px; height: 44px; box-sizing: border-box; padding: 0 14px; border: 2px solid #B42318; border-radius: 6px; background: #FFFFFF;"><span style="flex: 1 1 auto; font-family: 'JetBrains Mono', monospace; font-size: 15px; color: #1A1A1A;">001B638445E7</span><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#B42318" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M12 7.5v5.5"></path><path d="M12 16.5v.01"></path></svg></div><p style="grid-column: 2; margin: -4px 0 4px; font-size: 14px; line-height: 1.45; color: #B42318;">This isn't a valid MAC address. Use six pairs separated by colons, for example 00:1B:63:84:45:E7.</p><span style="font-size: 16px;">Bluetooth MAC address</span><div style="display: flex; align-items: center; gap: 8px; height: 44px; box-sizing: border-box; padding: 0 14px; border: 1px solid #DADAD5; border-radius: 6px; background: #F1F1EE;"><span style="flex: 1 1 auto; font-family: 'JetBrains Mono', monospace; font-size: 15px; color: #6B6B66;">Waiting for scan…</span></div></div></div><p class="mono" style="margin: 16px 0 0; color: #6B6B66;">A bad scan says what’s wrong and how to fix it</p></div><div style="margin-bottom: 0;"><p class="mono" style="margin: 0 0 16px; color: #6B6B66;">Decision 03</p><h3 style="font-size: 30px; font-weight: 500; letter-spacing: -0.02em; line-height: 1.2; margin: 0 0 24px; max-width: 700px;">Group the tools each department needs after assembly</h3><p style="font-size: 19px; line-height: 1.7; color: #55554F; margin: 0 0 16px; max-width: 640px; margin-bottom: 40px;">After assembly, the remaining tools are grouped by purpose (Advanced, Configuration, Testing, and Software and firmware) instead of one long list, so quality assurance and customer support can go straight to what they need.</p><img src="../../public/images/eagle-prep/post-assembly-menu.png" alt="The redesigned post-assembly menu, with tools grouped under Advanced, Configuration, Testing, and Software and firmware" class="shot" style="padding: 24px; width: 88%;"><p class="mono" style="margin: 16px 0 0; color: #6B6B66;">Post-assembly menu</p></div>
+</section>
+<section id="engineering" style="position: relative; margin-bottom: 160px;">
+<p class="mono" style="margin: 0 0 16px; color: #C2410C;">// engineering lens</p>
+<h2 style="font-size: 44px; font-weight: 500; letter-spacing: -0.03em; line-height: 1.12; margin: 0 0 32px; max-width: 760px;">Where 13 years as a developer changed the result</h2>
+<p style="font-size: 19px; line-height: 1.7; color: #55554F; margin: 0 0 16px; max-width: 640px;">This was my first product design project after 13 years as a software developer. I wrote design specifications the developers could build from directly, including how each scanned field is checked and what each error says.</p>
+<p style="font-size: 19px; line-height: 1.7; color: #55554F; margin: 0 0 16px; max-width: 640px;">Knowing how the software would be built helped me design automation the team could ship on a tight hardware timeline.</p>
+</section>
+<section id="outcome" style="position: relative; margin-bottom: 160px;">
+<p class="mono" style="margin: 0 0 16px; color: #C2410C;">// the outcome</p>
+<h2 style="font-size: 44px; font-weight: 500; letter-spacing: -0.03em; line-height: 1.12; margin: 0 0 32px; max-width: 760px;">Faster builds, clearer ownership</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 48px 96px; margin-top: 48px; align-items: flex-end;">
+<div style="flex: 1 1 380px; max-width: 560px;">
+<p style="font-size: 19px; line-height: 1.7; color: #55554F; margin: 0 0 16px; max-width: 640px;">Assembly time dropped by 51%. The final design exceeded its usability requirements and improved productivity for every department involved.</p>
+<p style="font-size: 19px; line-height: 1.7; color: #55554F; margin: 0 0 16px; max-width: 640px; margin-bottom: 0;">I worked with visual designers on the final look and handed the developers comprehensive design specifications.</p>
+</div>
+<div style="flex: 0 1 auto;"><p style="font-size: 96px; font-weight: 500; letter-spacing: -0.04em; line-height: 1; margin: 0; color: #C2410C;">51%</p><p class="mono" style="margin: 12px 0 0; color: #6B6B66;">Less assembly time</p></div>
+</div>
+</section>
+<section id="reflection" style="position: relative; margin-bottom: 120px;">
+<p class="mono" style="margin: 0 0 16px; color: #C2410C;">// what I'd do today</p>
+<h2 style="font-size: 44px; font-weight: 500; letter-spacing: -0.03em; line-height: 1.12; margin: 0 0 32px; max-width: 760px;">Taking it further</h2>
+<p style="font-size: 19px; line-height: 1.7; color: #55554F; margin: 0 0 16px; max-width: 640px;">With what I've learned since, here's what I'd add now:</p>
+<ol style="list-style: none; margin: 48px 0 0; padding: 0; border-bottom: 1px solid #DADAD5;"><li style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 32px; padding: 28px 0; border-top: 1px solid #DADAD5;"><span class="mono" style="flex: 0 0 40px; color: #6B6B66;">01</span><span style="flex: 0 0 300px; font-size: 22px; font-weight: 500; letter-spacing: -0.02em;">A history for every unit</span><span style="flex: 1 1 320px; font-size: 18px; line-height: 1.6; color: #55554F;">Who did each step, when, and with what result, so any device can be traced from assembly to customer.</span></li><li style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 32px; padding: 28px 0; border-top: 1px solid #DADAD5;"><span class="mono" style="flex: 0 0 40px; color: #6B6B66;">02</span><span style="flex: 0 0 300px; font-size: 22px; font-weight: 500; letter-spacing: -0.02em;">A clear path for failed units</span><span style="flex: 1 1 320px; font-size: 18px; line-height: 1.6; color: #55554F;">From a failed test to rework to retest, with the reason recorded at each step.</span></li><li style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 32px; padding: 28px 0; border-top: 1px solid #DADAD5;"><span class="mono" style="flex: 0 0 40px; color: #6B6B66;">03</span><span style="flex: 0 0 300px; font-size: 22px; font-weight: 500; letter-spacing: -0.02em;">A view of the whole batch</span><span style="flex: 1 1 320px; font-size: 18px; line-height: 1.6; color: #55554F;">Assemblers build five or more at a time, so show every unit's progress side by side.</span></li><li style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 32px; padding: 28px 0; border-top: 1px solid #DADAD5;"><span class="mono" style="flex: 0 0 40px; color: #6B6B66;">04</span><span style="flex: 0 0 300px; font-size: 22px; font-weight: 500; letter-spacing: -0.02em;">Measure errors, not just time</span><span style="flex: 1 1 320px; font-size: 18px; line-height: 1.6; color: #55554F;">Track bad scans and rework alongside assembly time to see where the process still breaks.</span></li></ol>
+</section>
+</div>
+
+<a href="04-store-resources-desktop.html" style="display: block; text-decoration: none; padding: 64px 0 120px; border-top: 1px solid #DADAD5;">
+<p class="mono" style="margin: 0 0 20px; color: #6B6B66;">Next — Store Resources</p>
+<p style="font-size: 44px; font-weight: 500; letter-spacing: -0.03em; line-height: 1.1; margin: 0 0 24px; max-width: 760px;">Cut $5M a year in licensing by redesigning a core store app. <span style="color: #C2410C;">→</span></p>
+<p class="mono" style="margin: 0; color: #C2410C;">Starbucks store iPad app</p>
+</a>
+
+</main>
+
+<footer id="contact" style="max-width: 1120px; margin: 0 auto; padding: 120px 32px 64px; border-top: 1px solid #DADAD5;">
+<p class="mono" style="margin: 0 0 32px; color: #6B6B66;">// say hello</p>
+<p style="font-size: clamp(40px, 5vw, 68px); font-weight: 500; letter-spacing: -0.035em; line-height: 1.08; margin: 0 0 40px; max-width: 900px;">Hiring a senior product designer? I'd like to hear about your team.</p>
+<p style="display: flex; flex-wrap: wrap; align-items: center; gap: 32px; margin: 0 0 120px; font-size: 20px;">
+<span style="display: inline-flex; align-items: center; gap: 12px;"><a href="mailto:contact@scottdesign.info" class="more" style="color: #C2410C; border-color: #C2410C; font-size: 20px;">contact@scottdesign.info</a><button type="button" class="copy" onClick="{{ copyEmail }}" aria-label="{{ copyAria }}" title="{{ copyAria }}"><sc-if value="{{ copyIdle }}" hint-placeholder-val="{{ true }}"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"></rect><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"></path></svg></sc-if><sc-if value="{{ copyDone }}" hint-placeholder-val="{{ false }}"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"></path></svg></sc-if></button><span class="sr" aria-live="polite">{{ copyStatus }}</span></span>
+<a href="https://www.linkedin.com/in/scottdandersen/" target="_blank" rel="noopener" class="more" style="font-size: 20px;">LinkedIn</a>
+<a href="../../public/Scott-Andersen-Resume.pdf" target="_blank" rel="noopener" aria-label="Resume (PDF, opens in a new tab)" class="more" style="display: inline-flex; align-items: baseline; gap: 6px; font-size: 20px;">Resume<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#C2410C" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" style="flex: none; display: block; width: 0.72em; height: 0.72em;"><path d="M2 22L22 2M8 2h14v14"></path></svg></a>
+</p>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px;">
+<p class="mono" style="margin: 0; color: #6B6B66;">Designed by me in Figma. Built in React and TypeScript, pairing with Claude Code.</p>
+<p class="mono" style="margin: 0; color: #6B6B66;">Seattle, WA</p>
+</div>
+</footer>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":9800}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const EMAIL = 'contact@scottdesign.info';
+    const copied = (this.state || {}).copied || null;
+    const copyEmail = async () => {
+      try { await navigator.clipboard.writeText(EMAIL); this.setState({ copied: 'ok' }); }
+      catch (e) { this.setState({ copied: 'fail' }); }
+      clearTimeout(this._copyTimer);
+      this._copyTimer = setTimeout(() => this.setState({ copied: null }), 2000);
+    };
+    const copyAria = copied === 'ok' ? 'Email address copied' : copied === 'fail' ? 'Copy failed, select the address instead' : 'Copy email address';
+    const copyVals = { copyEmail, copyIdle: copied !== 'ok', copyDone: copied === 'ok', copyAria, copyStatus: copied ? copyAria : '' };
+    return copyVals;
+  }
+}
+</script>
+</body>
+</html>

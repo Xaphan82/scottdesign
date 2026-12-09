@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- Design reference exported from the Claude Design canvas. Canvas-only markup (x-dc, helmet, sc-if, {{ }} bindings, DCLogic script) is NOT part of the site: see CLAUDE.md. -->
+<meta charset="utf-8">
+<title>Playbuilder case study</title>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap">
+<style>
+html{scroll-behavior:smooth}@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}[id]{scroll-margin-top:88px}
+body{margin:0;background:#F1F1EE}
+a{color:#1A1A1A}a:hover{color:#C2410C}
+.mono{font-family:'JetBrains Mono',monospace;font-size:13px;letter-spacing:0.02em;color:#1A1A1A}
+.ph{background:#E5E5E1;border-radius:6px;display:flex;align-items:flex-end;padding:24px;box-sizing:border-box;font-family:'JetBrains Mono',monospace;font-size:13px;color:#6B6B66}
+.more{font-size:16px;font-weight:500;text-decoration:none;border-bottom:1px solid #1A1A1A;padding-bottom:3px}
+.tbd{background:#FEF3C7;color:#78350F;border-radius:3px;padding:0 4px}
+.copy{font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:0.02em;color:#1A1A1A;background:transparent;border:1px solid #DADAD5;border-radius:999px;display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;padding:0;cursor:pointer;transition:all .18s ease}
+.copy:hover,.copy:focus-visible{border-color:#C2410C;color:#C2410C}.copy svg{display:block}
+.shot{display:block;width:100%;height:auto;box-sizing:border-box;background:#FFFFFF;border:1px solid #DADAD5;border-radius:8px;padding:16px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+</style>
+</helmet>
+<div style="font-family: 'Inter Tight', system-ui, sans-serif; color: #1A1A1A; background: #F1F1EE; width: 100%;">
+
+<header style="position: sticky; top: 0; z-index: 10; background: #F1F1EE; border-bottom: 1px solid #DADAD5;">
+<div style="max-width: 1120px; margin: 0 auto; padding: 22px 32px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px;">
+<a href="01-home-desktop.html" style="font-size: 16px; font-weight: 600; text-decoration: none;">Scott Andersen</a>
+<nav aria-label="Main" style="display: flex; align-items: center; flex-wrap: wrap; gap: 32px; font-size: 15px;">
+<a href="01-home-desktop.html#selected-work" style="text-decoration: none;">Work</a>
+<a href="01-home-desktop.html#about" style="text-decoration: none;">About</a>
+<a href="../../public/Scott-Andersen-Resume.pdf" target="_blank" rel="noopener" aria-label="Resume (PDF, opens in a new tab)" style="display: inline-flex; align-items: baseline; gap: 6px; text-decoration: none;">Resume<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#C2410C" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" style="flex: none; display: block; width: 0.72em; height: 0.72em;"><path d="M2 22L22 2M8 2h14v14"></path></svg></a>
+<a href="#contact" style="text-decoration: none; color: #C2410C;">Get in touch</a>
+</nav>
+</div>
+</header>
+
+<main style="max-width: 1120px; margin: 0 auto; padding: 0 32px;">
+
+<section style="padding: 96px 0 120px;">
+<a href="01-home-desktop.html#work-playbuilder" class="mono" style="display: inline-block; text-decoration: none; color: #6B6B66; margin-bottom: 64px;">← All work</a>
+<p class="mono" style="margin: 0 0 28px;">Playbuilder <span style="color: #6B6B66;">/ Starbucks</span></p>
+<h1 style="font-size: clamp(44px, 6vw, 76px); font-weight: 500; letter-spacing: -0.035em; line-height: 1.04; margin: 0 0 36px; max-width: 1000px;">Transformed coffeehouse play calling with drag and drop simplicity.</h1>
+<p style="font-size: 21px; line-height: 1.6; color: #55554F; margin: 0 0 80px; max-width: 700px;">Playbuilder is the iPad app that Starbucks store leaders use to place partners in to positions and set their routines, called a play. I led UX design for a faster way to adjust a play mid-shift: right on the coffeehouse floor map.</p>
+<div style="display: flex; flex-wrap: wrap; align-items: flex-start; gap: 24px;"><figure style="flex: 0 1 440px; margin: 0; min-width: 0;"><img src="../../public/images/playbuilder/drag-partner.png" alt="Flex play screen: a partner is dragged from one position to another on the coffeehouse floor map" class="shot" style="padding: 0; width: 100%; height: auto;"><p class="mono" style="margin: 16px 0 0; color: #6B6B66;">Drag a partner to a new position</p></figure><figure style="flex: 0 1 440px; margin: 0; min-width: 0;"><img src="../../public/images/playbuilder/drag-routine.png" alt="Flex play screen: a Blended Beverage Routine is dragged onto position 2 on the floor map" class="shot" style="padding: 0; width: 100%; height: auto;"><p class="mono" style="margin: 16px 0 0; color: #6B6B66;">Drag a routine onto a partner</p></figure></div>
+</section>
+
+<section aria-label="At a glance" style="padding-bottom: 120px;">
+<div style="display: flex; flex-wrap: wrap; gap: 32px 48px; padding: 32px 0; border-top: 1px solid #DADAD5; border-bottom: 1px solid #DADAD5;">
+<div style="flex: 1 1 200px;"><p class="mono" style="margin: 0 0 8px; color: #6B6B66;">Role</p><p style="font-size: 17px; line-height: 1.5; margin: 0;">Lead UX designer</p></div>
+<div style="flex: 1 1 200px;"><p class="mono" style="margin: 0 0 8px; color: #6B6B66;">Team</p><p style="font-size: 17px; line-height: 1.5; margin: 0;">Product manager, contract designer, UX researcher, development team</p></div>
+<div style="flex: 1 1 200px;"><p class="mono" style="margin: 0 0 8px; color: #6B6B66;">Timeline</p><p style="font-size: 17px; line-height: 1.5; margin: 0;">2022 · 4 months</p></div>
+<div style="flex: 1 1 200px;"><p class="mono" style="margin: 0 0 8px; color: #6B6B66;">Platform</p><p style="font-size: 17px; line-height: 1.5; margin: 0;">iPad app used in Starbucks coffeehouses</p></div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 40px 96px; margin-top: 80px;">
+<div style="flex: 0 1 auto; min-width: 180px;"><p style="font-size: 56px; font-weight: 500; letter-spacing: -0.03em; line-height: 1; margin: 0; color: #C2410C;">73%</p><p class="mono" style="margin: 12px 0 0; color: #6B6B66;">Less time to deploy partners</p></div>
+<div style="flex: 0 1 auto; min-width: 180px;"><p style="font-size: 56px; font-weight: 500; letter-spacing: -0.03em; line-height: 1; margin: 0; color: #C2410C;">90%</p><p class="mono" style="margin: 12px 0 0; color: #6B6B66;">Of the time, the right partners were above the fold</p></div>
+<div style="flex: 0 1 auto; min-width: 180px;"><p style="font-size: 56px; font-weight: 500; letter-spacing: -0.03em; line-height: 1; margin: 0; color: #C2410C;">1 screen</p><p class="mono" style="margin: 12px 0 0; color: #6B6B66;">For every play change, no round trips</p></div>
+</div>
+</section>
+
+<section aria-label="Summary" style="padding-bottom: 160px; display: flex; flex-wrap: wrap; gap: 48px 96px;">
+<div style="flex: 2 1 520px; max-width: 640px;">
+<p class="mono" style="margin: 0 0 24px; color: #6B6B66;">In short</p>
+<p style="font-size: 22px; line-height: 1.55; margin: 0 0 18px;"><span style="color: #6B6B66;">Problem.</span> Every change to a play meant leaving the floor map for a long list, with little information and many repeated taps.</p>
+<p style="font-size: 22px; line-height: 1.55; margin: 0 0 18px;"><span style="color: #6B6B66;">Approach.</span> Interviews and surveys with store partners, then multiple rounds of usability testing on iPad prototypes, in coffeehouses.</p>
+<p style="font-size: 22px; line-height: 1.55; margin: 0;"><span style="color: #6B6B66;">Result.</span> Flexing a play became drag and drop on the map, with tapping for partners who can’t drag, and deploying partners took 73% less time.</p>
+</div>
+<nav aria-label="In this case study" style="flex: 1 1 220px;">
+<p class="mono" style="margin: 0 0 24px; color: #6B6B66;">Jump to</p>
+<div style="display: flex; flex-direction: column; align-items: flex-start; gap: 14px;"><a href="#problem" class="mono" style="text-decoration: none; border-bottom: 1px solid #DADAD5; padding-bottom: 2px;">Problem</a> <a href="#research" class="mono" style="text-decoration: none; border-bottom: 1px solid #DADAD5; padding-bottom: 2px;">Research</a> <a href="#decisions" class="mono" style="text-decoration: none; border-bottom: 1px solid #DADAD5; padding-bottom: 2px;">Decisions</a> <a href="#outcome" class="mono" style="text-decoration: none; border-bottom: 1px solid #DADAD5; padding-bottom: 2px;">Outcome</a> <a href="#learned" class="mono" style="text-decoration: none; border-bottom: 1px solid #DADAD5; padding-bottom: 2px;">What I learned</a></div>
+</nav>
+</section>
+
+<div>
+<section id="problem" style="position: relative; margin-bottom: 160px;">
+<p class="mono" style="margin: 0 0 16px; color: #C2410C;">// the problem</p>
+<h2 style="font-size: 44px; font-weight: 500; letter-spacing: -0.03em; line-height: 1.12; margin: 0 0 32px; max-width: 760px;">Every change meant leaving the map</h2>
+<p style="font-size: 19px; line-height: 1.7; color: #55554F; margin: 0 0 16px; max-width: 640px;">Playcallers, the store managers and shift supervisors who run the floor, make quick calls as staffing and customer demand shift through the day. Playbuilder already recommended a play for the number of partners on the floor, but adjusting it was slow.</p>
+<p style="font-size: 19px; line-height: 1.7; color: #55554F; margin: 0 0 16px; max-width: 640px;">To change one position, a playcaller left the floor map for a full-screen list of every partner, picked a name, and came back. Then did it again for the next position.</p>
+<div style="display: flex; flex-wrap: wrap; align-items: flex-start; gap: 24px; margin-top: 56px;">
+<figure style="flex: 1 1 360px; margin: 0; min-width: 0;"><img src="../../public/images/playbuilder/before-floor-map.png" alt="The original Playbuilder home screen: a floor map with three assigned partners" class="shot" style="padding: 0; width: 100%; height: auto;"></figure>
+<div aria-hidden="true" style="flex: 0 0 auto; align-self: center; font-size: 28px; color: #C2410C; line-height: 1;">⇄</div>
+<figure style="flex: 1 1 360px; margin: 0; min-width: 0;"><img src="../../public/images/playbuilder/before-partner-list.png" alt="The original Change partner screen: a full-screen list of partner names" class="shot" style="padding: 0; width: 100%; height: auto;"></figure>
+</div>
+<p class="mono" style="margin: 16px 0 0; color: #6B6B66;">Before: each change went from the map to a full-screen list and back</p>
+<ol style="list-style: none; margin: 48px 0 0; padding: 0; border-bottom: 1px solid #DADAD5;"><li style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 32px; padding: 28px 0; border-top: 1px solid #DADAD5;"><span class="mono" style="flex: 0 0 40px; color: #6B6B66;">01</span><span style="flex: 0 0 280px; font-size: 22px; font-weight: 500; letter-spacing: -0.02em;">Leaving the context</span><span style="flex: 1 1 320px; font-size: 18px; line-height: 1.6; color: #55554F;">The decision happened on a separate screen, away from the floor map it affected.</span></li><li style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 32px; padding: 28px 0; border-top: 1px solid #DADAD5;"><span class="mono" style="flex: 0 0 40px; color: #6B6B66;">02</span><span style="flex: 0 0 280px; font-size: 22px; font-weight: 500; letter-spacing: -0.02em;">Not enough information</span><span style="flex: 1 1 320px; font-size: 18px; line-height: 1.6; color: #55554F;">Playcallers didn’t have what they needed at hand to make the call quickly.</span></li><li style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 32px; padding: 28px 0; border-top: 1px solid #DADAD5;"><span class="mono" style="flex: 0 0 40px; color: #6B6B66;">03</span><span style="flex: 0 0 280px; font-size: 22px; font-weight: 500; letter-spacing: -0.02em;">Repetitive actions</span><span style="flex: 1 1 320px; font-size: 18px; line-height: 1.6; color: #55554F;">A few changes meant the same round trip again and again, mid-rush.</span></li></ol>
+</section>
+<section id="research" style="position: relative; margin-bottom: 160px;">
+<p class="mono" style="margin: 0 0 16px; color: #C2410C;">// research</p>
+<h2 style="font-size: 44px; font-weight: 500; letter-spacing: -0.03em; line-height: 1.12; margin: 0 0 32px; max-width: 760px;">Testing on the iPad, in the coffeehouse</h2>
+<p style="font-size: 19px; line-height: 1.7; color: #55554F; margin: 0 0 16px; max-width: 640px;">I worked with our UX researcher to interview and survey store partners about how plays change during a shift. Then we took interactive iPad prototypes into coffeehouses and watched playcallers use them, round after round, with changes after each.</p>
+<ol style="list-style: none; margin: 48px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 12px;"><li style="flex: 1 1 170px; box-sizing: border-box; padding: 20px; border: 1px solid #DADAD5; border-radius: 8px; background: #FAFAF8;"><p class="mono" style="margin: 0 0 12px; color: #C2410C;">01</p><p style="font-size: 18px; font-weight: 500; letter-spacing: -0.01em; line-height: 1.3; margin: 0 0 8px;">Interviews and surveys</p><p style="font-size: 15px; line-height: 1.5; color: #55554F; margin: 0;">With store partners, to understand how plays change during a shift</p></li><li style="flex: 1 1 170px; box-sizing: border-box; padding: 20px; border: 1px solid #DADAD5; border-radius: 8px; background: #FAFAF8;"><p class="mono" style="margin: 0 0 12px; color: #C2410C;">02</p><p style="font-size: 18px; font-weight: 500; letter-spacing: -0.01em; line-height: 1.3; margin: 0 0 8px;">iPad prototypes</p><p style="font-size: 15px; line-height: 1.5; color: #55554F; margin: 0;">Interactive prototypes of drag and drop on the floor map</p></li><li style="flex: 1 1 170px; box-sizing: border-box; padding: 20px; border: 1px solid #DADAD5; border-radius: 8px; background: #FAFAF8;"><p class="mono" style="margin: 0 0 12px; color: #C2410C;">03</p><p style="font-size: 18px; font-weight: 500; letter-spacing: -0.01em; line-height: 1.3; margin: 0 0 8px;">In-store usability testing</p><p style="font-size: 15px; line-height: 1.5; color: #55554F; margin: 0;">Tested in coffeehouses, on the iPad playcallers use</p></li><li style="flex: 1 1 170px; box-sizing: border-box; padding: 20px; border: 1px solid #DADAD5; border-radius: 8px; background: #FAFAF8;"><p class="mono" style="margin: 0 0 12px; color: #C2410C;">04</p><p style="font-size: 18px; font-weight: 500; letter-spacing: -0.01em; line-height: 1.3; margin: 0 0 8px;">Iterate</p><p style="font-size: 15px; line-height: 1.5; color: #55554F; margin: 0;">Regrouped partners, cleared screen space, added tap to assign</p></li><li style="flex: 1 1 170px; box-sizing: border-box; padding: 20px; border: 1px solid #DADAD5; border-radius: 8px; background: #FAFAF8;"><p class="mono" style="margin: 0 0 12px; color: #C2410C;">05</p><p style="font-size: 18px; font-weight: 500; letter-spacing: -0.01em; line-height: 1.3; margin: 0 0 8px;">Refine and release</p><p style="font-size: 15px; line-height: 1.5; color: #55554F; margin: 0;">Tested again after each change, then readied for release</p></li></ol>
+<div style="display: flex; flex-wrap: wrap; align-items: flex-start; gap: 24px; margin-top: 72px;">
+<figure style="flex: 1 1 260px; margin: 0; min-width: 0;"><img src="../../public/images/playbuilder/iteration-original.png" alt="Original design: floor map with partners listed below" class="shot" style="padding: 0; width: 100%; height: auto;"><p style="font-size: 17px; font-weight: 500; margin: 16px 0 4px;">Original</p><p style="font-size: 15px; line-height: 1.5; color: #55554F; margin: 0;">The map, with changes made on another screen.</p></figure>
+<figure style="flex: 1 1 260px; margin: 0; min-width: 0;"><img src="../../public/images/playbuilder/iteration-first.png" alt="First iteration: all of today’s partners shown above the floor map" class="shot" style="padding: 0; width: 100%; height: auto;"><p style="font-size: 17px; font-weight: 500; margin: 16px 0 4px;">First iteration</p><p style="font-size: 15px; line-height: 1.5; color: #55554F; margin: 0;">An all-in-one view, with many ways to see partners.</p></figure>
+<figure style="flex: 1 1 260px; margin: 0; min-width: 0;"><img src="../../public/images/playbuilder/iteration-later.png" alt="Later iteration: partners grouped into tabs above a larger floor map" class="shot" style="padding: 0; width: 100%; height: auto;"><p style="font-size: 17px; font-weight: 500; margin: 16px 0 4px;">Later iteration</p><p style="font-size: 15px; line-height: 1.5; color: #55554F; margin: 0;">Clearer grouping and affordances, and more room for the map.</p></figure>
+</div>
+</section>
+<section id="decisions" style="position: relative; margin-bottom: 160px;">
+<p class="mono" style="margin: 0 0 16px; color: #C2410C;">// key decisions</p>
+<h2 style="font-size: 44px; font-weight: 500; letter-spacing: -0.03em; line-height: 1.12; margin: 0 0 32px; max-width: 760px; margin-bottom: 72px;">Designed for a mid-rush decision</h2>
+<div style="margin-bottom: 120px;"><p class="mono" style="margin: 0 0 16px; color: #6B6B66;">Decision 01</p><h3 style="font-size: 30px; font-weight: 500; letter-spacing: -0.02em; line-height: 1.2; margin: 0 0 24px; max-width: 700px;">Flex the recommended play right on the floor map</h3><p style="font-size: 19px; line-height: 1.7; color: #55554F; margin: 0 0 16px; max-width: 640px;">The recommended play stays the starting point. Flex Play turns the map into the workspace: partners drag straight into positions, and the map shows which positions are open and how many remain as you move them.</p><div style="margin-top: 40px;"><div style="display: flex; flex-wrap: wrap; align-items: flex-start; gap: 24px;"><figure style="flex: 0 1 360px; margin: 0; min-width: 0;"><img src="../../public/images/playbuilder/recommended-play.png" alt="Playbuilder home screen showing the recommended play on the floor map, with a Flex Play button" class="shot" style="padding: 0; width: 100%; height: auto;"><p class="mono" style="margin: 16px 0 0; color: #6B6B66;">The recommended play, one tap from flexing</p></figure><figure style="flex: 0 1 360px; margin: 0; min-width: 0;"><img src="../../public/images/playbuilder/drag-partner.png" alt="Dragging a partner to a new position on the floor map" class="shot" style="padding: 0; width: 100%; height: auto;"><p class="mono" style="margin: 16px 0 0; color: #6B6B66;">Positions show what’s open as you drag</p></figure></div></div></div><div style="margin-bottom: 120px;"><p class="mono" style="margin: 0 0 16px; color: #6B6B66;">Decision 02</p><h3 style="font-size: 30px; font-weight: 500; letter-spacing: -0.02em; line-height: 1.2; margin: 0 0 24px; max-width: 700px;">Drag for speed, tap for access</h3><p style="font-size: 19px; line-height: 1.7; color: #55554F; margin: 0 0 16px; max-width: 640px;">Dragging tested as the most intuitive way to make a change. But in-store testing showed it was hard for partners with limited motor function. So every change can also be made by tapping a position and choosing a partner from a panel beside the map.</p><div style="margin-top: 40px;"><div style="display: flex; flex-wrap: wrap; align-items: flex-start; gap: 24px;"><figure style="flex: 0 1 536px; margin: 0; min-width: 0;"><img src="../../public/images/playbuilder/assign-partner-panel.png" alt="Tapping a position opens an Assign Partner panel beside the floor map, grouped by this daypart and outside the daypart" class="shot" style="padding: 0; width: 100%; height: auto;"><p class="mono" style="margin: 16px 0 0; color: #6B6B66;">Tap a position to assign from a panel</p></figure></div></div></div><div style="margin-bottom: 120px;"><p class="mono" style="margin: 0 0 16px; color: #6B6B66;">Decision 03</p><h3 style="font-size: 30px; font-weight: 500; letter-spacing: -0.02em; line-height: 1.2; margin: 0 0 24px; max-width: 700px;">Put the most likely partners first, without hiding the rare ones</h3><p style="font-size: 19px; line-height: 1.7; color: #55554F; margin: 0 0 16px; max-width: 640px;">Partners are grouped by who is working this daypart, outside it, not scheduled, or borrowed. Sorting by daypart put the partners a playcaller needed above the fold at least 90% of the time.</p><p style="font-size: 19px; line-height: 1.7; color: #55554F; margin: 0 0 16px; max-width: 640px;">Borrowed partners, who normally work at another store, were the hardest case. They rarely come up, but when they do, a playcaller needs to find and add one quickly, so they get their own group instead of a hidden search.</p><div style="margin-top: 40px;"><div style="display: flex; flex-wrap: wrap; align-items: flex-start; gap: 24px;"><figure style="flex: 0 1 440px; margin: 0; min-width: 0;"><img src="../../public/images/playbuilder/iteration-later.png" alt="Assign play screen with tabs for This daypart, Outside this daypart, Not scheduled and Borrowed" class="shot" style="padding: 0; width: 100%; height: auto;"><p class="mono" style="margin: 16px 0 0; color: #6B6B66;">Groups by daypart, with borrowed partners one tap away</p></figure></div></div></div><div style="margin-bottom: 0px;"><p class="mono" style="margin: 0 0 16px; color: #6B6B66;">Decision 04</p><h3 style="font-size: 30px; font-weight: 500; letter-spacing: -0.02em; line-height: 1.2; margin: 0 0 24px; max-width: 700px;">Move routines the same way</h3><p style="font-size: 19px; line-height: 1.7; color: #55554F; margin: 0 0 16px; max-width: 640px;">Routines, the tasks each partner owns, use the same drag and drop: pick one up and drop it on a position, or drag it to the trash. One interaction for people and tasks keeps the whole play fast to adjust.</p><div style="margin-top: 40px;"><div style="display: flex; flex-wrap: wrap; align-items: flex-start; gap: 24px;"><figure style="flex: 0 1 536px; margin: 0; min-width: 0;"><img src="../../public/images/playbuilder/drag-routine.png" alt="Dragging a Blended Beverage Routine onto position 2" class="shot" style="padding: 0; width: 100%; height: auto;"><p class="mono" style="margin: 16px 0 0; color: #6B6B66;">Drag a routine onto a partner</p></figure></div></div></div>
+</section>
+<section id="outcome" style="position: relative; margin-bottom: 160px;">
+<p class="mono" style="margin: 0 0 16px; color: #C2410C;">// the outcome</p>
+<h2 style="font-size: 44px; font-weight: 500; letter-spacing: -0.03em; line-height: 1.12; margin: 0 0 32px; max-width: 760px;">Playcalling became quick, and even fun</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 48px 96px; margin: 56px 0 0; align-items: flex-end;">
+<div style="flex: 1 1 380px; max-width: 560px;">
+<p style="font-size: 19px; line-height: 1.7; color: #55554F; margin: 0 0 16px; max-width: 640px;">Deploying partners in the coffeehouse took 73% less time. Coffeehouse partners loved the feature and said it made playcalling a fun and rewarding experience.</p>
+<p style="font-size: 19px; line-height: 1.7; color: #55554F; margin: 0 0 16px; max-width: 640px; margin-bottom: 0;">Drag and drop shipped in about four months. I stayed on Playbuilder for about a year, designing and releasing more features.</p>
+</div>
+<div style="flex: 0 1 auto;"><p style="font-size: 96px; font-weight: 500; letter-spacing: -0.04em; line-height: 1; margin: 0; color: #C2410C;">73%</p><p class="mono" style="margin: 12px 0 0; color: #6B6B66;">Less time to deploy partners</p></div>
+</div>
+</section>
+<section id="learned" style="position: relative; margin-bottom: 120px;">
+<p class="mono" style="margin: 0 0 16px; color: #C2410C;">// what I learned</p>
+<h2 style="font-size: 44px; font-weight: 500; letter-spacing: -0.03em; line-height: 1.12; margin: 0 0 32px; max-width: 760px;">Two things I’d do again</h2>
+<ol style="list-style: none; margin: 48px 0 0; padding: 0; border-bottom: 1px solid #DADAD5;"><li style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 32px; padding: 28px 0; border-top: 1px solid #DADAD5;"><span class="mono" style="flex: 0 0 40px; color: #6B6B66;">01</span><span style="flex: 0 0 300px; font-size: 22px; font-weight: 500; letter-spacing: -0.02em;">Watch what people do</span><span style="flex: 1 1 320px; font-size: 18px; line-height: 1.6; color: #55554F;">Playcallers showed us what worked through their actions in the store, not just through what they told us.</span></li><li style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 32px; padding: 28px 0; border-top: 1px solid #DADAD5;"><span class="mono" style="flex: 0 0 40px; color: #6B6B66;">02</span><span style="flex: 0 0 300px; font-size: 22px; font-weight: 500; letter-spacing: -0.02em;">Solve it together</span><span style="flex: 1 1 320px; font-size: 18px; line-height: 1.6; color: #55554F;">The best ideas came from working through problems with store partners, research and engineering together.</span></li></ol>
+</section>
+</div>
+
+<a href="08-partner-hub-desktop.html" style="display: block; text-decoration: none; padding: 64px 0 120px; border-top: 1px solid #DADAD5;">
+<p class="mono" style="margin: 0 0 20px; color: #6B6B66;">Next — Partner Hub</p>
+<p style="font-size: 44px; font-weight: 500; letter-spacing: -0.03em; line-height: 1.1; margin: 0 0 24px; max-width: 760px;">Rebuilt Starbucks’ intranet around partners’ top tasks. <span style="color: #C2410C;">→</span></p>
+<p class="mono" style="margin: 0; color: #C2410C;">Starbucks intranet redesign</p>
+</a>
+
+</main>
+
+<footer id="contact" style="max-width: 1120px; margin: 0 auto; padding: 120px 32px 64px; border-top: 1px solid #DADAD5;">
+<p class="mono" style="margin: 0 0 32px; color: #6B6B66;">// say hello</p>
+<p style="font-size: clamp(40px, 5vw, 68px); font-weight: 500; letter-spacing: -0.035em; line-height: 1.08; margin: 0 0 40px; max-width: 900px;">Hiring a senior product designer? I'd like to hear about your team.</p>
+<p style="display: flex; flex-wrap: wrap; align-items: center; gap: 32px; margin: 0 0 120px; font-size: 20px;">
+<span style="display: inline-flex; align-items: center; gap: 12px;"><a href="mailto:contact@scottdesign.info" class="more" style="color: #C2410C; border-color: #C2410C; font-size: 20px;">contact@scottdesign.info</a><button type="button" class="copy" onClick="{{ copyEmail }}" aria-label="{{ copyAria }}" title="{{ copyAria }}"><sc-if value="{{ copyIdle }}" hint-placeholder-val="{{ true }}"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"></rect><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"></path></svg></sc-if><sc-if value="{{ copyDone }}" hint-placeholder-val="{{ false }}"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"></path></svg></sc-if></button><span class="sr" aria-live="polite">{{ copyStatus }}</span></span>
+<a href="https://www.linkedin.com/in/scottdandersen/" target="_blank" rel="noopener" class="more" style="font-size: 20px;">LinkedIn</a>
+<a href="../../public/Scott-Andersen-Resume.pdf" target="_blank" rel="noopener" aria-label="Resume (PDF, opens in a new tab)" class="more" style="display: inline-flex; align-items: baseline; gap: 6px; font-size: 20px;">Resume<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#C2410C" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" style="flex: none; display: block; width: 0.72em; height: 0.72em;"><path d="M2 22L22 2M8 2h14v14"></path></svg></a>
+</p>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px;">
+<p class="mono" style="margin: 0; color: #6B6B66;">Designed by me in Figma. Built in React and TypeScript, pairing with Claude Code.</p>
+<p class="mono" style="margin: 0; color: #6B6B66;">Seattle, WA</p>
+</div>
+</footer>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":9800}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const EMAIL = 'contact@scottdesign.info';
+    const copied = (this.state || {}).copied || null;
+    const copyEmail = async () => {
+      try { await navigator.clipboard.writeText(EMAIL); this.setState({ copied: 'ok' }); }
+      catch (e) { this.setState({ copied: 'fail' }); }
+      clearTimeout(this._copyTimer);
+      this._copyTimer = setTimeout(() => this.setState({ copied: null }), 2000);
+    };
+    const copyAria = copied === 'ok' ? 'Email address copied' : copied === 'fail' ? 'Copy failed, select the address instead' : 'Copy email address';
+    const copyVals = { copyEmail, copyIdle: copied !== 'ok', copyDone: copied === 'ok', copyAria, copyStatus: copied ? copyAria : '' };
+    return copyVals;
+  }
+}
+</script>
+</body>
+</html>

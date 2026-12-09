@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- Design reference exported from the Claude Design canvas. Canvas-only markup (x-dc, helmet, sc-if, {{ }} bindings, DCLogic script) is NOT part of the site: see CLAUDE.md. -->
+<meta charset="utf-8">
+<title>Portfolio home, minimal</title>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap">
+<style>
+.btn2{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 20px;box-sizing:border-box;border-radius:8px;background:transparent;border:1px solid #1A1A1A;color:#1A1A1A;font-family:inherit;font-size:16px;font-weight:500;cursor:pointer;transition:border-color .18s ease,color .18s ease,background-color .18s ease}.btn2:hover,.btn2:focus-visible{border-color:#C2410C;color:#C2410C;background:rgba(194,65,12,0.06)}.btn2:focus-visible{outline:2px solid #C2410C;outline-offset:3px}@media (prefers-reduced-motion:reduce){.btn2{transition:none}}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;box-sizing:border-box;border-radius:8px;background:#C2410C;border:1px solid #C2410C;color:#FFFFFF !important;font-size:16px;font-weight:500;text-decoration:none;transition:background-color .18s ease,border-color .18s ease}.btn:hover,.btn:focus-visible{background:#9A3412;border-color:#9A3412}.btn .arw{display:inline-block;transition:transform .18s ease}.btn:hover .arw{transform:translateX(3px)}.btn:focus-visible{outline:2px solid #C2410C;outline-offset:3px}@media (prefers-reduced-motion:reduce){.btn,.btn .arw{transition:none}}
+html{scroll-behavior:smooth}@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}[id]{scroll-margin-top:88px}
+body{margin:0;background:#F1F1EE}
+a{color:#1A1A1A}a:hover{color:#C2410C}
+.mono{font-family:'JetBrains Mono',monospace;font-size:13px;letter-spacing:0.02em;color:#1A1A1A}
+.ph{background:#E5E5E1;border-radius:6px;display:flex;align-items:flex-end;justify-content:flex-start;padding:24px;box-sizing:border-box;font-family:'JetBrains Mono',monospace;font-size:13px;color:#6B6B66}
+.more{font-size:16px;font-weight:500;text-decoration:none;border-bottom:1px solid #1A1A1A;padding-bottom:3px}
+.more:hover{border-color:#C2410C}
+.row{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 24px;padding:24px 0;border-top:1px solid #DADAD5;text-decoration:none}
+.tbd{background:#FEF3C7;color:#78350F;border-radius:3px;padding:0 4px}
+.copy{font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:0.02em;color:#1A1A1A;background:transparent;border:1px solid #DADAD5;border-radius:999px;display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;padding:0;cursor:pointer;transition:all .18s ease}
+.copy:hover,.copy:focus-visible{border-color:#C2410C;color:#C2410C}.copy svg{display:block}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+</style>
+</helmet>
+<div class="{{hoverClass}}" style="font-family: 'Inter Tight', system-ui, sans-serif; color: #1A1A1A; background: #F1F1EE; width: 100%;">
+
+<header style="position: sticky; top: 0; z-index: 10; background: #F1F1EE; border-bottom: 1px solid #DADAD5;">
+<div style="max-width: 1120px; margin: 0 auto; padding: 22px 32px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px;">
+<a href="#top" style="font-size: 16px; font-weight: 600; text-decoration: none;">Scott Andersen</a>
+<nav aria-label="Main" style="display: flex; align-items: center; flex-wrap: wrap; gap: 32px; font-size: 15px;">
+<a href="#selected-work" style="text-decoration: none;">Work</a>
+<a href="#about" style="text-decoration: none;">About</a>
+<a href="../../public/Scott-Andersen-Resume.pdf" target="_blank" rel="noopener" aria-label="Resume (PDF, opens in a new tab)" style="display: inline-flex; align-items: baseline; gap: 6px; text-decoration: none;">Resume<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#C2410C" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" style="flex: none; display: block; width: 0.72em; height: 0.72em;"><path d="M2 22L22 2M8 2h14v14"></path></svg></a>
+<a href="#contact" style="text-decoration: none; color: #C2410C;">Get in touch</a>
+</nav>
+</div>
+</header>
+
+<main id="top" style="max-width: 1120px; margin: 0 auto; padding: 0 32px;">
+
+<section style="padding: 140px 0 160px;">
+<p class="mono" style="display: flex; align-items: center; gap: 10px; margin: 0 0 48px; color: #55554F;"><span aria-hidden="true" style="width: 7px; height: 7px; border-radius: 50%; background: #16A34A;"></span>Open to senior design roles · Seattle or remote</p>
+<h1 style="font-size: clamp(44px, 6vw, 80px); font-weight: 500; letter-spacing: -0.035em; line-height: 1.04; margin: 0 0 40px; max-width: 980px;">I am a human-centered designer that creates <span style="color: rgb(138, 138, 133);">desirable, intuitive, and accessible</span> experiences.</h1>
+<p style="font-size: 21px; line-height: 1.6; color: #55554F; margin: 0 0 48px; max-width: 620px;">Experienced creating enterprise, B2B and AI-powered products at Starbucks, Microsoft and FINRA.</p>
+<p style="display: flex; flex-wrap: wrap; align-items: center; gap: 32px; margin: 0; font-size: 17px;">
+<span style="display: inline-flex; align-items: center; gap: 12px;"><a href="mailto:contact@scottdesign.info" class="more" style="color: #C2410C; border-color: #C2410C;">contact@scottdesign.info</a><button type="button" class="copy" onClick="{{ copyEmail }}" aria-label="{{ copyAria }}" title="{{ copyAria }}"><sc-if value="{{ copyIdle }}" hint-placeholder-val="{{ true }}"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"></rect><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"></path></svg></sc-if><sc-if value="{{ copyDone }}" hint-placeholder-val="{{ false }}"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"></path></svg></sc-if></button><span class="sr" aria-live="polite">{{ copyStatus }}</span></span>
+<a href="https://www.linkedin.com/in/scottdandersen/" target="_blank" rel="noopener" class="more">LinkedIn</a>
+<a href="../../public/Scott-Andersen-Resume.pdf" target="_blank" rel="noopener" aria-label="Resume (PDF, opens in a new tab)" class="more" style="display: inline-flex; align-items: baseline; gap: 6px;">Resume<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#C2410C" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" style="flex: none; display: block; width: 0.72em; height: 0.72em;"><path d="M2 22L22 2M8 2h14v14"></path></svg></a>
+</p>
+</section>
+
+<div id="work">
+
+<section id="how-i-work" aria-label="A designer who speaks engineering" style="position: relative; margin-bottom: 160px; padding-top: 64px;">
+<p class="mono" style="margin: 0 0 16px; color: #C2410C;">// how I work</p>
+<h2 style="font-size: 44px; font-weight: 500; letter-spacing: -0.03em; line-height: 1.12; margin: 0 0 56px; max-width: 820px;">A designer who speaks engineering</h2>
+<ol style="list-style: none; margin: 0; padding: 0; border-bottom: 1px solid #DADAD5;">
+<li style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 32px; padding: 28px 0; border-top: 1px solid #DADAD5;">
+<span class="mono" style="flex: 0 0 40px; color: #6B6B66;">01</span>
+<span style="flex: 0 0 280px; font-size: 24px; font-weight: 500; letter-spacing: -0.02em;">Designs that ship</span>
+<span style="flex: 1 1 320px; font-size: 18px; line-height: 1.6; color: #55554F;">I scope with engineers from day one, so the design is buildable before it's polished.</span>
+</li>
+<li style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 32px; padding: 28px 0; border-top: 1px solid #DADAD5;">
+<span class="mono" style="flex: 0 0 40px; color: #6B6B66;">02</span>
+<span style="flex: 0 0 280px; font-size: 24px; font-weight: 500; letter-spacing: -0.02em;">Beyond the happy path</span>
+<span style="flex: 1 1 320px; font-size: 18px; line-height: 1.6; color: #55554F;">13 years as a full-stack developer taught me where software breaks, so I design for errors, real data and edge cases from the start.</span>
+</li>
+<li style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 32px; padding: 28px 0; border-top: 1px solid #DADAD5;"><span class="mono" style="flex: 0 0 40px; color: rgb(107, 107, 102)">03</span><span style="flex: 0 0 280px; font-size: 24px; font-weight: 500; letter-spacing: -0.02em">Fluent in data</span><span style="flex: 1 1 320px; font-size: 18px; line-height: 1.6; color: rgb(85, 85, 79)">Years of writing software and database code mean I speak engineering’s language and hand off designs they can build.</span></li>
+</ol>
+</section>
+
+<div style="position: relative; margin-bottom: 72px; padding-top: 64px;">
+<span id="selected-work" aria-hidden="true" style="position: absolute; top: -32px; left: 0; width: 1px; height: 1px; scroll-margin-top: 0;"></span>
+<p class="mono" style="margin: 0 0 16px; color: #C2410C;">// selected work</p>
+<h2 style="font-size: 44px; font-weight: 500; letter-spacing: -0.03em; line-height: 1.12; margin: 0 0 56px; max-width: 820px; margin-bottom: 0;">Work that moved the numbers</h2>
+</div>
+
+<article id="store-resources" class="proj" style="position: relative; margin: -33px -33px 143px -33px; padding: 32px; border: 1px solid transparent; border-radius: 12px;"><span id="work-store-resources" aria-hidden="true" style="position: absolute; top: -63px; left: 0; width: 1px; height: 1px; scroll-margin-top: 0;"></span>
+<p style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; margin: 0 0 32px; font-size: 28px; font-weight: 500; letter-spacing: -0.02em; line-height: 1.2;"><span class="mono" style="color: #C2410C; font-size: 16px;">01</span><span>Store Resources <span style="color: #6B6B66; font-weight: 400;">/ Starbucks</span></span></p>
+<a href="04-store-resources-desktop.html" aria-label="Store Resources case study" style="display: block; margin: 0 12% 0 0; text-decoration: none;"><img src="../../public/images/store-resources/card.png" alt="Two redesigned Store Resources screens: the category menu and the Food page" style="display: block; width: 100%; height: auto;"></a>
+<div style="display: flex; flex-wrap: wrap; gap: 32px 80px; margin: 72px 12% 0 0;">
+<div style="flex: 0 0 auto; min-width: 200px;">
+<p style="font-size: 56px; font-weight: 500; letter-spacing: -0.03em; line-height: 1; margin: 0; color: #C2410C;">~$5M</p>
+<p class="mono" style="margin: 12px 0 0; color: #6B6B66;">Yearly licensing cost removed</p>
+</div>
+<div style="flex: 1 1 380px; max-width: 600px;">
+<h2 style="font-size: 30px; font-weight: 500; letter-spacing: -0.02em; line-height: 1.2; margin: 0 0 16px;">Cut $5M a year in licensing by redesigning a core store app.</h2>
+<dl style="margin: 0 0 28px;">
+<div style="display: flex; gap: 24px; padding: 10px 0;"><dt class="mono" style="flex: 0 0 96px; color: #6B6B66; padding-top: 3px;">Problem</dt><dd style="margin: 0; font-size: 17px; line-height: 1.6; color: #55554F;">A licensed iPad app cost about $5M a year, the cost grew with every device, and partners struggled to find anything in it.</dd></div>
+<div style="display: flex; gap: 24px; padding: 10px 0;"><dt class="mono" style="flex: 0 0 96px; color: #6B6B66; padding-top: 3px;">What I did</dt><dd style="margin: 0; font-size: 17px; line-height: 1.6; color: #55554F;">I scoped a consultant’s ambitious concept down to two templates, clear categories, and search on every screen.</dd></div>
+<div style="display: flex; gap: 24px; padding: 10px 0;"><dt class="mono" style="flex: 0 0 96px; color: #6B6B66; padding-top: 3px;">Result</dt><dd style="margin: 0; font-size: 17px; line-height: 1.6; color: #55554F;">Shipped on time and on budget, before the license ran out.</dd></div>
+</dl>
+<p class="mono" style="margin: 0 0 8px; color: #C2410C;">The tricky part</p>
+<p style="font-size: 17px; line-height: 1.6; margin: 0 0 32px;">Replacing one of Starbucks’ most used store apps by a fixed end date, while eliminating its major usability issues.</p>
+<div style="display: flex; flex-direction: row; flex-wrap: wrap; align-items: center; gap: 12px 16px;">
+<a href="04-store-resources-desktop.html" class="btn">See how it shipped by the deadline <span class="arw" aria-hidden="true">→</span></a>
+<button type="button" onClick="{{ q2t }}" aria-expanded="{{ q2 }}" aria-controls="ql-2" class="btn2">Quick look <span aria-hidden="true" style="font-size: 18px; line-height: 1;">{{ q2s }}</span></button>
+</div>
+</div>
+</div>
+<sc-if value="{{ q2 }}" hint-placeholder-val="{{ false }}">
+<div id="ql-2" style="margin: 48px 12% 0 0; padding-top: 40px; border-top: 1px solid #DADAD5; display: flex; flex-wrap: wrap; gap: 40px 64px;">
+<div style="flex: 1 1 220px;"><p class="mono" style="margin: 0 0 8px; color: #6B6B66;">My role</p><p style="font-size: 16px; line-height: 1.55; margin: 0 0 20px;">Lead product designer</p><p class="mono" style="margin: 0 0 8px; color: #6B6B66;">Team and timeline</p><p style="font-size: 16px; line-height: 1.55; margin: 0;">Product manager, UX researcher, 10 engineers, 6 content teams · about 6 months</p></div>
+<div style="flex: 2 1 340px;"><p class="mono" style="margin: 0 0 8px; color: #6B6B66;">Key decision</p><p style="font-size: 16px; line-height: 1.55; margin: 0 0 16px;">Trade the consultant’s custom screens for two templates the CMS and engineers could deliver before the license ended.</p><img src="../../public/images/store-resources/old-folder.jpg" alt="Before: the old app, a grid of identical PDF icons" style="display: block; height: 200px; width: auto; max-width: 100%; object-fit: contain; box-sizing: border-box; background: #FFFFFF; border: 1px solid #DADAD5; border-radius: 8px;"><p class="mono" style="margin: 8px 0 0; color: #6B6B66;">Before: a grid of identical PDF icons</p></div>
+<div style="flex: 1 1 240px;"><p class="mono" style="margin: 0 0 8px; color: #6B6B66;">Scale</p><p style="font-size: 20px; font-weight: 500; letter-spacing: -0.01em; line-height: 1.4; margin: 0 0 12px;">10.9K stores, 530K sessions a year</p><p class="mono" style="margin: 0; color: #6B6B66;">Before the redesign</p></div>
+</div>
+</sc-if>
+</article>
+<article id="playbuilder" class="proj" style="position: relative; margin: -33px -33px 143px -33px; padding: 32px; border: 1px solid transparent; border-radius: 12px;"><span id="work-playbuilder" aria-hidden="true" style="position: absolute; top: -63px; left: 0; width: 1px; height: 1px; scroll-margin-top: 0;"></span>
+<p style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; margin: 0 0 32px; font-size: 28px; font-weight: 500; letter-spacing: -0.02em; line-height: 1.2;"><span class="mono" style="color: #C2410C; font-size: 16px;">02</span><span>Playbuilder <span style="color: #6B6B66; font-weight: 400;">/ Starbucks</span></span></p>
+<a href="06-playbuilder-desktop.html" aria-label="Playbuilder case study" style="display: block; margin: 0 12% 0 0; text-decoration: none;"><img src="../../public/images/playbuilder/card.png" alt="Two Playbuilder Flex Play screens: dragging a routine onto a position, and assigning a partner from a panel" style="display: block; width: 100%; height: auto;"></a>
+<div style="display: flex; flex-wrap: wrap; gap: 32px 80px; margin: 72px 12% 0 0;">
+<div style="flex: 0 0 auto; min-width: 200px;">
+<p style="font-size: 56px; font-weight: 500; letter-spacing: -0.03em; line-height: 1; margin: 0; color: #C2410C;">73%</p>
+<p class="mono" style="margin: 12px 0 0; color: #6B6B66;">Less time to deploy partners</p>
+</div>
+<div style="flex: 1 1 380px; max-width: 600px;">
+<h2 style="font-size: 30px; font-weight: 500; letter-spacing: -0.02em; line-height: 1.2; margin: 0 0 16px;">Transformed coffeehouse play calling with drag and drop simplicity.</h2>
+<dl style="margin: 0 0 28px;">
+<div style="display: flex; gap: 24px; padding: 10px 0;"><dt class="mono" style="flex: 0 0 96px; color: #6B6B66; padding-top: 3px;">Problem</dt><dd style="margin: 0; font-size: 17px; line-height: 1.6; color: #55554F;">Every change to a play meant leaving the floor map for a long list of partners, with many repeated taps.</dd></div>
+<div style="display: flex; gap: 24px; padding: 10px 0;"><dt class="mono" style="flex: 0 0 96px; color: #6B6B66; padding-top: 3px;">What I did</dt><dd style="margin: 0; font-size: 17px; line-height: 1.6; color: #55554F;">I led UX design for changing a play right on the floor map, with drag and drop and a tap option for accessibility.</dd></div>
+<div style="display: flex; gap: 24px; padding: 10px 0;"><dt class="mono" style="flex: 0 0 96px; color: #6B6B66; padding-top: 3px;">Result</dt><dd style="margin: 0; font-size: 17px; line-height: 1.6; color: #55554F;">Deploying partners took 73% less time, and the right partners were above the fold 90% of the time.</dd></div>
+</dl>
+<p class="mono" style="margin: 0 0 8px; color: #C2410C;">The tricky part</p>
+<p style="font-size: 17px; line-height: 1.6; margin: 0 0 32px;">Playcallers change plays mid-rush, so every change has to take seconds and work for partners who can’t drag.</p>
+<div style="display: flex; flex-direction: row; flex-wrap: wrap; align-items: center; gap: 12px 16px;">
+<a href="06-playbuilder-desktop.html" class="btn">See how deploy time dropped 73% <span class="arw" aria-hidden="true">→</span></a>
+<button type="button" onClick="{{ q4t }}" aria-expanded="{{ q4 }}" aria-controls="ql-4" class="btn2">Quick look <span aria-hidden="true" style="font-size: 18px; line-height: 1;">{{ q4s }}</span></button>
+</div>
+</div>
+</div>
+<sc-if value="{{ q4 }}" hint-placeholder-val="{{ false }}">
+<div id="ql-4" style="margin: 48px 12% 0 0; padding-top: 40px; border-top: 1px solid #DADAD5; display: flex; flex-wrap: wrap; gap: 40px 64px;">
+<div style="flex: 1 1 220px;"><p class="mono" style="margin: 0 0 8px; color: #6B6B66;">My role</p><p style="font-size: 16px; line-height: 1.55; margin: 0 0 20px;">Lead UX designer</p><p class="mono" style="margin: 0 0 8px; color: #6B6B66;">Team and timeline</p><p style="font-size: 16px; line-height: 1.55; margin: 0;">Product manager, contract designer, UX researcher, development team · 4 months</p></div>
+<div style="flex: 2 1 340px;"><p class="mono" style="margin: 0 0 8px; color: #6B6B66;">Key decision</p><p style="font-size: 16px; line-height: 1.55; margin: 0 0 16px;">Drag for speed, tap for access. In-store testing showed dragging was hard for some partners, so every change can also be made with a tap.</p><img src="../../public/images/playbuilder/before-partner-list.png" alt="Before: the original Change partner screen, a full-screen list of names" style="display: block; height: 200px; width: auto; max-width: 100%; object-fit: contain; box-sizing: border-box; background: #FFFFFF; border: 1px solid #DADAD5; border-radius: 8px;"><p class="mono" style="margin: 8px 0 0; color: #6B6B66;">Before: a full-screen list for every change</p></div>
+<div style="flex: 1 1 240px;"><p class="mono" style="margin: 0 0 8px; color: #6B6B66;">Tested in</p><p style="font-size: 20px; font-weight: 500; letter-spacing: -0.01em; line-height: 1.4; margin: 0 0 12px;">Coffeehouses, on the iPad playcallers use</p><p class="mono" style="margin: 0; color: #6B6B66;">Multiple rounds of usability testing</p></div>
+</div>
+</sc-if>
+</article>
+<article id="partner-hub" class="proj" style="position: relative; margin: -33px -33px 143px -33px; padding: 32px; border: 1px solid transparent; border-radius: 12px;"><span id="work-partner-hub" aria-hidden="true" style="position: absolute; top: -63px; left: 0; width: 1px; height: 1px; scroll-margin-top: 0;"></span>
+<p style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; margin: 0 0 32px; font-size: 28px; font-weight: 500; letter-spacing: -0.02em; line-height: 1.2;"><span class="mono" style="color: #C2410C; font-size: 16px;">03</span><span>Partner Hub <span style="color: #6B6B66; font-weight: 400;">/ Starbucks</span></span></p>
+<a href="08-partner-hub-desktop.html" aria-label="Partner Hub case study" style="display: block; margin: 0 12% 0 0; text-decoration: none;"><img src="../../public/images/partner-hub/card.png" alt="The redesigned Partner Hub home screen in its morning, afternoon and evening states" style="display: block; width: 100%; height: auto;"></a>
+<div style="display: flex; flex-wrap: wrap; gap: 32px 80px; margin: 72px 12% 0 0;">
+<div style="flex: 0 0 auto; min-width: 200px;">
+<p style="font-size: 56px; font-weight: 500; letter-spacing: -0.03em; line-height: 1; margin: 0; color: #C2410C;">58 → 76</p>
+<p class="mono" style="margin: 12px 0 0; color: #6B6B66;">Usability score (SUS), D+ to B</p>
+</div>
+<div style="flex: 1 1 380px; max-width: 600px;">
+<h2 style="font-size: 30px; font-weight: 500; letter-spacing: -0.02em; line-height: 1.2; margin: 0 0 16px;">Rebuilt Starbucks’ intranet around top tasks for 90,000+ partners.</h2>
+<dl style="margin: 0 0 28px;">
+<div style="display: flex; gap: 24px; padding: 10px 0;"><dt class="mono" style="flex: 0 0 96px; color: #6B6B66; padding-top: 3px;">Problem</dt><dd style="margin: 0; font-size: 17px; line-height: 1.6; color: #55554F;">73% of partners found it hard to find what they needed, and the site had to move to a new platform on a fixed deadline.</dd></div>
+<div style="display: flex; gap: 24px; padding: 10px 0;"><dt class="mono" style="flex: 0 0 96px; color: #6B6B66; padding-top: 3px;">What I did</dt><dd style="margin: 0; font-size: 17px; line-height: 1.6; color: #55554F;">I led UX strategy, rebuilt the sitemap around top tasks, and designed the home screen, navigation and page templates.</dd></div>
+<div style="display: flex; gap: 24px; padding: 10px 0;"><dt class="mono" style="flex: 0 0 96px; color: #6B6B66; padding-top: 3px;">Result</dt><dd style="margin: 0; font-size: 17px; line-height: 1.6; color: #55554F;">Usability rose from below the industry average to above it, and partner approval rose 48%.</dd></div>
+</dl>
+<p class="mono" style="margin: 0 0 8px; color: #C2410C;">The tricky part</p>
+<p style="font-size: 17px; line-height: 1.6; margin: 0 0 32px;">Moving every department’s content to a new platform on a fixed deadline, while also changing how it’s organized.</p>
+<div style="display: flex; flex-direction: row; flex-wrap: wrap; align-items: center; gap: 12px 16px;">
+<a href="08-partner-hub-desktop.html" class="btn">See how usability went from 58 to 76 <span class="arw" aria-hidden="true">→</span></a>
+<button type="button" onClick="{{ q1t }}" aria-expanded="{{ q1 }}" aria-controls="ql-1" class="btn2">Quick look <span aria-hidden="true" style="font-size: 18px; line-height: 1;">{{ q1s }}</span></button>
+</div>
+</div>
+</div>
+<sc-if value="{{ q1 }}" hint-placeholder-val="{{ false }}">
+<div id="ql-1" style="margin: 48px 12% 0 0; padding-top: 40px; border-top: 1px solid #DADAD5; display: flex; flex-wrap: wrap; gap: 40px 64px;">
+<div style="flex: 1 1 220px;"><p class="mono" style="margin: 0 0 8px; color: #6B6B66;">My role</p><p style="font-size: 16px; line-height: 1.55; margin: 0 0 20px;">Lead UX: strategy, information architecture, interaction design, usability</p><p class="mono" style="margin: 0 0 8px; color: #6B6B66;">Team and timeline</p><p style="font-size: 16px; line-height: 1.55; margin: 0;">PM, visual designer, UX researcher, development team · about 8 months</p></div><div style="flex: 2 1 340px;"><p class="mono" style="margin: 0 0 8px; color: #6B6B66;">Key decision</p><p style="font-size: 16px; line-height: 1.55; margin: 0 0 16px;">Rebuild the sitemap around partners’ top tasks instead of moving the old structure, then tree test it with store managers and shift supervisors.</p><img src="../../public/images/partner-hub/old-mega-menu.jpg" alt="Before: the old Benefits mega menu, with more than 35 links" style="display: block; height: 200px; width: auto; max-width: 100%; object-fit: contain; box-sizing: border-box; background: #FFFFFF; border: 1px solid #DADAD5; border-radius: 8px;"><p class="mono" style="margin: 8px 0 0; color: #6B6B66;">Before: one of the old mega menus</p></div><div style="flex: 1 1 240px;"><p class="mono" style="margin: 0 0 8px; color: #6B6B66;">In their words</p><p style="font-size: 20px; font-weight: 500; letter-spacing: -0.01em; line-height: 1.4; margin: 0 0 12px;">“I like quick buttons to find things easier, I like the way info is organized much better… I think it’s miles above what it used to be.”</p><p class="mono" style="margin: 0; color: #6B6B66;">— Store manager</p></div>
+</div>
+</sc-if>
+</article>
+<article id="eagle-prep" class="proj" style="position: relative; margin: -33px -33px 143px -33px; padding: 32px; border: 1px solid transparent; border-radius: 12px;"><span id="work-eagle-prep" aria-hidden="true" style="position: absolute; top: -63px; left: 0; width: 1px; height: 1px; scroll-margin-top: 0;"></span>
+<p style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; margin: 0 0 32px; font-size: 28px; font-weight: 500; letter-spacing: -0.02em; line-height: 1.2;"><span class="mono" style="color: #C2410C; font-size: 16px;">04</span><span>Eagle Prep <span style="color: #6B6B66; font-weight: 400;">/ Digital Control Inc</span></span></p>
+<a href="10-eagle-prep-desktop.html" aria-label="Eagle Prep case study" style="display: block; margin: 0 12% 0 0; text-decoration: none;"><img src="../../public/images/eagle-prep/assembly-setup.png" alt="The redesigned Eagle Prep Assembly setup screen, with a three-step progress bar" style="display: block; width: auto; max-width: 100%; height: auto; max-height: 500px; margin: 0 auto; box-sizing: border-box; padding: 20px; background: #FFFFFF; border: 1px solid #DADAD5; border-radius: 8px;"></a>
+<div style="display: flex; flex-wrap: wrap; gap: 32px 80px; margin: 72px 12% 0 0;">
+<div style="flex: 0 0 auto; min-width: 200px;">
+<p style="font-size: 56px; font-weight: 500; letter-spacing: -0.03em; line-height: 1; margin: 0; color: #C2410C;">51%</p>
+<p class="mono" style="margin: 12px 0 0; color: #6B6B66;">Less assembly time</p>
+</div>
+<div style="flex: 1 1 380px; max-width: 600px;">
+<h2 style="font-size: 30px; font-weight: 500; letter-spacing: -0.02em; line-height: 1.2; margin: 0 0 16px;">One guided workflow for building a device.</h2>
+<dl style="margin: 0 0 28px;">
+<div style="display: flex; gap: 24px; padding: 10px 0;"><dt class="mono" style="flex: 0 0 96px; color: #6B6B66; padding-top: 3px;">Problem</dt><dd style="margin: 0; font-size: 17px; line-height: 1.6; color: #55554F;">Three departments shared a manufacturing tool with 15 unordered functions and unexplained failures.</dd></div>
+<div style="display: flex; gap: 24px; padding: 10px 0;"><dt class="mono" style="flex: 0 0 96px; color: #6B6B66; padding-top: 3px;">What I did</dt><dd style="margin: 0; font-size: 17px; line-height: 1.6; color: #55554F;">I mapped each department's steps and designed a three-step workflow built for bar code scanners.</dd></div>
+<div style="display: flex; gap: 24px; padding: 10px 0;"><dt class="mono" style="flex: 0 0 96px; color: #6B6B66; padding-top: 3px;">Result</dt><dd style="margin: 0; font-size: 17px; line-height: 1.6; color: #55554F;">Assembly time dropped by 51%, and every scan error now explains how to fix it.</dd></div>
+</dl>
+<p class="mono" style="margin: 0 0 8px; color: #C2410C;">The tricky part</p>
+<p style="font-size: 17px; line-height: 1.6; margin: 0 0 32px;">Assemblers build five units at a time with a scanner in hand, so every extra click is multiplied.</p>
+<div style="display: flex; flex-direction: row; flex-wrap: wrap; align-items: center; gap: 12px 16px;">
+<a href="10-eagle-prep-desktop.html" class="btn">See the workflow behind 51% <span class="arw" aria-hidden="true">→</span></a>
+<button type="button" onClick="{{ q3t }}" aria-expanded="{{ q3 }}" aria-controls="ql-3" class="btn2">Quick look <span aria-hidden="true" style="font-size: 18px; line-height: 1;">{{ q3s }}</span></button>
+</div>
+</div>
+</div>
+<sc-if value="{{ q3 }}" hint-placeholder-val="{{ false }}">
+<div id="ql-3" style="margin: 48px 12% 0 0; padding-top: 40px; border-top: 1px solid #DADAD5; display: flex; flex-wrap: wrap; gap: 40px 64px;">
+<div style="flex: 1 1 220px;"><p class="mono" style="margin: 0 0 8px; color: #6B6B66;">My role</p><p style="font-size: 16px; line-height: 1.55; margin: 0 0 20px;">Sole UX designer, research through developer handoff</p><p class="mono" style="margin: 0 0 8px; color: #6B6B66;">Team and timeline</p><p style="font-size: 16px; line-height: 1.55; margin: 0;">Product managers, engineers, software QA · 6-month MVP</p></div>
+<div style="flex: 2 1 340px;"><p class="mono" style="margin: 0 0 8px; color: #6B6B66;">Key decision</p><p style="font-size: 16px; line-height: 1.55; margin: 0 0 16px;">Make scanning the main input. Each scan is checked as it happens, and a bad scan shows the correct format instead of just failing.</p><img src="../../public/images/eagle-prep/original-app.png" alt="Before: the original app, a single list of 15 function buttons" style="display: block; height: 200px; width: auto; max-width: 100%; object-fit: contain; box-sizing: border-box; padding: 10px; background: #FFFFFF; border: 1px solid #DADAD5; border-radius: 8px;"><p class="mono" style="margin: 8px 0 0; color: #6B6B66;">Before: one list of 15 functions</p></div>
+<div style="flex: 1 1 240px;"><p class="mono" style="margin: 0 0 8px; color: #6B6B66;">Owned by</p><p style="font-size: 20px; font-weight: 500; letter-spacing: -0.01em; line-height: 1.4; margin: 0 0 12px;">Assembly, quality assurance and device configuration</p><p class="mono" style="margin: 0; color: #6B6B66;">Each step has one clear owner</p></div>
+</div>
+</sc-if>
+</article>
+
+<section aria-label="More work" style="position: relative; margin-bottom: 160px; padding-top: 64px;">
+<p class="mono" style="margin: 0 0 16px; color: #C2410C;">// more work</p>
+<h2 style="font-size: 44px; font-weight: 500; letter-spacing: -0.03em; line-height: 1.12; margin: 0 0 56px; max-width: 820px;">More projects</h2>
+<ul style="list-style: none; margin: 0; padding: 0; border-bottom: 1px solid #DADAD5;">
+<li><div class="row"><span style="font-size: 20px; font-weight: 500; flex: 1 1 260px;">Speed Dating</span><span style="font-size: 16px; color: #6B6B66; flex: 1 1 220px;">Starbucks · Hack Week award</span><span style="font-size: 16px; color: #1A1A1A; flex: 1 1 240px;">Task time down 82%</span></div></li>
+<li><div class="row"><span style="font-size: 20px; font-weight: 500; flex: 1 1 260px;">Managed Desktop assessment</span><span style="font-size: 16px; color: #6B6B66; flex: 1 1 220px;">Microsoft · Intune</span><span style="font-size: 16px; color: #1A1A1A; flex: 1 1 240px;">Assessment time cut 50%</span></div></li>
+<li><div class="row"><span style="font-size: 20px; font-weight: 500; flex: 1 1 260px;">My Time</span><span style="font-size: 16px; color: #6B6B66; flex: 1 1 220px;">FINRA</span><span style="font-size: 16px; color: #1A1A1A; flex: 1 1 240px;">Time on task down 58%, 3,000+ users</span></div></li>
+<li><div class="row"><span style="font-size: 20px; font-weight: 500; flex: 1 1 260px;">Digital Datalog Management</span><span style="font-size: 16px; color: #6B6B66; flex: 1 1 220px;">Digital Control Inc.</span><span style="font-size: 16px; color: #1A1A1A; flex: 1 1 240px;">Data entry time down 92%</span></div></li>
+</ul>
+</section>
+
+<section id="about" aria-label="About me" style="position: relative; padding-bottom: 160px; padding-top: 64px;">
+<p class="mono" style="margin: 0 0 16px; color: #C2410C;">// how I got here</p>
+<h2 style="font-size: 44px; font-weight: 500; letter-spacing: -0.03em; line-height: 1.12; margin: 0 0 56px; max-width: 820px;">From developer to designer</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 48px 96px;">
+<div style="flex: 1 1 420px; max-width: 540px;">
+<p style="font-size: 30px; font-weight: 500; letter-spacing: -0.02em; line-height: 1.3; margin: 0 0 28px;">I started out writing code. Somewhere along the way I got more interested in the people using it.</p>
+<p style="font-size: 18px; line-height: 1.7; color: #55554F; margin: 0 0 16px;">Thirteen years building e-commerce, government and healthcare software taught me what it takes to ship. Human-centered design taught me to start with the people. I bring both to every project.</p>
+<p style="font-size: 18px; line-height: 1.7; color: #55554F; margin: 0;">Outside of work, you will find me playing with my kids, riding down mountains in the winter, and wakeboarding in the summer. I still write code for fun and I am always up for learning.</p>
+</div>
+</div>
+<div style="overflow-x: auto; margin-top: 88px;">
+<div style="min-width: 900px;">
+<div style="display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); margin-bottom: 24px;">
+<p class="mono" style="grid-column: 1 / 3; margin: 0 8px 0 0; padding-bottom: 12px; border-bottom: 2px solid #6B6B66; color: #6B6B66;">Engineer · 2004–2018</p>
+<p class="mono" style="grid-column: 3 / 8; margin: 0; padding-bottom: 12px; border-bottom: 2px solid #C2410C; color: #C2410C;">Designer · 2018–today</p>
+</div>
+<ol style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(7, minmax(0, 1fr));">
+<li style="padding-right: 20px;">
+<div style="height: 16px; display: flex; align-items: center; margin-bottom: 20px;"><span aria-hidden="true" style="display: block; width: 12px; height: 12px; border-radius: 50%; background: #F1F1EE; border: 2px solid #6B6B66; box-sizing: border-box;"></span></div>
+<p class="mono" style="margin: 0 0 8px; color: #6B6B66;">2004</p>
+<p style="font-size: 17px; font-weight: 500; line-height: 1.3; margin: 0 0 6px;">BS, Computer Science</p>
+<p style="font-size: 15px; line-height: 1.45; color: #55554F; margin: 0;">Central Washington University</p>
+</li>
+<li style="padding-right: 20px;">
+<div style="height: 16px; display: flex; align-items: center; margin-bottom: 20px;"><span aria-hidden="true" style="display: block; width: 12px; height: 12px; border-radius: 50%; background: #F1F1EE; border: 2px solid #6B6B66; box-sizing: border-box;"></span></div>
+<p class="mono" style="margin: 0 0 8px; color: #6B6B66;">2005–2018</p>
+<p style="font-size: 17px; font-weight: 500; line-height: 1.3; margin: 0 0 6px;">Full-stack developer</p>
+<p style="font-size: 15px; line-height: 1.45; color: #55554F; margin: 0;">E-commerce, government, healthcare</p>
+</li>
+<li style="padding-right: 20px;">
+<div style="height: 16px; display: flex; align-items: center; margin-bottom: 20px;"><span aria-hidden="true" style="display: block; width: 12px; height: 12px; border-radius: 50%; background: #F1F1EE; border: 2px solid #C2410C; box-sizing: border-box;"></span></div>
+<p class="mono" style="margin: 0 0 8px; color: #C2410C;">2018</p>
+<p style="font-size: 17px; font-weight: 500; line-height: 1.3; margin: 0 0 6px;">MS, Human Centered Design and Engineering</p>
+<p style="font-size: 15px; line-height: 1.45; color: #55554F; margin: 0;">University of Washington</p>
+</li>
+<li style="padding-right: 20px;">
+<div style="height: 16px; display: flex; align-items: center; margin-bottom: 20px;"><span aria-hidden="true" style="display: block; width: 12px; height: 12px; border-radius: 50%; background: #F1F1EE; border: 2px solid #C2410C; box-sizing: border-box;"></span></div>
+<p class="mono" style="margin: 0 0 8px; color: #C2410C;">2019–2020</p>
+<p style="font-size: 17px; font-weight: 500; line-height: 1.3; margin: 0 0 6px;">UX Designer III</p>
+<p style="font-size: 15px; line-height: 1.45; color: #55554F; margin: 0;">Digital Control Inc.</p>
+</li>
+<li style="padding-right: 20px;">
+<div style="height: 16px; display: flex; align-items: center; margin-bottom: 20px;"><span aria-hidden="true" style="display: block; width: 12px; height: 12px; border-radius: 50%; background: #F1F1EE; border: 2px solid #C2410C; box-sizing: border-box;"></span></div>
+<p class="mono" style="margin: 0 0 8px; color: #C2410C;">2020</p>
+<p style="font-size: 17px; font-weight: 500; line-height: 1.3; margin: 0 0 6px;">UI Designer</p>
+<p style="font-size: 15px; line-height: 1.45; color: #55554F; margin: 0;">Microsoft · Intune</p>
+</li>
+<li style="padding-right: 20px;">
+<div style="height: 16px; display: flex; align-items: center; margin-bottom: 20px;"><span aria-hidden="true" style="display: block; width: 12px; height: 12px; border-radius: 50%; background: #F1F1EE; border: 2px solid #C2410C; box-sizing: border-box;"></span></div>
+<p class="mono" style="margin: 0 0 8px; color: #C2410C;">2020–2021</p>
+<p style="font-size: 17px; font-weight: 500; line-height: 1.3; margin: 0 0 6px;">UX Designer</p>
+<p style="font-size: 15px; line-height: 1.45; color: #55554F; margin: 0;">FINRA</p>
+</li>
+<li style="padding-right: 20px;">
+<div style="height: 16px; display: flex; align-items: center; margin-bottom: 20px;"><span aria-hidden="true" style="display: block; width: 16px; height: 16px; border-radius: 50%; background: #C2410C;"></span></div>
+<p class="mono" style="margin: 0 0 8px; color: #C2410C;">2021–2026</p>
+<p style="font-size: 17px; font-weight: 500; line-height: 1.3; margin: 0 0 6px;">Senior Product Designer</p>
+<p style="font-size: 15px; line-height: 1.45; color: #55554F; margin: 0;">Starbucks</p>
+</li>
+</ol>
+</div>
+</div>
+</section>
+
+</div>
+</main>
+
+<footer id="contact" style="max-width: 1120px; margin: 0 auto; padding: 120px 32px 64px; border-top: 1px solid #DADAD5;">
+<p class="mono" style="margin: 0 0 32px; color: #6B6B66;">// say hello</p>
+<p style="font-size: clamp(40px, 5vw, 68px); font-weight: 500; letter-spacing: -0.035em; line-height: 1.08; margin: 0 0 40px; max-width: 900px;">Hiring a senior product designer? I'd like to hear about your team.</p>
+<p style="display: flex; flex-wrap: wrap; align-items: center; gap: 32px; margin: 0 0 120px; font-size: 20px;">
+<span style="display: inline-flex; align-items: center; gap: 12px;"><a href="mailto:contact@scottdesign.info" class="more" style="color: #C2410C; border-color: #C2410C; font-size: 20px;">contact@scottdesign.info</a><button type="button" class="copy" onClick="{{ copyEmail }}" aria-label="{{ copyAria }}" title="{{ copyAria }}"><sc-if value="{{ copyIdle }}" hint-placeholder-val="{{ true }}"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"></rect><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"></path></svg></sc-if><sc-if value="{{ copyDone }}" hint-placeholder-val="{{ false }}"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"></path></svg></sc-if></button></span>
+<a href="https://www.linkedin.com/in/scottdandersen/" target="_blank" rel="noopener" class="more" style="font-size: 20px;">LinkedIn</a>
+<a href="../../public/Scott-Andersen-Resume.pdf" target="_blank" rel="noopener" aria-label="Resume (PDF, opens in a new tab)" class="more" style="display: inline-flex; align-items: baseline; gap: 6px; font-size: 20px;">Resume<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#C2410C" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" style="flex: none; display: block; width: 0.72em; height: 0.72em;"><path d="M2 22L22 2M8 2h14v14"></path></svg></a>
+</p>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px;">
+<p class="mono" style="margin: 0; color: #6B6B66;">Designed by me in Figma. Built in React and TypeScript, pairing with Claude Code.</p>
+<p class="mono" style="margin: 0; color: #6B6B66;">Seattle, WA</p>
+</div>
+</footer>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"showQuickLook":{"editor":"boolean","default":false},"hoverStyle":{"editor":"enum","options":["Outline","Fill"],"default":"Outline"},"$preview":{"width":1440,"height":8700}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const st = this.state || {};
+    const cur = st.ql !== undefined ? st.ql : (this.props.showQuickLook ? '1' : null);
+    const v = {};
+    ['1','2','3','4'].forEach((k) => {
+      v['q' + k] = cur === k;
+      v['q' + k + 's'] = cur === k ? '−' : '+';
+      v['q' + k + 't'] = () => this.setState({ ql: cur === k ? null : k });
+    });
+    v.hoverClass = (this.props.hoverStyle ?? 'Outline') === 'Fill' ? 'hover-fill' : 'hover-outline';
+    const EMAIL = 'contact@scottdesign.info';
+    const copied = (this.state || {}).copied || null;
+    const copyEmail = async () => {
+      try { await navigator.clipboard.writeText(EMAIL); this.setState({ copied: 'ok' }); }
+      catch (e) { this.setState({ copied: 'fail' }); }
+      clearTimeout(this._copyTimer);
+      this._copyTimer = setTimeout(() => this.setState({ copied: null }), 2000);
+    };
+    const copyAria = copied === 'ok' ? 'Email address copied' : copied === 'fail' ? 'Copy failed, select the address instead' : 'Copy email address';
+    const copyVals = { copyEmail, copyIdle: copied !== 'ok', copyDone: copied === 'ok', copyAria, copyStatus: copied ? copyAria : '' };
+    Object.assign(v, copyVals);
+    return v;
+  }
+}
+</script>
+</body>
+</html>
