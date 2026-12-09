@@ -1,0 +1,34 @@
+/* TEMPORARY (phase 1): plain styling for the placeholder pages. Deleted in phases 2 and 3. */
+.placeholder {
+  padding: 96px 0;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+.placeholder h1 {
+  font-size: clamp(38px, 6vw, 80px);
+  font-weight: 500;
+  letter-spacing: -0.035em;
+  line-height: 1.04;
+  margin: 24px 0;
+}
+
+.placeholder__section {
+  padding-top: 64px;
+  min-height: 60vh;
+}
+
+.placeholder__label {
+  color: var(--accent);
+}
+
+.placeholder__card {
+  padding: 48px 0;
+  min-height: 40vh;
+}
+
+.placeholder__card h2 {
+  font-size: 28px;
+  font-weight: 500;
+  margin: 0 0 12px;
+}

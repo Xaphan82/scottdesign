@@ -1,0 +1,91 @@
+.site-footer {
+  max-width: var(--content-max);
+  margin: 0 auto;
+  padding: 120px var(--gutter) 64px;
+  border-top: 1px solid var(--line);
+}
+
+.site-footer__label {
+  margin: 0 0 32px;
+  color: var(--text-3);
+}
+
+.site-footer__headline {
+  /* 34px on phones growing to 68px on wide screens. */
+  font-size: clamp(34px, 5vw, 68px);
+  font-weight: 500;
+  letter-spacing: -0.035em;
+  line-height: 1.08;
+  margin: 0 0 40px;
+  max-width: 900px;
+}
+
+.site-footer__links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 32px;
+  margin: 0 0 120px;
+  font-size: 20px;
+}
+
+.site-footer__link-row {
+  display: inline-flex;
+  align-items: center;
+}
+
+.site-footer__email {
+  gap: 12px;
+}
+
+.site-footer__meta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.site-footer__meta p {
+  margin: 0;
+  color: var(--text-3);
+}
+
+/* ---------- Phones ---------- */
+@media (max-width: 767px) {
+  .site-footer {
+    /* The top rule spans the content width, inside the side margins. */
+    margin: 0 var(--gutter);
+    padding: 72px 0 48px;
+  }
+
+  .site-footer__label {
+    margin-bottom: 24px;
+  }
+
+  .site-footer__headline {
+    letter-spacing: -0.03em;
+    line-height: 1.12;
+    margin-bottom: 32px;
+  }
+
+  /* Stacked rows, each 44px tall with 8px between them. */
+  .site-footer__links {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    margin-bottom: 72px;
+    font-size: 18px;
+  }
+
+  .site-footer__link-row {
+    min-height: 44px;
+  }
+
+  .site-footer__meta {
+    display: block;
+  }
+
+  .site-footer__meta p + p {
+    margin-top: 6px;
+  }
+}

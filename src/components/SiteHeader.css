@@ -1,0 +1,114 @@
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: var(--bg);
+  border-bottom: 1px solid var(--line);
+}
+
+.site-header a {
+  text-decoration: none;
+}
+
+.site-header__bar {
+  max-width: var(--content-max);
+  margin: 0 auto;
+  padding: 22px var(--gutter);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.site-header__name {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.site-header__nav {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 32px;
+  font-size: 15px;
+}
+
+/* "Get in touch" is orange in both the desktop nav and the mobile menu. */
+.site-header .site-header__cta {
+  color: var(--accent);
+}
+
+.site-header .site-header__cta:hover {
+  color: var(--accent-hover);
+}
+
+.site-header__menu-button {
+  display: none;
+}
+
+/* ---------- Phones ---------- */
+@media (max-width: 767px) {
+  .site-header__bar {
+    padding: 8px var(--gutter);
+  }
+
+  .site-header__nav {
+    display: none;
+  }
+
+  .site-header__menu-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    /* Pulls the button right so the visible icon lines meet the 24px side margin. */
+    margin-right: -12px;
+    padding: 0;
+    border: none;
+    border-radius: var(--radius);
+    background: transparent;
+    color: var(--text);
+    cursor: pointer;
+  }
+
+  .mobile-menu {
+    padding: 24px var(--gutter) 32px;
+  }
+
+  .mobile-menu__link {
+    display: flex;
+    align-items: baseline;
+    padding: 10px 0;
+    font-size: 28px;
+    font-weight: 500;
+    letter-spacing: -0.02em;
+  }
+
+  /* The Resume arrow in the menu is a fixed 18px, 10px after the word. */
+  .mobile-menu__link.resume-link {
+    gap: 10px;
+  }
+
+  .mobile-menu__link .resume-link__icon {
+    width: 18px;
+    height: 18px;
+  }
+
+  /* Covers the page and fades it to 30%, like the design.
+     z-index 9 puts it above the page but just under the header (10). */
+  .mobile-menu__scrim {
+    position: fixed;
+    inset: 0;
+    z-index: 9;
+    background: rgba(241, 241, 238, 0.7);
+  }
+}
+
+/* The menu only exists on phones; if the window is widened while open, hide it. */
+@media (min-width: 768px) {
+  .mobile-menu,
+  .mobile-menu__scrim {
+    display: none;
+  }
+}
