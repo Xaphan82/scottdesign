@@ -1,0 +1,193 @@
+/* ---------- Body text ---------- */
+.body-text {
+  font-size: clamp(17px, 1.32vw, 19px);
+  line-height: 1.7;
+  color: var(--text-2);
+  margin: 0 0 16px;
+  max-width: 640px;
+}
+
+/* ---------- Figures ---------- */
+.block-figures--normal {
+  margin-top: 56px;
+}
+
+.block-figures--large {
+  margin-top: 72px;
+}
+
+.block-figures__caption {
+  margin: 16px 0 0;
+  color: var(--text-3);
+}
+
+/* ---------- Numbered list with rules ---------- */
+.numbered-list {
+  list-style: none;
+  margin: 48px 0 0;
+  padding: 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.numbered-list__item {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 8px 32px;
+  padding: 28px 0;
+  border-top: 1px solid var(--line);
+}
+
+.numbered-list__number {
+  flex: 0 0 40px;
+  color: var(--text-3);
+}
+
+.numbered-list__title {
+  flex: 0 0 var(--title-width, 280px);
+  font-size: 22px;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+}
+
+.numbered-list__text {
+  flex: 1 1 320px;
+  font-size: 18px;
+  line-height: 1.6;
+  color: var(--text-2);
+}
+
+/* ---------- Step cards ---------- */
+.steps {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  list-style: none;
+  margin: 48px 0 0;
+  padding: 0;
+}
+
+.steps__item {
+  flex: 1 1 170px;
+  padding: 20px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface-subtle);
+}
+
+.steps__item p {
+  margin: 0;
+}
+
+.steps .steps__number {
+  margin-bottom: 12px;
+  color: var(--accent);
+}
+
+.steps .steps__title {
+  font-size: 18px;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  line-height: 1.3;
+  margin-bottom: 8px;
+}
+
+.steps__text {
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--text-2);
+}
+
+/* ---------- Key decisions ---------- */
+/* 72px from the h2 to Decision 01. (The h2's own 32px bottom margin overlaps this one,
+   "margin collapsing", so the larger of the two wins.) */
+.decisions {
+  margin-top: 72px;
+}
+
+.decision {
+  margin-bottom: 120px;
+}
+
+.decision:last-child {
+  margin-bottom: 0;
+}
+
+.decision__label {
+  margin: 0 0 16px;
+  color: var(--text-3);
+}
+
+.decision__title {
+  font-size: clamp(24px, 2.1vw, 30px);
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+  margin: 0 0 24px;
+  max-width: 700px;
+}
+
+.decision__figures {
+  margin-top: 40px;
+}
+
+/* ---------- Outcome: text beside a very large stat ---------- */
+.outcome {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 48px 96px;
+  margin-top: 56px;
+}
+
+.outcome__text {
+  flex: 1 1 380px;
+  max-width: 560px;
+}
+
+.outcome__text .body-text:last-child {
+  margin-bottom: 0;
+}
+
+.outcome__stat {
+  flex: 0 1 auto;
+}
+
+.outcome__value {
+  font-size: clamp(64px, 6.67vw, 96px);
+  font-weight: 500;
+  letter-spacing: -0.04em;
+  line-height: 1;
+  margin: 0;
+  color: var(--accent);
+}
+
+.outcome__label {
+  margin: 12px 0 0;
+  color: var(--text-3);
+}
+
+/* ---------- Phones ---------- */
+@media (max-width: 767px) {
+  .block-figures--large {
+    margin-top: 48px;
+  }
+
+  .numbered-list__item {
+    padding: 22px 0;
+  }
+
+  /* The title gets its own line, under the number. */
+  .numbered-list__title {
+    flex: 1 1 100%;
+    font-size: 19px;
+  }
+
+  .decision {
+    margin-bottom: 80px;
+  }
+
+  .outcome {
+    gap: 32px;
+  }
+}

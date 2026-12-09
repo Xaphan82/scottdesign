@@ -23,3 +23,21 @@
     margin-bottom: 36px;
   }
 }
+
+/* ---------- Case study version ---------- */
+.section-heading--case-study .section-heading__title {
+  font-size: clamp(30px, 3.06vw, 44px);
+  margin-bottom: 32px;
+  max-width: 760px;
+}
+
+@media (max-width: 767px) {
+  .section-heading--case-study .section-heading__label {
+    margin-bottom: 16px;
+  }
+
+  .section-heading--case-study .section-heading__title {
+    line-height: 1.12;
+    margin-bottom: 32px;
+  }
+}

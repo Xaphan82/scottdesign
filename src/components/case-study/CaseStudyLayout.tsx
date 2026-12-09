@@ -1,0 +1,93 @@
+import { Link } from 'react-router-dom'
+import type { CaseStudy } from '../../content/caseStudyTypes'
+import { projectCardId, type Project } from '../../content/projects'
+import { SectionHeading } from '../SectionHeading'
+import { BlockView } from './Blocks'
+import { FigureRow } from './FigureRow'
+import { NextProject } from './NextProject'
+import './CaseStudyLayout.css'
+
+type CaseStudyLayoutProps = {
+  project: Project
+  study: CaseStudy
+}
+
+/**
+ * The whole case study page, top to bottom:
+ * intro, At a glance + stats, In short + Jump to, the sections, then the Next project link.
+ */
+export function CaseStudyLayout({ project, study }: CaseStudyLayoutProps) {
+  return (
+    <>
+      <section className="case-intro" aria-labelledby="case-title">
+        {/* Back to the home page, scrolled to this project's card. */}
+        <Link to={`/#${projectCardId(project.slug)}`} className="mono case-intro__back">
+          ← All work
+        </Link>
+        <p className="mono case-intro__eyebrow">
+          {project.name} <span className="case-intro__company">/ {project.company}</span>
+        </p>
+        <h1 id="case-title" className="case-intro__title">
+          {study.title}
+        </h1>
+        <p className="case-intro__text">{study.intro}</p>
+        <FigureRow figures={study.heroFigures} eager />
+      </section>
+
+      <section className="case-glance" aria-label="At a glance">
+        <dl className="case-glance__facts">
+          {study.atAGlance.map((fact) => (
+            <div key={fact.label} className="case-glance__fact">
+              <dt className="mono">{fact.label}</dt>
+              <dd>{fact.value}</dd>
+            </div>
+          ))}
+        </dl>
+        <div className="case-glance__stats">
+          {study.stats.map((stat) => (
+            <div key={stat.label} className="case-glance__stat">
+              <p className="case-glance__stat-value">{stat.value}</p>
+              <p className="mono case-glance__stat-label">{stat.label}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <section className="case-summary" aria-label="Summary">
+        <div className="case-summary__short">
+          <p className="mono case-summary__label">In short</p>
+          {study.inShort.map((item) => (
+            <p key={item.lead} className="case-summary__item">
+              <span className="case-summary__lead">{item.lead}</span> {item.text}
+            </p>
+          ))}
+        </div>
+        <nav className="case-summary__jump" aria-label="In this case study">
+          <p className="mono case-summary__label">Jump to</p>
+          <ul className="case-summary__links">
+            {study.sections.map((section) => (
+              <li key={section.id}>
+                <Link to={`#${section.id}`} className="mono case-summary__link">
+                  {section.navLabel}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </nav>
+      </section>
+
+      <div className="case-sections">
+        {study.sections.map((section) => (
+          <section key={section.id} id={section.id} className="case-section" aria-labelledby={`${section.id}-title`}>
+            <SectionHeading id={`${section.id}-title`} label={section.label} title={section.title} variant="case-study" />
+            {section.blocks.map((block, index) => (
+              <BlockView key={index} block={block} />
+            ))}
+          </section>
+        ))}
+      </div>
+
+      <NextProject current={project} />
+    </>
+  )
+}

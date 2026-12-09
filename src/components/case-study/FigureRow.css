@@ -1,0 +1,27 @@
+.figure-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 24px;
+}
+
+.figure-row__figure {
+  margin: 0;
+  /* Lets a figure shrink below its image's natural width. */
+  min-width: 0;
+}
+
+/* Screenshots of white UI: thin border, rounded corners, on white. */
+.figure-row__image {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+
+.figure-row__caption {
+  margin-top: 16px;
+  color: var(--text-3);
+}

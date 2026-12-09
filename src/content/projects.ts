@@ -54,11 +54,17 @@ export type Project = {
   name: string
   company: string
   card: ProjectCard
+  /** Shown in the "Next" link at the bottom of the case study before this one. */
+  teaser: { headline: string; tagline: string }
 }
 
 export const projects: readonly Project[] = [
   {
     slug: 'store-resources',
+    teaser: {
+      headline: 'Cut $5M a year in licensing by redesigning a core store app.',
+      tagline: 'Starbucks store iPad app',
+    },
     name: 'Store Resources',
     company: 'Starbucks',
     card: {
@@ -98,6 +104,10 @@ export const projects: readonly Project[] = [
   },
   {
     slug: 'playbuilder',
+    teaser: {
+      headline: 'Transformed coffeehouse play calling with drag and drop simplicity.',
+      tagline: 'Starbucks store iPad app',
+    },
     name: 'Playbuilder',
     company: 'Starbucks',
     card: {
@@ -142,6 +152,10 @@ export const projects: readonly Project[] = [
   },
   {
     slug: 'partner-hub',
+    teaser: {
+      headline: 'Rebuilt Starbucks’ intranet around partners’ top tasks.',
+      tagline: 'Starbucks intranet redesign',
+    },
     name: 'Partner Hub',
     company: 'Starbucks',
     card: {
@@ -193,6 +207,10 @@ export const projects: readonly Project[] = [
   },
   {
     slug: 'eagle-prep',
+    teaser: {
+      headline: 'Cut device assembly time by 51% with one guided workflow.',
+      tagline: 'Digital Control Inc · manufacturing software',
+    },
     name: 'Eagle Prep',
     company: 'Digital Control Inc',
     card: {
@@ -239,6 +257,11 @@ export const projects: readonly Project[] = [
 
 export function getProject(slug: string | undefined): Project | undefined {
   return projects.find((project) => project.slug === slug)
+}
+
+/** The project after this one, wrapping from the last back to the first. */
+export function nextProject(project: Project): Project {
+  return projects[(projects.indexOf(project) + 1) % projects.length]
 }
 
 /** Two-digit number shown before the project name: 01, 02, ... */

@@ -1,0 +1,35 @@
+.next-project {
+  display: block;
+  padding: 64px 0 120px;
+  border-top: 1px solid var(--line);
+  text-decoration: none;
+}
+
+.next-project__label {
+  margin: 0 0 20px;
+  color: var(--text-3);
+}
+
+.next-project__headline {
+  font-size: clamp(30px, 3.06vw, 44px);
+  font-weight: 500;
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+  margin: 0 0 24px;
+  max-width: 760px;
+}
+
+.next-project__arrow {
+  color: var(--accent);
+}
+
+.next-project__tagline {
+  margin: 0;
+  color: var(--accent);
+}
+
+@media (max-width: 767px) {
+  .next-project {
+    padding: 48px 0 80px;
+  }
+}

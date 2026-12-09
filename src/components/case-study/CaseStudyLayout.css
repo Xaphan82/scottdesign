@@ -1,0 +1,211 @@
+/* ---------- Intro ---------- */
+.case-intro {
+  padding: 96px 0 120px;
+}
+
+.case-intro__back {
+  display: inline-block;
+  margin-bottom: 64px;
+  color: var(--text-3);
+  text-decoration: none;
+}
+
+.case-intro__eyebrow {
+  margin: 0 0 28px;
+}
+
+.case-intro__company {
+  color: var(--text-3);
+}
+
+.case-intro__title {
+  font-size: clamp(36px, 6vw, 76px);
+  font-weight: 500;
+  letter-spacing: -0.035em;
+  line-height: 1.04;
+  margin: 0 0 36px;
+  max-width: 1000px;
+}
+
+.case-intro__text {
+  font-size: clamp(18px, 1.46vw, 21px);
+  line-height: 1.6;
+  color: var(--text-2);
+  margin: 0 0 80px;
+  max-width: 700px;
+}
+
+/* ---------- At a glance + stats ---------- */
+.case-glance {
+  padding-bottom: 120px;
+}
+
+.case-glance__facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 32px 48px;
+  margin: 0;
+  padding: 32px 0;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.case-glance__fact {
+  flex: 1 1 200px;
+}
+
+.case-glance__fact dt {
+  margin-bottom: 8px;
+  color: var(--text-3);
+}
+
+.case-glance__fact dd {
+  margin: 0;
+  font-size: 17px;
+  line-height: 1.5;
+}
+
+.case-glance__stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px 96px;
+  margin-top: 80px;
+}
+
+.case-glance__stat {
+  flex: 0 1 auto;
+  min-width: 180px;
+}
+
+.case-glance__stat-value {
+  font-size: clamp(40px, 3.9vw, 56px);
+  font-weight: 500;
+  letter-spacing: -0.03em;
+  line-height: 1;
+  margin: 0;
+  color: var(--accent);
+}
+
+.case-glance__stat-label {
+  margin: 12px 0 0;
+  color: var(--text-3);
+}
+
+/* ---------- In short + Jump to ---------- */
+.case-summary {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 48px 96px;
+  padding-bottom: 160px;
+}
+
+.case-summary__short {
+  flex: 2 1 520px;
+  max-width: 640px;
+}
+
+.case-summary__label {
+  margin: 0 0 24px;
+  color: var(--text-3);
+}
+
+.case-summary__item {
+  font-size: clamp(19px, 1.53vw, 22px);
+  line-height: 1.55;
+  margin: 0 0 18px;
+}
+
+.case-summary__item:last-child {
+  margin-bottom: 0;
+}
+
+.case-summary__lead {
+  color: var(--text-3);
+}
+
+.case-summary__jump {
+  flex: 1 1 220px;
+}
+
+.case-summary__links {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 14px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* Sizes each row to its (smaller, mono) link rather than to the 16px body text. */
+.case-summary__links li {
+  display: flex;
+}
+
+.case-summary__link {
+  padding-bottom: 2px;
+  border-bottom: 1px solid var(--line);
+  text-decoration: none;
+}
+
+.case-summary__link:hover {
+  border-bottom-color: currentColor;
+}
+
+/* ---------- Sections ---------- */
+.case-section {
+  margin-bottom: 160px;
+}
+
+.case-section:last-child {
+  margin-bottom: 120px;
+}
+
+/* ---------- Phones ---------- */
+@media (max-width: 767px) {
+  .case-intro {
+    padding: 40px 0 80px;
+  }
+
+  .case-intro__back {
+    margin-bottom: 40px;
+  }
+
+  .case-intro__text {
+    margin-bottom: 48px;
+  }
+
+  .case-glance {
+    padding-bottom: 80px;
+  }
+
+  .case-glance__facts {
+    gap: 24px 32px;
+  }
+
+  .case-glance__stats {
+    gap: 28px 40px;
+    margin-top: 48px;
+  }
+
+  .case-glance__stat {
+    min-width: 140px;
+  }
+
+  .case-summary {
+    gap: 32px;
+    padding-bottom: 96px;
+  }
+
+  .case-summary__short {
+    flex-basis: 100%;
+  }
+
+  .case-section {
+    margin-bottom: 96px;
+  }
+
+  .case-section:last-child {
+    margin-bottom: 80px;
+  }
+}
