@@ -15,11 +15,13 @@ const DESKTOP_QUERY = '(min-width: 768px)'
 export function SiteHeader() {
   const [menuOpen, setMenuOpen] = useState(false)
   const menuButton = useRef<HTMLButtonElement>(null)
+  const header = useRef<HTMLElement>(null)
 
   const closeMenu = () => setMenuOpen(false)
 
   // While the menu is open: Esc closes it and puts focus back on the button,
-  // and widening the window to desktop size closes it too.
+  // tabbing out of it (past the last link) closes it, and widening the window
+  // to desktop size closes it too.
   useEffect(() => {
     if (!menuOpen) return
 
@@ -29,24 +31,29 @@ export function SiteHeader() {
         menuButton.current?.focus()
       }
     }
+    function onFocusIn(event: FocusEvent) {
+      if (!header.current?.contains(event.target as Node)) setMenuOpen(false)
+    }
     const desktop = window.matchMedia(DESKTOP_QUERY)
     function onBreakpointChange() {
       if (desktop.matches) setMenuOpen(false)
     }
 
     document.addEventListener('keydown', onKeyDown)
+    document.addEventListener('focusin', onFocusIn)
     desktop.addEventListener('change', onBreakpointChange)
     return () => {
       document.removeEventListener('keydown', onKeyDown)
+      document.removeEventListener('focusin', onFocusIn)
       desktop.removeEventListener('change', onBreakpointChange)
     }
   }, [menuOpen])
 
   return (
     <>
-      <header className="site-header">
+      <header ref={header} className="site-header">
         <div className="site-header__bar">
-          <Link to="/" className="site-header__name" onClick={closeMenu}>
+          <Link to="/" className="site-header__name tap-area" onClick={closeMenu}>
             {site.name}
           </Link>
 

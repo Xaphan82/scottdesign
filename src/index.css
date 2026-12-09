@@ -162,6 +162,34 @@ button {
   color: var(--accent-hover);
 }
 
+/*
+ * Bigger tap area for small links, without changing how they look: an invisible box
+ * centered on the link catches taps. It's at least 44×44px (the minimum comfortable
+ * touch size), unless a component sets a smaller --tap-height to avoid overlapping
+ * its neighbors.
+ */
+.text-link,
+.tap-area {
+  position: relative;
+}
+
+.text-link::after,
+.tap-area::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: max(100%, 44px);
+  height: max(100%, var(--tap-height, 44px));
+  transform: translate(-50%, -50%);
+}
+
+/* Sections and headings that get focus from code (after a link moves you there) don't
+   need a focus ring: they aren't controls, and the page has already scrolled to them. */
+[tabindex='-1']:focus {
+  outline: none;
+}
+
 /* Hidden on screen but read by screen readers. */
 .visually-hidden {
   position: absolute;

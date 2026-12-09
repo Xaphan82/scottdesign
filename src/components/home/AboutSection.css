@@ -124,9 +124,10 @@
 
 .timeline-lists {
   display: none;
+  margin-top: 88px;
 }
 
-/* ---------- Phones: two vertical lists ---------- */
+/* ---------- Phones ---------- */
 @media (max-width: 767px) {
   .about__lead {
     margin-bottom: 20px;
@@ -137,13 +138,20 @@
     margin-bottom: 12px;
   }
 
+  .timeline-lists {
+    margin-top: 48px;
+  }
+}
+
+/* ---------- Phones and tablets: two vertical lists ----------
+   The row needs 900px; on narrower screens it would have to scroll sideways. */
+@media (max-width: 1023px) {
   .timeline-row {
     display: none;
   }
 
   .timeline-lists {
     display: block;
-    margin-top: 48px;
   }
 
   .timeline-lists__group + .timeline-lists__group {

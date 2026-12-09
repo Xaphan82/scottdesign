@@ -20,6 +20,7 @@ export function ScrollToHash() {
   const previousPathname = useRef<string | null>(null)
 
   useEffect(() => {
+    const firstLoad = previousPathname.current === null
     const cameFromAnotherPage = previousPathname.current !== pathname
     previousPathname.current = pathname
 
@@ -27,12 +28,16 @@ export function ScrollToHash() {
       const id = decodeURIComponent(hash.slice(1))
       // Wait one frame so the new page has rendered before we look for the element.
       const frame = requestAnimationFrame(() => {
+        const target = document.getElementById(id)
+        if (!target) return
         // A behavior set here overrides the CSS, so check the reduced-motion setting ourselves.
         const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches
-        document.getElementById(id)?.scrollIntoView({
+        target.scrollIntoView({
           behavior: cameFromAnotherPage || reduceMotion ? 'instant' : 'smooth',
           block: 'start',
         })
+        // Keyboard and screen reader users continue from the section they jumped to.
+        if (!firstLoad) moveFocusTo(target)
       })
       return () => cancelAnimationFrame(frame)
     }
@@ -40,8 +45,23 @@ export function ScrollToHash() {
     if (navigationType !== 'POP') {
       window.scrollTo({ top: 0, left: 0, behavior: 'instant' })
     }
+    // On a new page, focus its heading, so screen readers announce where you are
+    // and Tab continues from the top of the content.
+    if (cameFromAnotherPage && !firstLoad) {
+      const heading = document.querySelector<HTMLElement>('main h1')
+      if (heading) moveFocusTo(heading)
+    }
     // `key` changes on every navigation, so clicking the same link twice still scrolls.
   }, [pathname, hash, key, navigationType])
 
   return null
+}
+
+/**
+ * Focus an element that isn't normally focusable (a section or heading) without scrolling.
+ * tabIndex -1 allows focusing it from code while keeping it out of the Tab order.
+ */
+function moveFocusTo(element: HTMLElement) {
+  if (!element.hasAttribute('tabindex')) element.setAttribute('tabindex', '-1')
+  element.focus({ preventScroll: true })
 }

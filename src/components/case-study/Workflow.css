@@ -1,7 +1,7 @@
 /* ---------- Shared ---------- */
 .workflow-scroll {
   margin-top: 72px;
-  /* On screens a little too narrow for the diagram, it scrolls sideways instead of squashing. */
+  /* Safety net: if the diagram is ever too wide for its column, it scrolls instead of squashing. */
   overflow-x: auto;
 }
 
@@ -56,8 +56,9 @@
   color: var(--text-3);
 }
 
-/* ---------- Wide screens: a flow diagram ---------- */
-@media (min-width: 768px) {
+/* ---------- Wide screens: a flow diagram ----------
+   The diagram is 960px wide, so it needs a screen at least 1024px wide (960 + side padding). */
+@media (min-width: 1024px) {
   .workflow {
     position: relative;
     width: 960px;
@@ -179,10 +180,15 @@
   }
 }
 
-/* ---------- Phones: a column of cards ---------- */
+/* ---------- Phones and tablets: a column of cards ---------- */
 @media (max-width: 767px) {
   .workflow-scroll {
     margin-top: 48px;
+  }
+}
+
+@media (max-width: 1023px) {
+  .workflow-scroll {
     overflow: visible;
   }
 

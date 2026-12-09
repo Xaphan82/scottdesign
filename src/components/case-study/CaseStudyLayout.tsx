@@ -25,7 +25,7 @@ export function CaseStudyLayout({ project, study }: CaseStudyLayoutProps) {
         aria-labelledby="case-title"
       >
         {/* Back to the home page, scrolled to this project's card. */}
-        <Link to={`/#${projectCardId(project.slug)}`} className="mono case-intro__back">
+        <Link to={`/#${projectCardId(project.slug)}`} className="mono case-intro__back tap-area">
           ← All work
         </Link>
         <p className="mono case-intro__eyebrow">
@@ -67,7 +67,7 @@ export function CaseStudyLayout({ project, study }: CaseStudyLayoutProps) {
               .filter((section) => section.navLabel)
               .map((section) => (
                 <li key={section.id}>
-                  <Link to={`#${section.id}`} className="mono case-summary__link">
+                  <Link to={`#${section.id}`} className="mono case-summary__link tap-area">
                     {section.navLabel}
                   </Link>
                 </li>

@@ -130,6 +130,8 @@
 }
 
 .case-summary__link {
+  /* The links are 33px apart (top to top), so their tap areas stop there. */
+  --tap-height: 33px;
   padding-bottom: 2px;
   border-bottom: 1px solid var(--line);
   text-decoration: none;
