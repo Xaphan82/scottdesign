@@ -4,7 +4,7 @@ import './NotFoundPage.css'
 
 /** Shown for any URL that isn't a real page (and for unknown /work/... slugs). */
 export function NotFoundPage() {
-  usePageMeta('Page not found · Scott Andersen', 'This page doesn’t exist.')
+  usePageMeta('Page not found · Scott Andersen', 'This page doesn’t exist.', { noIndex: true })
 
   return (
     <section className="not-found">

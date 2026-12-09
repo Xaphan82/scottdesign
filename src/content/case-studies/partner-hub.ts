@@ -17,10 +17,10 @@ export const partnerHub: CaseStudy = {
   heroFigures: [
     {
       image: image(
-        'home-morning-afternoon-evening.png',
+        'home-morning-afternoon-evening.webp',
         'The redesigned Partner Hub home screen in its morning, afternoon and evening states, each greeting the partner and showing top-task links and alerts',
-        2899,
-        1306,
+        2240,
+        1009,
       ),
       caption: 'The new home screen greets partners and adapts through the day',
       width: 1120,
@@ -178,10 +178,10 @@ export const partnerHub: CaseStudy = {
           figures: [
             {
               image: image(
-                'sitemap.jpg',
+                'sitemap.webp',
                 'The full sticky-note sitemap: top-level sections branching from the home page, with color-coded pages beneath each',
-                3030,
-                873,
+                2240,
+                645,
               ),
               caption: 'My sitemap, rebuilt around partners’ top tasks',
               width: 1120,
@@ -208,7 +208,7 @@ export const partnerHub: CaseStudy = {
               figures: [
                 {
                   image: image(
-                    'home-phone.jpg',
+                    'home-phone.webp',
                     'The new home screen on a phone, with top-task links stacked first, then alerts and stories',
                     430,
                     1480,
@@ -237,7 +237,7 @@ export const partnerHub: CaseStudy = {
               figures: [
                 {
                   image: image(
-                    'navigation.jpg',
+                    'navigation.webp',
                     'The new Store navigation: five areas such as Coffee and Beverage and Ops Excellence, with quick links to tools like Cash Management and Decision Center',
                     2108,
                     1129,
@@ -256,10 +256,10 @@ export const partnerHub: CaseStudy = {
               figures: [
                 {
                   image: image(
-                    'page-templates.png',
+                    'page-templates.webp',
                     'The standard and advanced page templates, each shown on phone and desktop',
-                    2696,
-                    1482,
+                    2240,
+                    1231,
                   ),
                   width: 1120,
                   grow: true,

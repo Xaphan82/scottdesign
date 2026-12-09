@@ -24,7 +24,7 @@ export const playbuilder: CaseStudy = {
   heroFigures: [
     {
       image: ipad(
-        'drag-partner.png',
+        'drag-partner.webp',
         'Flex play screen: a partner is dragged from one position to another on the coffeehouse floor map',
         'small',
       ),
@@ -33,7 +33,7 @@ export const playbuilder: CaseStudy = {
     },
     {
       image: ipad(
-        'drag-routine.png',
+        'drag-routine.webp',
         'Flex play screen: a Blended Beverage Routine is dragged onto position 2 on the floor map',
         'large',
       ),
@@ -85,12 +85,12 @@ export const playbuilder: CaseStudy = {
           separator: { wide: '⇄', narrow: '↓' },
           figures: [
             {
-              image: before('before-floor-map.png', 'The original Playbuilder home screen: a floor map with three assigned partners'),
+              image: before('before-floor-map.webp', 'The original Playbuilder home screen: a floor map with three assigned partners'),
               width: 360,
               grow: true,
             },
             {
-              image: before('before-partner-list.png', 'The original Change partner screen: a full-screen list of partner names'),
+              image: before('before-partner-list.webp', 'The original Change partner screen: a full-screen list of partner names'),
               width: 360,
               grow: true,
             },
@@ -146,21 +146,21 @@ export const playbuilder: CaseStudy = {
           spacing: 'large',
           figures: [
             {
-              image: ipad('iteration-original.png', 'Original design: floor map with partners listed below', 'small'),
+              image: ipad('iteration-original.webp', 'Original design: floor map with partners listed below', 'small'),
               title: 'Original',
               caption: 'The map, with changes made on another screen.',
               width: 260,
               grow: true,
             },
             {
-              image: ipad('iteration-first.png', 'First iteration: all of today’s partners shown above the floor map', 'large'),
+              image: ipad('iteration-first.webp', 'First iteration: all of today’s partners shown above the floor map', 'large'),
               title: 'First iteration',
               caption: 'An all-in-one view, with many ways to see partners.',
               width: 260,
               grow: true,
             },
             {
-              image: ipad('iteration-later.png', 'Later iteration: partners grouped into tabs above a larger floor map', 'large'),
+              image: ipad('iteration-later.webp', 'Later iteration: partners grouped into tabs above a larger floor map', 'large'),
               title: 'Later iteration',
               caption: 'Clearer grouping and affordances, and more room for the map.',
               width: 260,
@@ -187,7 +187,7 @@ export const playbuilder: CaseStudy = {
               figures: [
                 {
                   image: ipad(
-                    'recommended-play.png',
+                    'recommended-play.webp',
                     'Playbuilder home screen showing the recommended play on the floor map, with a Flex Play button',
                     'large',
                   ),
@@ -195,7 +195,7 @@ export const playbuilder: CaseStudy = {
                   width: 360,
                 },
                 {
-                  image: ipad('drag-partner.png', 'Dragging a partner to a new position on the floor map', 'small'),
+                  image: ipad('drag-partner.webp', 'Dragging a partner to a new position on the floor map', 'small'),
                   caption: 'Positions show what’s open as you drag',
                   width: 360,
                 },
@@ -209,7 +209,7 @@ export const playbuilder: CaseStudy = {
               figures: [
                 {
                   image: ipad(
-                    'assign-partner-panel.png',
+                    'assign-partner-panel.webp',
                     'Tapping a position opens an Assign Partner panel beside the floor map, grouped by this daypart and outside the daypart',
                     'large',
                   ),
@@ -227,7 +227,7 @@ export const playbuilder: CaseStudy = {
               figures: [
                 {
                   image: ipad(
-                    'iteration-later.png',
+                    'iteration-later.webp',
                     'Assign play screen with tabs for This daypart, Outside this daypart, Not scheduled and Borrowed',
                     'large',
                   ),
@@ -243,7 +243,7 @@ export const playbuilder: CaseStudy = {
               ],
               figures: [
                 {
-                  image: ipad('drag-routine.png', 'Dragging a Blended Beverage Routine onto position 2', 'large'),
+                  image: ipad('drag-routine.webp', 'Dragging a Blended Beverage Routine onto position 2', 'large'),
                   caption: 'Drag a routine onto a partner',
                   width: 536,
                 },

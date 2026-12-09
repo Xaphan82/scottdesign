@@ -69,7 +69,7 @@ export const projects: readonly Project[] = [
     company: 'Starbucks',
     card: {
       image: {
-        src: '/images/store-resources/card.png',
+        src: '/images/store-resources/card.webp',
         alt: 'Two redesigned Store Resources screens: the category menu and the Food page',
         width: 1920,
         height: 1000,
@@ -92,7 +92,7 @@ export const projects: readonly Project[] = [
         keyDecision:
           'Trade the consultant’s custom screens for two templates the CMS and engineers could deliver before the license ended.',
         beforeImage: {
-          src: '/images/store-resources/old-folder.jpg',
+          src: '/images/store-resources/old-folder.webp',
           alt: 'Before: the old app, a grid of identical PDF icons',
           width: 1620,
           height: 2160,
@@ -112,7 +112,7 @@ export const projects: readonly Project[] = [
     company: 'Starbucks',
     card: {
       image: {
-        src: '/images/playbuilder/card.png',
+        src: '/images/playbuilder/card.webp',
         alt: 'Two Playbuilder Flex Play screens: dragging a routine onto a position, and assigning a partner from a panel',
         width: 1920,
         height: 1000,
@@ -136,7 +136,7 @@ export const projects: readonly Project[] = [
         keyDecision:
           'Drag for speed, tap for access. In-store testing showed dragging was hard for some partners, so every change can also be made with a tap.',
         beforeImage: {
-          src: '/images/playbuilder/before-partner-list.png',
+          src: '/images/playbuilder/before-partner-list.webp',
           alt: 'Before: the original Change partner screen, a full-screen list of names',
           width: 960,
           height: 1071,
@@ -160,10 +160,10 @@ export const projects: readonly Project[] = [
     company: 'Starbucks',
     card: {
       image: {
-        src: '/images/partner-hub/card.png',
+        src: '/images/partner-hub/card.webp',
         alt: 'The redesigned Partner Hub home screen in its morning, afternoon and evening states',
-        width: 2901,
-        height: 1302,
+        width: 2240,
+        height: 1005,
       },
       mobileImage: {
         src: '/images/partner-hub/home-desktop.jpg',
@@ -238,7 +238,7 @@ export const projects: readonly Project[] = [
         keyDecision:
           'Make scanning the main input. Each scan is checked as it happens, and a bad scan shows the correct format instead of just failing.',
         beforeImage: {
-          src: '/images/eagle-prep/original-app.png',
+          src: '/images/eagle-prep/original-app.webp',
           alt: 'Before: the original app, a single list of 15 function buttons',
           width: 338,
           height: 524,

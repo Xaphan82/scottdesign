@@ -18,14 +18,14 @@ export const storeResources: CaseStudy = {
   heroFigures: [
     {
       image: ipad(
-        'menu.png',
+        'menu.webp',
         'Store Resources menu listing seven categories: Communications and Promotions, Beverage, Food, Starbucks Standards, Training, Equipment and Technology, Testing and Innovation',
       ),
       caption: 'Seven clear categories, one menu',
       width: 440,
     },
     {
-      image: ipad('food.png', 'Food category page with featured offerings, Starbucks Standards and Resources sections'),
+      image: ipad('food.webp', 'Food category page with featured offerings, Starbucks Standards and Resources sections'),
       caption: 'A first-level page: Food',
       width: 440,
     },
@@ -74,12 +74,12 @@ export const storeResources: CaseStudy = {
           type: 'figures',
           figures: [
             {
-              image: ipad('old-home.jpg', 'The old app’s home screen: rows of identical green category tiles'),
+              image: ipad('old-home.webp', 'The old app’s home screen: rows of identical green category tiles'),
               width: 360,
               grow: true,
             },
             {
-              image: ipad('old-folder.jpg', 'The old app’s Train a Barista folder: a grid of identical PDF icons'),
+              image: ipad('old-folder.webp', 'The old app’s Train a Barista folder: a grid of identical PDF icons'),
               width: 360,
               grow: true,
             },
@@ -130,7 +130,7 @@ export const storeResources: CaseStudy = {
           figures: [
             {
               image: ipad(
-                'prototype-second-level.jpg',
+                'prototype-second-level.webp',
                 'Prototype of a second-level page: Fall content grouped into Promotional Guides, Promotional Tools, Promotional Training, Monthly Update and Communications Video',
               ),
               caption: 'A prototype second-level page, grouped by content type',
@@ -156,13 +156,13 @@ export const storeResources: CaseStudy = {
               ],
               figures: [
                 {
-                  image: ipad('food.png', 'Food, a first-level page with featured offerings and groups of resources'),
+                  image: ipad('food.webp', 'Food, a first-level page with featured offerings and groups of resources'),
                   caption: 'First level: Food',
                   width: 440,
                 },
                 {
                   image: ipad(
-                    'food-cards.png',
+                    'food-cards.webp',
                     'Food Cards, a second-level page listing items under Bagels, Egg Bites and Bakes, Breakfast Sandwiches and more',
                   ),
                   caption: 'Second level: Food Cards',
@@ -177,7 +177,7 @@ export const storeResources: CaseStudy = {
               ],
               figures: [
                 {
-                  image: ipad('menu.png', 'Menu with seven categories'),
+                  image: ipad('menu.webp', 'Menu with seven categories'),
                   caption: 'The menu, open from any screen',
                   width: 536,
                 },
@@ -191,7 +191,7 @@ export const storeResources: CaseStudy = {
               figures: [
                 {
                   image: ipad(
-                    'beverage.png',
+                    'beverage.webp',
                     'Beverage page with search and menu buttons in the header, featured offerings, Starbucks Standards and Resources',
                   ),
                   caption: 'Search in the header of every page',

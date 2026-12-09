@@ -62,7 +62,9 @@ export function ProjectCard({ project, quickLookOpen, onToggleQuickLook }: Proje
           <div className="project-card__actions">
             <PrimaryButtonLink to={path}>{card.cta}</PrimaryButtonLink>
             <SecondaryButton onClick={onToggleQuickLook} expanded={quickLookOpen} controls={panelId}>
-              {cardLabels.quickLook}{' '}
+              {cardLabels.quickLook}
+              {/* Screen readers hear which project, e.g. "Quick look: Store Resources"; the button looks the same. */}
+              <span className="visually-hidden">: {project.name}</span>{' '}
               <span aria-hidden="true" className="project-card__toggle-sign">
                 {quickLookOpen ? '−' : '+'}
               </span>

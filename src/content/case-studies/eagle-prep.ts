@@ -68,7 +68,7 @@ export const eaglePrep: CaseStudy = {
             'When an input or step failed, the app reported the failure with little or no explanation.',
           ],
           figure: {
-            image: image('original-app.png', 'The original Eagle Prep app: a single list of 15 function buttons', 338, 524),
+            image: image('original-app.webp', 'The original Eagle Prep app: a single list of 15 function buttons', 338, 524),
             caption: 'Before: the original app',
             width: 260,
             grow: true,
@@ -130,7 +130,7 @@ export const eaglePrep: CaseStudy = {
           figures: [
             {
               image: image(
-                'workflow-sticky-notes.jpg',
+                'workflow-sticky-notes.webp',
                 "Sticky notes arranged in columns, mapping each department's steps in sequence",
                 830,
                 403,
@@ -140,7 +140,7 @@ export const eaglePrep: CaseStudy = {
             },
             {
               image: image(
-                'feature-usage-sticky-notes.jpg',
+                'feature-usage-sticky-notes.webp',
                 'Printed screens of the original app annotated with sticky notes about feature use',
                 821,
                 399,

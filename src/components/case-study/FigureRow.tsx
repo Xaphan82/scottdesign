@@ -66,6 +66,8 @@ function FigureView({ figure, eager, stacked }: { figure: Figure; eager: boolean
         width={figure.image.width}
         height={figure.image.height}
         loading={eager ? 'eager' : 'lazy'}
+        // Images at the top of the page are the first thing people see: fetch them before anything else.
+        fetchPriority={eager ? 'high' : 'auto'}
         decoding="async"
         className={imageClasses.filter(Boolean).join(' ')}
         style={imageStyle}
