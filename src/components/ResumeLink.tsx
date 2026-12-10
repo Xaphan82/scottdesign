@@ -1,5 +1,5 @@
 import { site } from '../content/site'
-import './ResumeLink.css'
+import { NewTabLink } from './NewTabLink'
 
 type ResumeLinkProps = {
   /** Extra classes for the link's look in each place (header, menu, footer). */
@@ -8,33 +8,11 @@ type ResumeLinkProps = {
   onClick?: () => void
 }
 
-/**
- * "Resume ↗": opens the PDF in a new tab.
- * The arrow is sized to the capital letters and its bottom sits on the text baseline.
- */
+/** "Resume ↗": opens the PDF in a new tab. */
 export function ResumeLink({ className, onClick }: ResumeLinkProps) {
   return (
-    <a
-      href={site.resumeUrl}
-      target="_blank"
-      rel="noopener"
-      aria-label="Resume (PDF, opens in a new tab)"
-      className={['resume-link', className].filter(Boolean).join(' ')}
-      onClick={onClick}
-    >
+    <NewTabLink href={site.resumeUrl} label="Resume (PDF, opens in a new tab)" className={className} onClick={onClick}>
       Resume
-      <svg
-        className="resume-link__icon"
-        aria-hidden="true"
-        viewBox="0 0 24 24"
-        fill="none"
-        stroke="currentColor"
-        strokeWidth="3.2"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-      >
-        <path d="M2 22L22 2M8 2h14v14" />
-      </svg>
-    </a>
+    </NewTabLink>
   )
 }

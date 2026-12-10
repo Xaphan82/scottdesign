@@ -1,7 +1,7 @@
 /*
  * Partner Hub case study. Copied verbatim from 08-partner-hub-desktop and 09-partner-hub-mobile,
  * except the SUS numbers Scott corrected on Dec 9, 2026: starting score 57 (the designs say 58),
- * grade D (designs: D+) and a 33% rise (designs: 32%).
+ * grade D (designs: D+) and a 33% rise (designs: 32%), and "Grade" written after each grade ("B Grade").
  */
 import type { CaseStudy } from '../caseStudyTypes'
 import type { ImageInfo } from '../projects'
@@ -36,7 +36,7 @@ export const partnerHub: CaseStudy = {
     { label: 'Platform', value: 'On-premise SharePoint to SharePoint Online' },
   ],
   stats: [
-    { value: '57 → 76', label: 'SUS score, D to B' },
+    { value: '57 → 76', label: 'SUS score, D Grade to B Grade' },
     { value: '+48%', label: 'Partner approval of the site' },
     { value: '~10', label: 'Content teams moved to new templates' },
   ],
@@ -288,9 +288,9 @@ export const partnerHub: CaseStudy = {
         {
           type: 'scoreChart',
           description:
-            'SUS score rose from 57, grade D, in September 2023 to 76, grade B, in April 2024. Industry average is 68.',
-          from: { value: 57, label: 'Sept 2023 · D' },
-          to: { value: 76, label: 'Apr 2024 · B' },
+            'SUS score rose from 57, D Grade, in September 2023 to 76, B Grade, in April 2024. Industry average is 68.',
+          from: { value: 57, label: 'Sept 2023', detail: 'D Grade' },
+          to: { value: 76, label: 'Apr 2024', detail: 'B Grade' },
           reference: { value: 68, label: 'Industry avg 68' },
         },
         {

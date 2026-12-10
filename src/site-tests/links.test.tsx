@@ -73,9 +73,12 @@ describe.each(sitePaths)('links on %s', (pagePath) => {
         }
       }
 
-      // A link that opens a new tab mustn't give that tab control of this one.
       if (link.getAttribute('target') === '_blank') {
+        // A link that opens a new tab mustn't give that tab control of this one…
         expect(link.getAttribute('rel') ?? '', which).toMatch(/\bnoopener\b/)
+        // …and shows the ↗ arrow and tells screen readers it opens a new tab.
+        expect(link.querySelector('.new-tab-link__icon'), `no ↗ arrow: ${which}`).not.toBeNull()
+        expect(link, which).toHaveAccessibleName(expect.stringContaining('opens in a new tab'))
       }
     }
   })

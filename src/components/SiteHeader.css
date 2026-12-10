@@ -86,11 +86,11 @@
   }
 
   /* The Resume arrow in the menu is a fixed 18px, 10px after the word. */
-  .mobile-menu__link.resume-link {
+  .mobile-menu__link.new-tab-link {
     gap: 10px;
   }
 
-  .mobile-menu__link .resume-link__icon {
+  .mobile-menu__link .new-tab-link__icon {
     width: 18px;
     height: 18px;
   }

@@ -1,12 +1,12 @@
 /* Lines the text and arrow up on their baselines. An SVG's baseline is its bottom edge,
    so the arrow's bottom sits exactly on the text baseline. */
-.resume-link {
+.new-tab-link {
   display: inline-flex;
   align-items: baseline;
   gap: 6px;
 }
 
-.resume-link__icon {
+.new-tab-link__icon {
   flex: none;
   display: block;
   /* 0.72em is about the height of a capital letter in Inter Tight. */

@@ -115,8 +115,9 @@ export type Block =
       type: 'scoreChart'
       /** What a screen reader says instead of reading the chart's pieces. */
       description: string
-      from: { value: number; label: string }
-      to: { value: number; label: string }
+      /** `detail` (e.g. the grade) follows the label after a dot; on phones it gets its own line. */
+      from: { value: number; label: string; detail?: string }
+      to: { value: number; label: string; detail?: string }
       reference: { value: number; label: string }
     }
   /** Before/after bars, each rating out of 10. */

@@ -1,7 +1,7 @@
 import type { CSSProperties } from 'react'
 import './Charts.css'
 
-type Point = { value: number; label: string }
+type Point = { value: number; label: string; detail?: string }
 
 /** Puts a number into a CSS variable, as a percent of the chart's width. */
 const at = (name: string, percent: number) => ({ [name]: `${percent}%` }) as CSSProperties
@@ -32,11 +32,11 @@ export function ScoreChart({
 
       <div className="score-chart__label score-chart__label--from" style={at('--at', from.value)}>
         <p className="score-chart__value">{from.value}</p>
-        <p className="mono score-chart__caption">{from.label}</p>
+        <Caption point={from} />
       </div>
       <div className="score-chart__label score-chart__label--to" style={at('--at', to.value)}>
         <p className="score-chart__value">{to.value}</p>
-        <p className="mono score-chart__caption">{to.label}</p>
+        <Caption point={to} />
       </div>
       <p className="mono score-chart__axis score-chart__axis--reference" style={at('--at', reference.value)}>
         {reference.label}
@@ -44,6 +44,24 @@ export function ScoreChart({
       <p className="mono score-chart__axis score-chart__axis--min">0</p>
       <p className="mono score-chart__axis score-chart__axis--max">100</p>
     </div>
+  )
+}
+
+/**
+ * "Sept 2023 · D Grade" on one line. On phones the dot is hidden and the detail moves to a
+ * second line (see Charts.css), because there isn't room beside the marker for both.
+ */
+function Caption({ point }: { point: Point }) {
+  return (
+    <p className="mono score-chart__caption">
+      {point.label}
+      {point.detail && (
+        <>
+          <span className="score-chart__dot"> · </span>
+          <span className="score-chart__detail">{point.detail}</span>
+        </>
+      )}
+    </p>
   )
 }
 

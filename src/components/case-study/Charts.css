@@ -99,6 +99,8 @@
   left: var(--at);
   transform: translateX(-50%);
   color: var(--text);
+  /* Without this, a mark near the right edge wraps ("Industry avg" / "68") on phones. */
+  white-space: nowrap;
 }
 
 .score-chart__axis--min {
@@ -189,6 +191,37 @@
 @media (max-width: 767px) {
   .score-chart__value {
     font-size: 26px;
+  }
+
+  /* No room beside the markers for "Apr 2024 · B Grade", so the grade gets its own line… */
+  .score-chart__dot {
+    display: none;
+  }
+
+  .score-chart__detail {
+    display: block;
+  }
+
+  /* …and everything below the captions moves down one line (18px) to make room. */
+  .score-chart {
+    height: 168px;
+  }
+
+  .score-chart__track,
+  .score-chart__range {
+    top: 88px;
+  }
+
+  .score-chart__marker {
+    top: 81px;
+  }
+
+  .score-chart__tick {
+    top: 76px;
+  }
+
+  .score-chart__axis {
+    top: 118px;
   }
 
   .ratings {
