@@ -1,7 +1,7 @@
-import { Link } from 'react-router-dom'
 import { cardLabels } from '../../content/home'
-import { projectCardId, projectNumber, projectPath, type ImageInfo, type Project } from '../../content/projects'
+import { projectCardId, projectNumber, projectPath, type Project } from '../../content/projects'
 import { PrimaryButtonLink, SecondaryButton } from '../Button'
+import { ZoomableImage } from '../ZoomableImage'
 import './ProjectCard.css'
 
 type ProjectCardProps = {
@@ -26,12 +26,13 @@ export function ProjectCard({ project, quickLookOpen, onToggleQuickLook }: Proje
         </span>
       </p>
 
-      <Link to={path} aria-label={`${project.name} case study`} className={`project-card__image-link project-card__image-link--${card.imageStyle}`}>
+      {/* Click or tap the image to see it larger. */}
+      <div className={`project-card__media project-card__media--${card.imageStyle}`}>
         {/* When a project has a separate phone image, CSS shows one and hides the other.
             Hidden lazy images are never downloaded. */}
-        <CardImage image={card.image} className={card.mobileImage ? 'project-card__image--desktop-only' : undefined} />
-        {card.mobileImage && <CardImage image={card.mobileImage} className="project-card__image--mobile-only" />}
-      </Link>
+        <ZoomableImage image={card.image} className={card.mobileImage ? 'project-card__image--desktop-only' : undefined} />
+        {card.mobileImage && <ZoomableImage image={card.mobileImage} className="project-card__image--mobile-only" />}
+      </div>
 
       <div className="project-card__body">
         <div className="project-card__stat-block">
@@ -85,8 +86,9 @@ export function ProjectCard({ project, quickLookOpen, onToggleQuickLook }: Proje
         <div className="quick-look__column quick-look__column--decision">
           <p className="mono quick-look__label">{cardLabels.keyDecision}</p>
           <p className="quick-look__text quick-look__decision">{card.quickLook.keyDecision}</p>
-          <CardImage
+          <ZoomableImage
             image={card.quickLook.beforeImage}
+            caption={{ text: card.quickLook.beforeCaption }}
             className={`quick-look__before${card.quickLook.beforeImagePadded ? ' quick-look__before--padded' : ''}`}
           />
           <p className="mono quick-look__caption">{card.quickLook.beforeCaption}</p>
@@ -99,20 +101,5 @@ export function ProjectCard({ project, quickLookOpen, onToggleQuickLook }: Proje
         </div>
       </div>
     </article>
-  )
-}
-
-/** An <img> with its size set, so the page doesn't jump when it loads, and lazy loading. */
-function CardImage({ image, className }: { image: ImageInfo; className?: string }) {
-  return (
-    <img
-      src={image.src}
-      alt={image.alt}
-      width={image.width}
-      height={image.height}
-      loading="lazy"
-      decoding="async"
-      className={className}
-    />
   )
 }

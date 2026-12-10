@@ -66,6 +66,7 @@
   --error: #b42318;
   --chart-track: #e0e0db; /* empty part of a bar or scale */
   --chart-before: #8f8f89; /* "before" values in charts */
+  --overlay: #1a1a1a; /* behind an enlarged image (same as --text) */
 
   /* Type */
   --font-sans: 'Inter Tight', 'Inter Tight Fallback', system-ui, sans-serif;

@@ -1,0 +1,133 @@
+/* ---------- Images that can be enlarged ---------- */
+
+/* The magnifying-glass cursor says "click to see this bigger". */
+.zoomable-image {
+  cursor: zoom-in;
+}
+
+/* ---------- The enlarged view ---------- */
+
+/* The dialog itself is the dark layer and fills the window. */
+.image-viewer {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  /* Browsers give dialogs a max size, margin, border and padding of their own: undo them. */
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  border: 0;
+  padding: 64px var(--gutter) var(--gutter);
+  background: var(--overlay);
+  color: var(--surface);
+  animation: image-viewer-in var(--ease);
+}
+
+/* The dialog above already darkens the page, so the browser's own backdrop stays clear. */
+.image-viewer::backdrop {
+  background: transparent;
+}
+
+/*
+ * Image on top, caption right under it, the pair centered in the window. The image row is as
+ * tall as the image, but no taller than the space the caption leaves; the image shrinks to fit
+ * inside it (max-height: 100%) without changing its shape.
+ */
+.image-viewer__figure {
+  display: grid;
+  grid-template-rows: minmax(0, max-content) auto;
+  align-content: center;
+  justify-items: center;
+  gap: 16px;
+  height: 100%;
+  margin: 0;
+}
+
+.image-viewer__image {
+  display: block;
+  /* Its own size (from the file), but never wider or taller than the space it has. */
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 100%;
+  border-radius: var(--radius);
+  /* Some images have see-through areas and were drawn for the Stone page color. */
+  background: var(--bg);
+}
+
+.image-viewer__caption {
+  max-width: 720px;
+  text-align: center;
+  font-size: 15px;
+  line-height: 1.5;
+  /* Light gray: readable on the dark overlay (contrast above AA). */
+  color: #d4d4cf;
+}
+
+.image-viewer__title {
+  display: block;
+  margin-bottom: 4px;
+  font-size: 17px;
+  font-weight: 500;
+  color: var(--surface);
+}
+
+/* 48×48 X in the top right corner. */
+.image-viewer__close {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  padding: 0;
+  border: 0;
+  border-radius: var(--radius);
+  background: none;
+  color: var(--surface);
+  cursor: pointer;
+}
+
+.image-viewer__close:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+/* A white focus ring shows up better than orange on the dark overlay. */
+.image-viewer :focus-visible {
+  outline-color: var(--surface);
+}
+
+/* The page behind stays put while the viewer is open. */
+html:has(.image-viewer[open]) {
+  overflow: hidden;
+}
+
+/* Phones: the image uses the full width of the screen (the caption keeps its side margins). */
+@media (max-width: 767px) {
+  .image-viewer {
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  .image-viewer__image {
+    border-radius: 0;
+  }
+
+  .image-viewer__caption {
+    padding: 0 var(--gutter);
+  }
+}
+
+@keyframes image-viewer-in {
+  from {
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .image-viewer {
+    animation: none;
+  }
+}

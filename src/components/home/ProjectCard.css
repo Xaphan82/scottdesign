@@ -27,13 +27,11 @@
 }
 
 /* ---------- Main image ---------- */
-.project-card__image-link {
-  display: block;
+.project-card__media {
   margin-right: 12%;
-  text-decoration: none;
 }
 
-.project-card__image-link img {
+.project-card__media img {
   display: block;
   width: 100%;
   height: auto;
@@ -42,7 +40,7 @@
 /* White UI screenshot: centered, white mat inside a thin border.
    Width is set (not left to "auto") so the browser reserves the right space before the
    image loads. 724px makes it 500px tall at full width, like the design. */
-.project-card__image-link--matted img {
+.project-card__media--matted img {
   width: 100%;
   max-width: 724px;
   margin: 0 auto;
@@ -235,11 +233,11 @@
     font-size: 22px;
   }
 
-  .project-card__image-link {
+  .project-card__media {
     margin-right: 0;
   }
 
-  .project-card__image-link--matted img {
+  .project-card__media--matted img {
     max-width: none;
     padding: 8px;
   }
@@ -253,7 +251,7 @@
   }
 
   /* Phone version of the Partner Hub image: cropped to the top 240px. */
-  .project-card__image-link img.project-card__image--mobile-only {
+  .project-card__media img.project-card__image--mobile-only {
     height: 240px;
     object-fit: cover;
     object-position: top;

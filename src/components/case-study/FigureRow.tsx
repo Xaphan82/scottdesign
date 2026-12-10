@@ -1,5 +1,6 @@
 import { Fragment, type CSSProperties } from 'react'
 import type { Figure } from '../../content/caseStudyTypes'
+import { ZoomableImage } from '../ZoomableImage'
 import './FigureRow.css'
 
 type FigureRowProps = {
@@ -60,15 +61,11 @@ function FigureView({ figure, eager, stacked }: { figure: Figure; eager: boolean
 
   return (
     <figure className="figure-row__figure" style={figureStyle}>
-      <img
-        src={figure.image.src}
-        alt={figure.image.alt}
-        width={figure.image.width}
-        height={figure.image.height}
-        loading={eager ? 'eager' : 'lazy'}
-        // Images at the top of the page are the first thing people see: fetch them before anything else.
-        fetchPriority={eager ? 'high' : 'auto'}
-        decoding="async"
+      {/* Click or tap to see it larger, with the same caption. */}
+      <ZoomableImage
+        image={figure.image}
+        caption={figure.title ? { title: figure.title, text: figure.caption } : { text: figure.caption }}
+        eager={eager}
         className={imageClasses.filter(Boolean).join(' ')}
         style={imageStyle}
       />
