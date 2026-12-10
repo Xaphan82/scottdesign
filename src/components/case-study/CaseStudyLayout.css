@@ -118,20 +118,29 @@
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  gap: 14px;
   list-style: none;
   margin: 0;
   padding: 0;
 }
 
-/* Sizes each row to its (smaller, mono) link rather than to the 16px body text. */
+/*
+ * Each row is 44px tall, so the links are 44px apart (top to top) and each one gets
+ * a full 44px tap area (from .tap-area) without overlapping its neighbors.
+ * align-items: flex-start keeps the link (and its underline) at its own text height
+ * instead of stretching it to fill the row.
+ */
 .case-summary__links li {
   display: flex;
+  align-items: flex-start;
+  min-height: 44px;
+}
+
+/* Nothing follows the last link, so its row doesn't need the extra height. */
+.case-summary__links li:last-child {
+  min-height: 0;
 }
 
 .case-summary__link {
-  /* The links are 33px apart (top to top), so their tap areas stop there. */
-  --tap-height: 33px;
   padding-bottom: 2px;
   border-bottom: 1px solid var(--line);
   text-decoration: none;

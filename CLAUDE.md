@@ -38,7 +38,7 @@ The design files contain markup that exists only for the design canvas. Translat
 - Fonts: Inter Tight (400, 500, 600) and JetBrains Mono (400, 500). Self-host with `@fontsource/inter-tight`
   and `@fontsource/jetbrains-mono` (no third-party requests).
 - Deploy: a Cloudflare **Worker with static assets** (not Pages), connected to this GitHub repo through Workers Builds
-  (build command `npm run build`, deploy command `npx wrangler deploy`). Every push to `main` deploys.
+  (build command `npm test && npm run build`, so a failing test stops the deploy; deploy command `npx wrangler deploy`). Every push to `main` deploys.
   `wrangler.jsonc` in the repo root tells Cloudflare to serve `./dist` and sets
   `"not_found_handling": "single-page-application"`, which serves `index.html` for any path that isn't a file, so deep links
   like `/work/playbuilder` work. Keep that file as it is (its `name` must match the Worker's name in the dashboard).
