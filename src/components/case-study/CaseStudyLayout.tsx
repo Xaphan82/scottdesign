@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import type { CaseStudy } from '../../content/caseStudyTypes'
+import { caseStudyLabels } from '../../content/caseStudyLabels'
 import { projectCardId, type Project } from '../../content/projects'
 import { SectionHeading } from '../SectionHeading'
 import { BlockView } from './Blocks'
@@ -10,14 +10,14 @@ import './CaseStudyLayout.css'
 
 type CaseStudyLayoutProps = {
   project: Project
-  study: CaseStudy
 }
 
 /**
  * The whole case study page, top to bottom:
  * intro, At a glance + stats, In short + Jump to, the sections, then the Next project link.
  */
-export function CaseStudyLayout({ project, study }: CaseStudyLayoutProps) {
+export function CaseStudyLayout({ project }: CaseStudyLayoutProps) {
+  const study = project.caseStudy
   return (
     <>
       <section
@@ -26,7 +26,7 @@ export function CaseStudyLayout({ project, study }: CaseStudyLayoutProps) {
       >
         {/* Back to the home page, scrolled to this project's card. */}
         <Link to={`/#${projectCardId(project.slug)}`} className="mono case-intro__back tap-area">
-          ← All work
+          {caseStudyLabels.backToWork}
         </Link>
         <p className="mono case-intro__eyebrow">
           {project.name} <span className="case-intro__company">/ {project.company}</span>
@@ -38,7 +38,7 @@ export function CaseStudyLayout({ project, study }: CaseStudyLayoutProps) {
         <FigureRow figures={study.heroFigures} eager />
       </section>
 
-      <section className="case-glance" aria-label="At a glance">
+      <section className="case-glance" aria-label={caseStudyLabels.atAGlance}>
         <dl className="case-glance__facts">
           {study.atAGlance.map((fact) => (
             <div key={fact.label} className="case-glance__fact">
@@ -52,15 +52,15 @@ export function CaseStudyLayout({ project, study }: CaseStudyLayoutProps) {
 
       <section className="case-summary" aria-label="Summary">
         <div className="case-summary__short">
-          <p className="mono case-summary__label">In short</p>
+          <p className="mono case-summary__label">{caseStudyLabels.inShort}</p>
           {study.inShort.map((item) => (
             <p key={item.lead} className="case-summary__item">
               <span className="case-summary__lead">{item.lead}</span> {item.text}
             </p>
           ))}
         </div>
-        <nav className="case-summary__jump" aria-label="In this case study">
-          <p className="mono case-summary__label">Jump to</p>
+        <nav className="case-summary__jump" aria-label={caseStudyLabels.jumpToNav}>
+          <p className="mono case-summary__label">{caseStudyLabels.jumpTo}</p>
           <ul className="case-summary__links">
             {/* Sections without a navLabel are left out of Jump to. */}
             {study.sections

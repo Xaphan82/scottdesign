@@ -1,4 +1,4 @@
-import { site } from '../content/site'
+import { linkText, site } from '../content/site'
 import { NewTabLink } from './NewTabLink'
 
 type ResumeLinkProps = {
@@ -11,8 +11,8 @@ type ResumeLinkProps = {
 /** "Resume ↗": opens the PDF in a new tab. */
 export function ResumeLink({ className, onClick }: ResumeLinkProps) {
   return (
-    <NewTabLink href={site.resumeUrl} label="Resume (PDF, opens in a new tab)" className={className} onClick={onClick}>
-      Resume
+    <NewTabLink href={site.resumeUrl} label={linkText.resumeLabel} className={className} onClick={onClick}>
+      {linkText.resume}
     </NewTabLink>
   )
 }

@@ -1,18 +1,38 @@
 /*
- * Partner Hub case study. Copied verbatim from 08-partner-hub-desktop and 09-partner-hub-mobile,
- * except the SUS numbers Scott corrected on Dec 9, 2026: starting score 57 (the designs say 58),
- * grade D (designs: D+) and a 33% rise (designs: 32%), and "Grade" written after each grade ("B Grade").
+ * Everything about Partner Hub in one place: its card on the home page, its teaser in the
+ * "Next" link at the bottom of the case study before it, and its case study page.
+ *
+ * Text that appears in more than one of those places is written once, in `shared` below.
+ * Change it there and every place that uses it updates.
+ *
+ * Text copied verbatim from 08-partner-hub-desktop and 09-partner-hub-mobile, with Scott's later
+ * edits, including the SUS numbers he corrected on Dec 9, 2026: starting score 57 (the designs
+ * say 58), grade D (designs: D+) and a 33% rise (designs: 32%), and "Grade" written after each
+ * grade ("B Grade").
  */
-import type { CaseStudy } from '../caseStudyTypes'
-import type { ImageInfo } from '../projects'
+import { commonSections } from '../caseStudyLabels.ts'
+import type { CaseStudy } from '../caseStudyTypes.ts'
+import type { ImageInfo, Project } from '../projectTypes.ts'
+
+const shared = {
+  /** Case study title, home card headline and "Next" teaser. */
+  headline: 'Rebuilt Starbucks’ intranet around top tasks for 90,000+ partners.',
+  role: 'Lead UX: strategy, information architecture, interaction design, usability',
+  /** The big number on the home card, and the first stat on the case study. */
+  mainStat: { value: '57 → 76', label: 'Usability score (SUS), D Grade to B Grade' },
+  /** In the home card's Quick look, and the large quote in the case study's outcome. */
+  storeManagerQuote: {
+    text: '“I like quick buttons to find things easier, I like the way info is organized much better… I think it’s miles above what it used to be.”',
+    attribution: '— Store manager',
+  },
+}
 
 function image(file: string, alt: string, width: number, height: number): ImageInfo {
   return { src: `/images/partner-hub/${file}`, alt, width, height }
 }
 
-export const partnerHub: CaseStudy = {
-  slug: 'partner-hub',
-  title: 'Rebuilt Starbucks’ intranet around top tasks, while moving it to a new platform in 8 months.',
+const caseStudy: CaseStudy = {
+  title: shared.headline,
   intro:
     'Partner Hub is where 90,000+ North American partners find store tools, pay, benefits and company news. It had to move to SharePoint Online before the old site lost support. I led UX strategy to turn that move into a ground-up redesign.',
   heroFigures: [
@@ -30,13 +50,13 @@ export const partnerHub: CaseStudy = {
     },
   ],
   atAGlance: [
-    { label: 'Role', value: 'Lead UX: strategy, information architecture, interaction design, usability' },
+    { label: 'Role', value: shared.role },
     { label: 'Team', value: 'Product manager, visual designer, UX researcher, development team' },
     { label: 'Timeline', value: 'About 8 months, 2024' },
     { label: 'Platform', value: 'On-premise SharePoint to SharePoint Online' },
   ],
   stats: [
-    { value: '57 → 76', label: 'SUS score, D Grade to B Grade' },
+    shared.mainStat,
     { value: '+48%', label: 'Partner approval of the site' },
     { value: '~10', label: 'Content teams moved to new templates' },
   ],
@@ -56,9 +76,7 @@ export const partnerHub: CaseStudy = {
   ],
   sections: [
     {
-      id: 'problem',
-      navLabel: 'Problem',
-      label: '// the problem',
+      ...commonSections.problem,
       title: 'A platform move with a deadline, and a site partners couldn’t navigate',
       blocks: [
         {
@@ -148,9 +166,7 @@ export const partnerHub: CaseStudy = {
       ],
     },
     {
-      id: 'research',
-      navLabel: 'Research',
-      label: '// research',
+      ...commonSections.research,
       title: 'A sitemap rebuilt from the ground up around top tasks',
       blocks: [
         {
@@ -193,9 +209,7 @@ export const partnerHub: CaseStudy = {
       ],
     },
     {
-      id: 'decisions',
-      navLabel: 'Decisions',
-      label: '// key decisions',
+      ...commonSections.decisions,
       title: 'Designed for the tasks partners come for',
       blocks: [
         {
@@ -274,9 +288,7 @@ export const partnerHub: CaseStudy = {
       ],
     },
     {
-      id: 'outcome',
-      navLabel: 'Outcome',
-      label: '// the outcome',
+      ...commonSections.outcome,
       title: 'From below average to above it',
       blocks: [
         {
@@ -314,10 +326,7 @@ export const partnerHub: CaseStudy = {
         },
         {
           type: 'quotes',
-          featured: {
-            text: '“I like quick buttons to find things easier, I like the way info is organized much better… I think it’s miles above what it used to be.”',
-            attribution: '— Store manager',
-          },
+          featured: shared.storeManagerQuote,
           others: [
             { text: '“Content is so easy to find, there is no guesswork.”', attribution: '— Partner' },
             { text: '“Easy to navigate to as my task is very front and center.”', attribution: '— Partner' },
@@ -342,9 +351,7 @@ export const partnerHub: CaseStudy = {
       ],
     },
     {
-      id: 'learned',
-      navLabel: 'What I learned',
-      label: '// what I learned',
+      ...commonSections.learned,
       title: 'Two things I’d do again',
       blocks: [
         {
@@ -364,4 +371,60 @@ export const partnerHub: CaseStudy = {
       ],
     },
   ],
+}
+
+export const partnerHub: Project = {
+  slug: 'partner-hub',
+  teaser: {
+    headline: shared.headline,
+    tagline: 'Starbucks intranet redesign',
+  },
+  name: 'Partner Hub',
+  company: 'Starbucks',
+  card: {
+    image: {
+      src: '/images/partner-hub/card.webp',
+      alt: 'The redesigned Partner Hub home screen in its morning, afternoon and evening states',
+      width: 2240,
+      height: 1005,
+    },
+    mobileImage: {
+      src: '/images/partner-hub/home-desktop.jpg',
+      alt: 'The redesigned Partner Hub home screen, greeting the partner above a grid of top-task links',
+      width: 1070,
+      height: 1480,
+    },
+    imageStyle: 'bleed',
+    stat: shared.mainStat.value,
+    statLabel: shared.mainStat.label,
+    headline: shared.headline,
+    problem:
+      '73% of partners found it hard to find what they needed, and the site had to move to a new platform on a fixed deadline.',
+    whatIDid:
+      'I led UX strategy, rebuilt the sitemap around top tasks, and designed the home screen, navigation and page templates.',
+    result:
+      'Usability rose from below the industry average to above it, and partner approval rose 48%.',
+    trickyPart:
+      'Moving every department’s content to a new platform on a fixed deadline, while also changing how it’s organized.',
+    cta: 'See how usability went from 57 to 76',
+    quickLook: {
+      role: shared.role,
+      teamAndTimeline: 'PM, visual designer, UX researcher, development team · about 8 months',
+      keyDecision:
+        'Rebuild the sitemap around partners’ top tasks instead of moving the old structure, then tree test it with store managers and shift supervisors.',
+      beforeImage: {
+        src: '/images/partner-hub/old-mega-menu.jpg',
+        alt: 'Before: the old Benefits mega menu, with more than 35 links',
+        width: 1546,
+        height: 747,
+      },
+      beforeCaption: 'Before: one of the old mega menus',
+      highlight: {
+        label: 'In their words',
+        value: shared.storeManagerQuote.text,
+        note: shared.storeManagerQuote.attribution,
+      },
+    },
+  },
+  caseStudy,
 }

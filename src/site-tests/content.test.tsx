@@ -4,7 +4,6 @@
 import { readFileSync } from 'node:fs'
 import path from 'node:path'
 import { describe, expect, test } from 'vitest'
-import { caseStudies } from '../content/case-studies'
 import { allPageMeta, SITE_URL } from '../content/pageMeta'
 import { projects } from '../content/projects'
 import { imageSize, PUBLIC_DIR, siteFileExists } from '../test/files'
@@ -54,11 +53,6 @@ describe('link previews', () => {
 })
 
 describe('case studies', () => {
-  test('every project has a case study, and every case study belongs to a project', () => {
-    const projectSlugs = projects.map((project) => project.slug).sort()
-    expect(Object.keys(caseStudies).sort()).toEqual(projectSlugs)
-  })
-
   test('project slugs are unique', () => {
     const slugs = projects.map((project) => project.slug)
     expect(new Set(slugs).size).toBe(slugs.length)

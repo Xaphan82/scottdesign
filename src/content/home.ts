@@ -1,13 +1,8 @@
 /*
- * Home page copy, other than the project cards (those are in projects.ts).
+ * Home page copy, other than the project cards (those are in projects/).
  * Copied verbatim from 01-home-desktop and 02-home-mobile.
  */
-
-export const homeMeta = {
-  title: 'Scott Andersen · Senior product designer',
-  description:
-    'Experienced creating enterprise, B2B and AI-powered products at Starbucks, Microsoft and FINRA.',
-} as const
+import { site } from './site.ts'
 
 export const hero = {
   status: 'Open to senior design roles · Seattle or remote',
@@ -20,8 +15,15 @@ export const hero = {
   intro: 'Experienced creating enterprise, B2B and AI-powered products at Starbucks, Microsoft and FINRA.',
 } as const
 
+/** Browser tab title and search/link preview description for the home page. */
+export const homeMeta = {
+  title: `${site.name} · ${site.role}`,
+  /** The same sentence as the hero intro. */
+  description: hero.intro,
+} as const
+
 export const howIWork = {
-  label: '// how I work',
+  label: '// what I bring',
   title: 'A designer who speaks engineering',
   items: [
     {

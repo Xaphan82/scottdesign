@@ -1,9 +1,24 @@
 /*
- * Playbuilder case study. Copied verbatim from 06-playbuilder-desktop
- * and 07-playbuilder-mobile.
+ * Everything about Playbuilder in one place: its card on the home page, its teaser in the
+ * "Next" link at the bottom of the case study before it, and its case study page.
+ *
+ * Text that appears in more than one of those places is written once, in `shared` below.
+ * Change it there and every place that uses it updates.
+ *
+ * Text copied verbatim from 06-playbuilder-desktop and 07-playbuilder-mobile,
+ * with Scott's later edits.
  */
-import type { CaseStudy } from '../caseStudyTypes'
-import type { ImageInfo } from '../projects'
+import { commonSections } from '../caseStudyLabels.ts'
+import type { CaseStudy } from '../caseStudyTypes.ts'
+import type { ImageInfo, Project } from '../projectTypes.ts'
+
+const shared = {
+  /** Case study title, home card headline and "Next" teaser. */
+  headline: 'Transformed coffeehouse play calling with drag and drop simplicity.',
+  role: 'Lead UX designer',
+  /** The big number on the home card, and the first and closing stats on the case study. */
+  mainStat: { value: '73%', label: 'Less time to deploy partners' },
+}
 
 /** iPad screenshots come in two sizes, both 3:4. */
 function ipad(file: string, alt: string, size: 'small' | 'large'): ImageInfo {
@@ -16,9 +31,8 @@ function before(file: string, alt: string): ImageInfo {
   return { src: `/images/playbuilder/${file}`, alt, width: 960, height: 1071 }
 }
 
-export const playbuilder: CaseStudy = {
-  slug: 'playbuilder',
-  title: 'Transformed coffeehouse play calling with drag and drop simplicity.',
+const caseStudy: CaseStudy = {
+  title: shared.headline,
   intro:
     'Playbuilder is the iPad app that Starbucks store leaders use to place partners in to positions and set their routines, called a play. I led UX design for a faster way to adjust a play mid-shift: right on the coffeehouse floor map.',
   heroFigures: [
@@ -42,13 +56,13 @@ export const playbuilder: CaseStudy = {
     },
   ],
   atAGlance: [
-    { label: 'Role', value: 'Lead UX designer' },
+    { label: 'Role', value: shared.role },
     { label: 'Team', value: 'Product manager, contract designer, UX researcher, development team' },
     { label: 'Timeline', value: '2022 · 4 months' },
     { label: 'Platform', value: 'iPad app used in Starbucks coffeehouses' },
   ],
   stats: [
-    { value: '73%', label: 'Less time to deploy partners' },
+    shared.mainStat,
     { value: '90%', label: 'Of the time, the right partners were above the fold' },
     { value: '1 screen', label: 'For every play change, no round trips' },
   ],
@@ -68,9 +82,7 @@ export const playbuilder: CaseStudy = {
   ],
   sections: [
     {
-      id: 'problem',
-      navLabel: 'Problem',
-      label: '// the problem',
+      ...commonSections.problem,
       title: 'Every change meant leaving the map',
       blocks: [
         {
@@ -117,9 +129,7 @@ export const playbuilder: CaseStudy = {
       ],
     },
     {
-      id: 'research',
-      navLabel: 'Research',
-      label: '// research',
+      ...commonSections.research,
       title: 'Testing on the iPad, in the coffeehouse',
       blocks: [
         {
@@ -171,9 +181,7 @@ export const playbuilder: CaseStudy = {
       ],
     },
     {
-      id: 'decisions',
-      navLabel: 'Decisions',
-      label: '// key decisions',
+      ...commonSections.decisions,
       title: 'Designed for a mid-rush decision',
       blocks: [
         {
@@ -254,9 +262,7 @@ export const playbuilder: CaseStudy = {
       ],
     },
     {
-      id: 'outcome',
-      navLabel: 'Outcome',
-      label: '// the outcome',
+      ...commonSections.outcome,
       title: 'Playcalling became quick, and even fun',
       blocks: [
         {
@@ -265,14 +271,12 @@ export const playbuilder: CaseStudy = {
             'Deploying partners in the coffeehouse took 73% less time. Coffeehouse partners loved the feature and said it made playcalling a fun and rewarding experience.',
             'Drag and drop shipped in about four months. I stayed on Playbuilder for about a year, designing and releasing more features.',
           ],
-          stat: { value: '73%', label: 'Less time to deploy partners' },
+          stat: shared.mainStat,
         },
       ],
     },
     {
-      id: 'learned',
-      navLabel: 'What I learned',
-      label: '// what I learned',
+      ...commonSections.learned,
       title: 'Two things I’d do again',
       blocks: [
         {
@@ -292,4 +296,54 @@ export const playbuilder: CaseStudy = {
       ],
     },
   ],
+}
+
+export const playbuilder: Project = {
+  slug: 'playbuilder',
+  teaser: {
+    headline: shared.headline,
+    tagline: 'Starbucks store iPad app',
+  },
+  name: 'Playbuilder',
+  company: 'Starbucks',
+  card: {
+    image: {
+      src: '/images/playbuilder/card.webp',
+      alt: 'Two Playbuilder Flex Play screens: dragging a routine onto a position, and assigning a partner from a panel',
+      width: 1920,
+      height: 1000,
+    },
+    imageStyle: 'bleed',
+    stat: shared.mainStat.value,
+    statLabel: shared.mainStat.label,
+    headline: shared.headline,
+    problem:
+      'Every change to a play meant leaving the floor map for a long list of partners, with many repeated taps.',
+    whatIDid:
+      'I led UX design for changing a play on the floor map, with drag and drop and a tap option for accessibility.',
+    result:
+      'Deploying partners took 73% less time, and the right partners were above the fold 90% of the time.',
+    trickyPart:
+      'Playcallers change plays mid-rush, so every change must be easily done in seconds.',
+    cta: 'See how deploy time dropped 73%',
+    quickLook: {
+      role: shared.role,
+      teamAndTimeline: 'Product manager, contract designer, UX researcher, development team · 4 months',
+      keyDecision:
+        'Drag for speed, tap for access. In-store testing showed dragging was hard for some partners, so every change can also be made with a tap.',
+      beforeImage: {
+        src: '/images/playbuilder/before-partner-list.webp',
+        alt: 'Before: the original Change partner screen, a full-screen list of names',
+        width: 960,
+        height: 1071,
+      },
+      beforeCaption: 'Before: a full-screen list for every change',
+      highlight: {
+        label: 'Tested in',
+        value: 'Coffeehouses, on the iPad playcallers use',
+        note: 'Multiple rounds of usability testing',
+      },
+    },
+  },
+  caseStudy,
 }

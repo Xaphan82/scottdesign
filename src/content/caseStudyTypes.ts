@@ -6,7 +6,7 @@
  * Each block has a `type`, and the page draws each type with its own component
  * (see src/components/case-study/Blocks.tsx). New kinds of content get a new block type.
  */
-import type { ImageInfo } from './projects'
+import type { ImageInfo } from './projectTypes.ts'
 
 /** One image with an optional caption below it. */
 export type Figure = {
@@ -102,7 +102,7 @@ export type Block =
   | { type: 'textWithFigure'; paragraphs: string[]; figure: Figure }
   /** A row of big orange numbers inside a section. */
   | { type: 'stats'; stats: Stat[]; spacing?: 'normal' | 'large' }
-  /** Numbered rows separated by thin rules (like "How I work" on the home page). */
+  /** Numbered rows separated by thin rules (like "What I bring" on the home page). */
   | { type: 'numberedList'; items: ListItem[]; titleWidth?: number }
   /** Numbered cards in a row, for the steps of a process. */
   | { type: 'steps'; items: ListItem[] }
@@ -144,8 +144,6 @@ export type CaseStudySection = {
 }
 
 export type CaseStudy = {
-  /** Must match a project's slug in projects.ts. */
-  slug: string
   title: string
   intro: string
   /** Slightly narrower title and intro, to match a design whose lines break differently. */

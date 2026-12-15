@@ -8,12 +8,13 @@
  *   JavaScript, so they have to be in the HTML file itself.
  *
  * The share images in public/og/ are pictures of each page's headline (1200×627, the size
- * LinkedIn uses). If a headline changes, the matching share image needs to be redrawn.
+ * LinkedIn uses). They're drawn from the site's text by `npm run share-images`
+ * (scripts/share-images.ts): run it when preparing a release after headlines change.
  *
  * Imports end in .ts because the build config (Node) reads this file too.
  */
 import { homeMeta } from './home.ts'
-import { projects, type Project } from './projects.ts'
+import { projects, type Project } from './projects/index.ts'
 
 /** The live site's address. Link previews need full addresses, not paths. */
 export const SITE_URL = 'https://scottdesign.info'

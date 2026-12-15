@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
-import { anchors, site } from '../content/site'
+import { anchors, nav, site } from '../content/site'
 import { ResumeLink } from './ResumeLink'
 import './SiteHeader.css'
 
@@ -59,12 +59,12 @@ export function SiteHeader() {
 
           {/* Desktop links (hidden on phones by CSS). */}
           <nav aria-label="Main" className="site-header__nav">
-            <Link to={`/#${anchors.selectedWork}`}>Work</Link>
-            <Link to={`/#${anchors.about}`}>About</Link>
+            <Link to={`/#${anchors.selectedWork}`}>{nav.work}</Link>
+            <Link to={`/#${anchors.about}`}>{nav.about}</Link>
             <ResumeLink />
             {/* Hash only: scrolls to the footer of whichever page you're on. */}
             <Link to={`#${anchors.contact}`} className="site-header__cta">
-              Get in touch
+              {nav.getInTouch}
             </Link>
           </nav>
 
@@ -87,14 +87,14 @@ export function SiteHeader() {
         {menuOpen && (
           <nav id="mobile-menu" aria-label="Main" className="mobile-menu">
             <Link to={`/#${anchors.selectedWork}`} className="mobile-menu__link" onClick={closeMenu}>
-              Work
+              {nav.work}
             </Link>
             <Link to={`/#${anchors.about}`} className="mobile-menu__link" onClick={closeMenu}>
-              About
+              {nav.about}
             </Link>
             <ResumeLink className="mobile-menu__link" onClick={closeMenu} />
             <Link to={`#${anchors.contact}`} className="mobile-menu__link site-header__cta" onClick={closeMenu}>
-              Get in touch
+              {nav.getInTouch}
             </Link>
           </nav>
         )}

@@ -1,7 +1,7 @@
 import './SectionHeading.css'
 
 type SectionHeadingProps = {
-  /** The orange mono label, e.g. "// how I work". */
+  /** The orange mono label, e.g. "// what I bring". */
   label: string
   title: string
   /** Id for the h2, so its <section> can point to it with aria-labelledby. */

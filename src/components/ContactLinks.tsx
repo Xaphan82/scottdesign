@@ -1,4 +1,4 @@
-import { site } from '../content/site'
+import { linkText, site } from '../content/site'
 import { CopyEmailButton } from './CopyEmailButton'
 import { NewTabLink } from './NewTabLink'
 import { ResumeLink } from './ResumeLink'
@@ -19,8 +19,8 @@ export function ContactLinks({ className }: { className?: string }) {
         <CopyEmailButton />
       </span>
       <span className="contact-links__row">
-        <NewTabLink href={site.linkedInUrl} label="LinkedIn (opens in a new tab)" className="text-link">
-          LinkedIn
+        <NewTabLink href={site.linkedInUrl} label={linkText.linkedInLabel} className="text-link">
+          {linkText.linkedIn}
         </NewTabLink>
       </span>
       <span className="contact-links__row">

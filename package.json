@@ -9,7 +9,8 @@
     "lint": "eslint .",
     "test": "vitest run",
     "test:watch": "vitest",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "share-images": "node scripts/share-images.ts"
   },
   "dependencies": {
     "@fontsource/inter-tight": "^5.3.1",

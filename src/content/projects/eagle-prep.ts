@@ -1,16 +1,33 @@
 /*
- * Eagle Prep case study. Copied verbatim from 10-eagle-prep-desktop and 11-eagle-prep-mobile.
+ * Everything about Eagle Prep in one place: its card on the home page, its teaser in the
+ * "Next" link at the bottom of the case study before it, and its case study page.
+ *
+ * Text that appears in more than one of those places is written once, in `shared` below.
+ * Change it there and every place that uses it updates.
+ *
+ * Text copied verbatim from 10-eagle-prep-desktop and 11-eagle-prep-mobile,
+ * with Scott's later edits.
  */
-import type { CaseStudy } from '../caseStudyTypes'
-import type { ImageInfo } from '../projects'
+import { commonSections } from '../caseStudyLabels.ts'
+import type { CaseStudy } from '../caseStudyTypes.ts'
+import type { ImageInfo, Project } from '../projectTypes.ts'
+
+const shared = {
+  /** Eyebrow above the title, the home card, and the "Next" teaser's tagline. */
+  company: 'Digital Control Inc.',
+  /** Case study title, home card headline and "Next" teaser. */
+  headline: 'Cut device assembly time by 51% with one guided workflow.',
+  role: 'UX designer and researcher from concept to handoff',
+  /** The big number on the home card, and the first and closing stats on the case study. */
+  mainStat: { value: '51%', label: 'Less assembly time' },
+}
 
 function image(file: string, alt: string, width: number, height: number): ImageInfo {
   return { src: `/images/eagle-prep/${file}`, alt, width, height }
 }
 
-export const eaglePrep: CaseStudy = {
-  slug: 'eagle-prep',
-  title: 'Cut device assembly time by 51% with one guided workflow.',
+const caseStudy: CaseStudy = {
+  title: shared.headline,
   intro:
     'I redesigned the software Digital Control uses to set up, test and configure its AIM device in manufacturing, turning a flat list of 15 functions into a three-step process with real-time scan feedback.',
   narrowIntro: true,
@@ -28,13 +45,13 @@ export const eaglePrep: CaseStudy = {
     },
   ],
   atAGlance: [
-    { label: 'Role', value: 'UX designer and researcher from concept to handoff' },
+    { label: 'Role', value: shared.role },
     { label: 'Team', value: 'Product managers, engineers, software QA' },
     { label: 'Timeline', value: '6-month MVP, 2019–2020' },
     { label: 'Tools', value: 'Sketch, InVision, Adobe InDesign' },
   ],
   stats: [
-    { value: '51%', label: 'Less assembly time' },
+    shared.mainStat,
     { value: '15 → 3', label: 'Loose functions to guided steps' },
     { value: '3', label: 'Departments on one workflow' },
   ],
@@ -55,9 +72,7 @@ export const eaglePrep: CaseStudy = {
   ],
   sections: [
     {
-      id: 'problem',
-      navLabel: 'Problem',
-      label: '// the problem',
+      ...commonSections.problem,
       title: 'Fifteen buttons and no workflow',
       blocks: [
         {
@@ -202,9 +217,7 @@ export const eaglePrep: CaseStudy = {
       ],
     },
     {
-      id: 'decisions',
-      navLabel: 'Decisions',
-      label: '// key decisions',
+      ...commonSections.decisions,
       title: 'Designed for the factory floor',
       blocks: [
         {
@@ -290,9 +303,7 @@ export const eaglePrep: CaseStudy = {
       ],
     },
     {
-      id: 'outcome',
-      navLabel: 'Outcome',
-      label: '// the outcome',
+      ...commonSections.outcome,
       title: 'Faster builds, clearer ownership',
       blocks: [
         {
@@ -302,7 +313,7 @@ export const eaglePrep: CaseStudy = {
             'Assembly time dropped by 51%. The final design exceeded its usability requirements and improved productivity for every department involved.',
             'I worked with visual designers on the final look and handed the developers comprehensive design specifications.',
           ],
-          stat: { value: '51%', label: 'Less assembly time' },
+          stat: shared.mainStat,
         },
       ],
     },
@@ -341,4 +352,54 @@ export const eaglePrep: CaseStudy = {
       ],
     },
   ],
+}
+
+export const eaglePrep: Project = {
+  slug: 'eagle-prep',
+  teaser: {
+    headline: shared.headline,
+    tagline: `${shared.company} · manufacturing software`,
+  },
+  name: 'Eagle Prep',
+  company: shared.company,
+  card: {
+    image: {
+      src: '/images/eagle-prep/assembly-setup.png',
+      alt: 'The redesigned Eagle Prep Assembly setup screen, with a three-step progress bar',
+      width: 1203,
+      height: 808,
+    },
+    imageStyle: 'matted',
+    stat: shared.mainStat.value,
+    statLabel: shared.mainStat.label,
+    headline: shared.headline,
+    problem:
+      'Three departments shared a manufacturing tool with 15 unordered functions and unexplained failures.',
+    whatIDid:
+      "I mapped each department's steps and designed a three-step workflow built for bar code scanners.",
+    result: 'Assembly time dropped by 51%, and every scan error now explains how to fix it.',
+    trickyPart:
+      'Assemblers build five units at a time with a scanner in hand, so every extra click is multiplied.',
+    cta: 'See the workflow behind 51%',
+    quickLook: {
+      role: shared.role,
+      teamAndTimeline: 'Product managers, engineers, software QA · 6-month MVP',
+      keyDecision:
+        'Make scanning the main input. Each scan is checked as it happens, and a bad scan shows the correct format instead of just failing.',
+      beforeImage: {
+        src: '/images/eagle-prep/original-app.webp',
+        alt: 'Before: the original app, a single list of 15 function buttons',
+        width: 338,
+        height: 524,
+      },
+      beforeImagePadded: true,
+      beforeCaption: 'Before: one list of 15 functions',
+      highlight: {
+        label: 'Owned by',
+        value: 'Assembly, quality assurance and device configuration',
+        note: 'Each step has one clear owner',
+      },
+    },
+  },
+  caseStudy,
 }

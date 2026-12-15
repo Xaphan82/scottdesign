@@ -9,14 +9,14 @@ works, so keep it readable, typed and commented where something isn't obvious.
 
 ## Source of truth
 
-- `design-handoff/designs/*.html`: the exact design for every page, desktop (1440px) and mobile (390px).
-  Open them in a browser. Copy text **verbatim** from them, including alt text, captions and numbers.
-- `design-handoff/screenshots/*.png`: full-page pictures of the same designs (fonts in these are a stand-in;
-  the real fonts are Inter Tight and JetBrains Mono).
+- `src/content/`: the site's text. Since Dec 15, 2026 this is the source of truth for copy; Scott edits it here.
+- `design-handoff/designs/*.html` and `design-handoff/screenshots/*.png`: the original designs, desktop (1440px)
+  and mobile (390px). **Retired:** Scott no longer references them and the site's copy has moved on from them.
+  Don't update them; open them only to check original layout intent.
 - `public/images/<project>/`: every image the site uses, already named. Do not rename or recompress without asking.
 - `public/Scott-Andersen-Resume.pdf`: the resume every "Resume" link opens.
 
-If a design and this file disagree, ask Scott. Never change copy, metrics or project order on your own.
+Never change copy, metrics or project order on your own; ask Scott.
 
 ### Canvas-only markup: do not port
 
@@ -43,6 +43,8 @@ The design files contain markup that exists only for the design canvas. Translat
   `"not_found_handling": "single-page-application"`, which serves `index.html` for any path that isn't a file, so deep links
   like `/work/playbuilder` work. Keep that file as it is (its `name` must match the Worker's name in the dashboard).
   The 404 page is a React Router route: never add `public/404.html`, `vercel.json`, `netlify.toml` or a `_redirects` file.
+- Link preview images (`public/og/`) are drawn from the site's text by `npm run share-images` (`scripts/share-images.ts`,
+  local only; needs Chrome or Edge). Only redraw them when preparing a production release, not during normal work.
 
 ## Routes
 
@@ -98,7 +100,10 @@ Layout
   Quick look panel (My role, Team and timeline, Key decision with a "before" image, third column). **No card hover effect.**
 - `CaseStudyLayout` pieces: back link "← All work", eyebrow, h1, intro, hero images, At a glance row, stats row, In short + Jump to nav, sections, NextProject link.
 - `MoreProjects`: four **informational** rows, not links and no arrows.
-- Keep all page copy and per-project data in typed content files (e.g. `src/content/projects.ts`) rather than hard-coded in components, so Scott can edit text in one place.
+- Keep all page copy and per-project data in typed content files in `src/content/`, never hard-coded in components,
+  so Scott can edit text in one place. Each project has one file in `src/content/projects/` (home card, "Next" teaser and
+  case study); text it shows in more than one place goes once in that file's `shared` block. Text common to every case
+  study is in `caseStudyLabels.ts`; header, link and 404 text in `site.ts`. Write each piece of text once and reference it.
 
 ## Behaviors (all decided; implement exactly)
 
@@ -135,7 +140,7 @@ Layout
   demo styles, `public/vite.svg`) and replace the favicon and page title.
 - Commit and push after each phase; each push deploys to the `*.workers.dev` preview Scott reviews.
 - Commit after each phase with a clear message. Explain what you built in plain language; he's learning React.
-- Compare against the designs side by side before calling a page done.
+- Check layout changes in a real browser at desktop and phone widths before calling them done.
 - Ask before adding dependencies beyond react-router-dom and the two @fontsource packages.
 
 ## Not in scope

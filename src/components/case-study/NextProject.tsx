@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom'
+import { caseStudyLabels } from '../../content/caseStudyLabels'
 import { nextProject, projectPath, type Project } from '../../content/projects'
 import './NextProject.css'
 
@@ -8,7 +9,7 @@ export function NextProject({ current }: { current: Project }) {
 
   return (
     <Link to={projectPath(next.slug)} className="next-project">
-      <p className="mono next-project__label">Next — {next.name}</p>
+      <p className="mono next-project__label">{caseStudyLabels.next} — {next.name}</p>
       <p className="next-project__headline">
         {next.teaser.headline}{' '}
         <span className="next-project__arrow" aria-hidden="true">

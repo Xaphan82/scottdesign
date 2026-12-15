@@ -1,18 +1,32 @@
 /*
- * Store Resources case study. Copied verbatim from 04-store-resources-desktop
- * and 05-store-resources-mobile.
+ * Everything about Store Resources in one place: its card on the home page, its teaser in the
+ * "Next" link at the bottom of the case study before it, and its case study page.
+ *
+ * Text that appears in more than one of those places is written once, in `shared` below.
+ * Change it there and every place that uses it updates.
+ *
+ * Text copied verbatim from 04-store-resources-desktop and 05-store-resources-mobile,
+ * with Scott's later edits.
  */
-import type { CaseStudy } from '../caseStudyTypes'
-import type { ImageInfo } from '../projects'
+import { commonSections } from '../caseStudyLabels.ts'
+import type { CaseStudy } from '../caseStudyTypes.ts'
+import type { ImageInfo, Project } from '../projectTypes.ts'
+
+const shared = {
+  /** Case study title, home card headline and "Next" teaser. */
+  headline: 'Cut $5M a year in licensing by redesigning a core store app.',
+  role: 'Lead product designer',
+  /** The big number on the home card, and the first and closing stats on the case study. */
+  mainStat: { value: '~$5M', label: 'Yearly licensing cost removed' },
+}
 
 /** All Store Resources screenshots are iPad screens, 1620 × 2160. */
 function ipad(file: string, alt: string): ImageInfo {
   return { src: `/images/store-resources/${file}`, alt, width: 1620, height: 2160 }
 }
 
-export const storeResources: CaseStudy = {
-  slug: 'store-resources',
-  title: 'Cut $5M a year in licensing by redesigning a core store app',
+const caseStudy: CaseStudy = {
+  title: shared.headline,
   intro:
     "Store Resources is the primary reference app for Starbucks partners (employees) in about 11,000 Starbucks coffeehouses. It's used to find recipes, promotions, standards and training. I designed its replacement, built in-house, to retire a costly licensed app by a fixed date and resolve some of its biggest usability issues along the way.",
   heroFigures: [
@@ -31,13 +45,13 @@ export const storeResources: CaseStudy = {
     },
   ],
   atAGlance: [
-    { label: 'Role', value: 'Lead product designer' },
+    { label: 'Role', value: shared.role },
     { label: 'Team', value: 'Product manager, UX researcher, 10 engineers, 6 content teams' },
     { label: 'Timeline', value: '2025 · about 6 months, with a fixed end date' },
     { label: 'Platform', value: 'iPad app in about 11,000 coffeehouses' },
   ],
   stats: [
-    { value: '~$5M', label: 'Yearly licensing cost removed' },
+    shared.mainStat,
     { value: '10.9K', label: 'Stores using the app' },
     { value: '530K', label: 'Sessions a year, before the redesign' },
   ],
@@ -57,9 +71,7 @@ export const storeResources: CaseStudy = {
   ],
   sections: [
     {
-      id: 'problem',
-      navLabel: 'Problem',
-      label: '// the problem',
+      ...commonSections.problem,
       title: 'An expensive app that was hard to use',
       blocks: [
         {
@@ -103,9 +115,7 @@ export const storeResources: CaseStudy = {
       ],
     },
     {
-      id: 'research',
-      navLabel: 'Research',
-      label: '// research',
+      ...commonSections.research,
       title: 'Testing the structure first',
       blocks: [
         {
@@ -141,9 +151,7 @@ export const storeResources: CaseStudy = {
       ],
     },
     {
-      id: 'decisions',
-      navLabel: 'Decisions',
-      label: '// key decisions',
+      ...commonSections.decisions,
       title: 'Designed to ship by a fixed date',
       blocks: [
         {
@@ -204,9 +212,7 @@ export const storeResources: CaseStudy = {
       ],
     },
     {
-      id: 'outcome',
-      navLabel: 'Outcome',
-      label: '// the outcome',
+      ...commonSections.outcome,
       title: 'Shipped on time and on budget',
       blocks: [
         {
@@ -215,14 +221,12 @@ export const storeResources: CaseStudy = {
             'The new Store Resources replaced the licensed app before the license ended, removing about $5M a year in licensing costs that would only have grown.',
             'Partners got clear categories, pages they can scan, and search on every screen. Because Starbucks now owns the app, it can keep improving it. AI-powered search is on the roadmap.',
           ],
-          stat: { value: '~$5M', label: 'A year in licensing removed' },
+          stat: shared.mainStat,
         },
       ],
     },
     {
-      id: 'learned',
-      navLabel: 'What I learned',
-      label: '// what I learned',
+      ...commonSections.learned,
       title: 'Two things I’d carry forward',
       blocks: [
         {
@@ -242,4 +246,49 @@ export const storeResources: CaseStudy = {
       ],
     },
   ],
+}
+
+export const storeResources: Project = {
+  slug: 'store-resources',
+  teaser: {
+    headline: shared.headline,
+    tagline: 'Starbucks store iPad app',
+  },
+  name: 'Store Resources',
+  company: 'Starbucks',
+  card: {
+    image: {
+      src: '/images/store-resources/card.webp',
+      alt: 'Two redesigned Store Resources screens: the category menu and the Food page',
+      width: 1920,
+      height: 1000,
+    },
+    imageStyle: 'bleed',
+    stat: shared.mainStat.value,
+    statLabel: shared.mainStat.label,
+    headline: shared.headline,
+    problem:
+      'A licensed iPad app cost about $5M a year, the cost grew with every device, and partners struggled to find what they needed quickly.',
+    whatIDid:
+      'I scoped a consultant’s ambitious concept down to two templates, clear categories, and search on every screen.',
+    result: 'Shipped on time and on budget, before the license ran out.',
+    trickyPart:
+      'Replacing one of Starbucks’ most used store apps by a fixed end date, while eliminating its major usability issues.',
+    cta: 'See how it shipped by the deadline',
+    quickLook: {
+      role: shared.role,
+      teamAndTimeline: 'Product manager, UX researcher, 10 engineers, 6 content teams · about 6 months',
+      keyDecision:
+        'Trade the consultant’s custom screens for two templates the CMS and engineers could deliver before the license ended.',
+      beforeImage: {
+        src: '/images/store-resources/old-folder.webp',
+        alt: 'Before: the old app, a grid of identical PDF icons',
+        width: 1620,
+        height: 2160,
+      },
+      beforeCaption: 'Before: a grid of identical PDF icons',
+      highlight: { label: 'Scale', value: '10.9K stores, 530K sessions a year', note: 'Before the redesign' },
+    },
+  },
+  caseStudy,
 }
