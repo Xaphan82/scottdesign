@@ -8,8 +8,8 @@ export const hero = {
   status: 'Open to senior design roles · Seattle or remote',
   /** The headline in three parts; the middle part is shown in a lighter gray. */
   headline: {
-    before: 'I am a human-centered designer that creates ',
-    highlight: 'desirable, intuitive, and accessible',
+    before: 'I am a human-centered designer who creates ',
+    highlight: 'desirable, intuitive and accessible',
     after: ' experiences.',
   },
   intro: 'Experienced creating enterprise, B2B and AI-powered products at Starbucks, Microsoft and FINRA.',
@@ -36,7 +36,7 @@ export const howIWork = {
     },
     {
       title: 'Fluent in data',
-      text: 'Years of writing software and database code mean I speak engineering’s language and hand off designs they can build.',
+      text: 'Years of writing software and database code mean I speak engineers’ language and hand off designs they can build.',
     },
   ],
 } as const
@@ -85,7 +85,7 @@ export const about = {
   lead: 'I started out writing code. Somewhere along the way I got more interested in the people using it.',
   paragraphs: [
     'Thirteen years building e-commerce, government and healthcare software taught me what it takes to ship. Human-centered design taught me to start with the people. I bring both to every project.',
-    'Outside of work, you will find me playing with my kids, riding down mountains in the winter, and wakeboarding in the summer. I still write code for fun and I am always up for learning.',
+    'Outside of work, you will find me playing with my kids, riding down mountains in the winter and wakeboarding in the summer. I still write code for fun, and I am always up for learning.',
   ],
   eras: {
     engineer: 'Engineer · 2004–2018',

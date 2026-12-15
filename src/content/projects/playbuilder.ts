@@ -14,7 +14,7 @@ import type { ImageInfo, Project } from '../projectTypes.ts'
 
 const shared = {
   /** Case study title, home card headline and "Next" teaser. */
-  headline: 'Transformed coffeehouse play calling with drag and drop simplicity.',
+  headline: 'Transformed coffeehouse play calling with drag-and-drop simplicity.',
   role: 'Lead UX designer',
   /** The big number on the home card, and the first and closing stats on the case study. */
   mainStat: { value: '73%', label: 'Less time to deploy partners' },
@@ -34,7 +34,7 @@ function before(file: string, alt: string): ImageInfo {
 const caseStudy: CaseStudy = {
   title: shared.headline,
   intro:
-    'Playbuilder is the iPad app that Starbucks store leaders use to place partners (employees) in to positions and set their routines, called a play. I led UX design for a faster way to adjust a play mid-shift, right on the coffeehouse floor map.',
+    'Playbuilder is the iPad app that Starbucks store leaders use to place partners (employees) into positions and set their routines, called a play. I led UX design for a faster way to adjust a play mid-shift, right on the coffeehouse floor map.',
   heroFigures: [
     {
       image: ipad(
@@ -89,7 +89,7 @@ const caseStudy: CaseStudy = {
           type: 'paragraphs',
           paragraphs: [
             'Playcallers, the store managers and shift supervisors who run the floor, make quick calls as staffing and customer demand shift through the day. Playbuilder already recommended a play for the number of partners on the floor, but adjusting it was slow.',
-            'To change one position, a playcaller left the floor map for a full-screen list of every partner, picked a name, and came back. Then did it again for the next position.',
+            'To change one position, a playcaller left the floor map for a full-screen list of every partner, picked a name and came back. Then they did it again for the next position.',
           ],
         },
         {
@@ -325,7 +325,7 @@ export const playbuilder: Project = {
     result:
       'Deploying partners took 73% less time, and the right partners were above the fold 90% of the time.',
     trickyPart:
-      'Playcallers change plays mid-rush, so every change must be easily done in seconds.',
+      'Playcallers change plays mid-rush, so every change has to take seconds.',
     cta: 'See how deploy time dropped 73%',
     quickLook: {
       role: shared.role,

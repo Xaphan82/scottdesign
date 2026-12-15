@@ -62,7 +62,7 @@ const caseStudy: CaseStudy = {
     },
     {
       lead: 'Approach.',
-      text: 'Started with an ambitious design consultant led concept, then scoped it down to a realistic MVP that still met partners’ needs.',
+      text: 'Started with an ambitious concept led by a design consultant, then scoped it down to a realistic MVP that still met partners’ needs.',
     },
     {
       lead: 'Result.',
@@ -77,7 +77,7 @@ const caseStudy: CaseStudy = {
         {
           type: 'paragraphs',
           paragraphs: [
-            'Store partners opened the old app about 530,000 times a year across North America. It was one of Starbucks’ most used store apps. It was also licensed from a vendor for about $5M a year, a cost that grew with every device, and the license had a fixed end date.',
+            'Store partners opened the old app about 530,000 times a year across North America. It was one of Starbucks’ most-used store apps. It was also licensed from a vendor for about $5M a year, a cost that grew with every device, and the license had a fixed end date.',
             'The challenge: replace it before that date, while eliminating its major usability issues.',
             'When I joined, a design consultant Starbucks was working with had already created an ambitious concept, with custom screens for each area of the app. Partners liked it, but it was far more than the CMS and the team could build before the license ran out.',
           ],
@@ -96,7 +96,7 @@ const caseStudy: CaseStudy = {
               grow: true,
             },
           ],
-          caption: 'The old app: Long flat menus that led to grids of identical document icons',
+          caption: 'The old app: long, flat menus that led to grids of identical document icons',
         },
         {
           type: 'numberedList',
@@ -219,7 +219,7 @@ const caseStudy: CaseStudy = {
           type: 'outcome',
           paragraphs: [
             'The new Store Resources replaced the licensed app before the license ended, removing about $5M a year in licensing costs that would only have grown.',
-            'Partners got clear categories, pages they can scan, and search on every screen. Because Starbucks now owns the app, it can keep improving it. AI-powered search is on the roadmap.',
+            'Partners got clear categories, pages they can scan and search on every screen. Because Starbucks now owns the app, it can keep improving it. AI-powered search is on the roadmap.',
           ],
           stat: shared.mainStat,
         },
@@ -270,10 +270,10 @@ export const storeResources: Project = {
     problem:
       'A licensed iPad app cost about $5M a year, the cost grew with every device, and partners struggled to find what they needed quickly.',
     whatIDid:
-      'I scoped a consultant’s ambitious concept down to two templates, clear categories, and search on every screen.',
+      'I scoped a consultant’s ambitious concept down to two templates, clear categories and search on every screen.',
     result: 'Shipped on time and on budget, before the license ran out.',
     trickyPart:
-      'Replacing one of Starbucks’ most used store apps by a fixed end date, while eliminating its major usability issues.',
+      'Replacing one of Starbucks’ most-used store apps by a fixed end date, while eliminating its major usability issues.',
     cta: 'See how it shipped by the deadline',
     quickLook: {
       role: shared.role,

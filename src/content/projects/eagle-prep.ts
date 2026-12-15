@@ -122,7 +122,7 @@ const caseStudy: CaseStudy = {
             },
             {
               title: 'Made to work, not to test or repair',
-              text: 'Quality assurance and customer support were frustrated by products built to work, but not to be tested or repaired.',
+              text: 'Quality assurance and customer support were frustrated by products built to work but not to be tested or repaired.',
             },
           ],
         },
@@ -333,7 +333,7 @@ const caseStudy: CaseStudy = {
           items: [
             {
               title: 'A history for every unit',
-              text: 'Who did each step, when, and with what result, so any device can be traced from assembly to customer.',
+              text: 'Who did each step, when and with what result, so any device can be traced from assembly to customer.',
             },
             {
               title: 'A clear path for failed units',

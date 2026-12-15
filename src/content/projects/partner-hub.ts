@@ -53,7 +53,7 @@ const caseStudy: CaseStudy = {
     { label: 'Role', value: shared.role },
     { label: 'Team', value: 'Product manager, visual designer, UX researcher, development team' },
     { label: 'Timeline', value: 'About 8 months, 2024' },
-    { label: 'Platform', value: 'On-premise SharePoint to SharePoint Online' },
+    { label: 'Platform', value: 'On-premises SharePoint to SharePoint Online' },
   ],
   stats: [
     shared.mainStat,
@@ -67,7 +67,7 @@ const caseStudy: CaseStudy = {
     },
     {
       lead: 'Approach.',
-      text: 'A sitemap rebuilt around top tasks and tested with store leaders, a task-first home screen, and templates every content team could use.',
+      text: 'A sitemap rebuilt around top tasks and tested with store leaders, a task-first home screen and templates every content team could use.',
     },
     {
       lead: 'Result.',
@@ -82,7 +82,7 @@ const caseStudy: CaseStudy = {
         {
           type: 'paragraphs',
           paragraphs: [
-            'The on-premise SharePoint site was losing support, so Partner Hub had to move to SharePoint Online. That was the initial goal. The opportunity was to fix the site’s biggest usability problems and make it feel like Starbucks while we moved it.',
+            'The on-premises SharePoint site was losing support, so Partner Hub had to move to SharePoint Online. That was the initial goal. The opportunity was to fix the site’s biggest usability problems and make it feel like Starbucks while we moved it.',
           ],
         },
         {
@@ -95,7 +95,7 @@ const caseStudy: CaseStudy = {
         {
           type: 'paragraphs',
           paragraphs: [
-            'The Health Tracker Survey pointed to four problems: ineffective search, content for top tasks that was hard to find, inconsistent content formats, and a site that didn’t feel like Starbucks.',
+            'The Health Tracker Survey pointed to four problems: ineffective search, content for top tasks that was hard to find, inconsistent content formats and a site that didn’t feel like Starbucks.',
           ],
         },
         {
@@ -179,7 +179,7 @@ const caseStudy: CaseStudy = {
         {
           type: 'steps',
           items: [
-            { title: 'Usage data', text: 'Reviewed usage data to understand what pages partners used and when' },
+            { title: 'Usage data', text: 'Reviewed usage data to understand which pages partners used and when' },
             { title: 'Interviews and surveys', text: 'Discovered and ranked top tasks and pain points' },
             { title: 'Task-first sitemap', text: 'Rebuilt around the top tasks to show when partners needed them' },
             {
@@ -403,9 +403,9 @@ export const partnerHub: Project = {
     statLabel: shared.mainStat.label,
     headline: shared.headline,
     problem:
-      '73% of partners found it hard to find what they needed, and the site had to move to a new platform on a fixed deadline.',
+      '73% of partners said it was hard to find what they needed, and the site had to move to a new platform on a fixed deadline.',
     whatIDid:
-      'I led UX strategy, rebuilt the sitemap around top tasks, and designed the home screen, navigation and page templates.',
+      'I led UX strategy, rebuilt the sitemap around top tasks and designed the home screen, navigation and page templates.',
     result:
       'Usability rose from below the industry average to above it, and partner approval rose 48%.',
     trickyPart:

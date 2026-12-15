@@ -35,7 +35,7 @@ export const homePageMeta: PageMeta = {
   description: homeMeta.description,
   image: '/og/home.png',
   imageAlt:
-    'Scott Andersen, senior product designer: I am a human-centered designer that creates desirable, intuitive, and accessible experiences.',
+    'Scott Andersen, senior product designer: I am a human-centered designer who creates desirable, intuitive and accessible experiences.',
 }
 
 export function caseStudyMeta(project: Project): PageMeta {
