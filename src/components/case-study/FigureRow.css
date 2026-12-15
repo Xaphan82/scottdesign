@@ -70,13 +70,25 @@
   color: var(--text-2);
 }
 
-/* The symbol between two figures, e.g. ⇄. */
+/* The symbol between two figures, e.g. → above ←. */
 .figure-row__separator {
   flex: 0 0 auto;
   align-self: center;
   font-size: 28px;
   line-height: 1;
   color: var(--accent);
+}
+
+/*
+ * Several symbols stack, with space between them. Each arrow sits in a 14px-tall row,
+ * so arrows are 14px + gap apart, center to center (20px; a single ⇄ glyph is about 11px).
+ */
+.figure-row__separator-wide {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  line-height: 14px;
 }
 
 .figure-row__separator-narrow {

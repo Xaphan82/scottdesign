@@ -28,7 +28,7 @@ function ipad(file: string, alt: string): ImageInfo {
 const caseStudy: CaseStudy = {
   title: shared.headline,
   intro:
-    "Store Resources is the primary reference app for Starbucks partners (employees) in about 11,000 Starbucks coffeehouses. It's used to find recipes, promotions, standards and training. I designed its replacement, built in-house, to retire a costly licensed app by a fixed date and resolve some of its biggest usability issues along the way.",
+    "Store Resources is the primary reference app for Starbucks partners (employees) in about 11,000 Starbucks coffeehouses. It’s used to find recipes, promotions, standards and training. I designed its replacement, built in-house, to retire a costly licensed app by a fixed date and resolve some of its biggest usability issues along the way.",
   heroFigures: [
     {
       image: ipad(

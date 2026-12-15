@@ -34,7 +34,7 @@ function image(file: string, alt: string, width: number, height: number): ImageI
 const caseStudy: CaseStudy = {
   title: shared.headline,
   intro:
-    'Partner Hub is where 90,000+ North American partners find store tools, pay, benefits and company news. It had to move to SharePoint Online before the old site lost support. I led UX strategy to turn that move into a ground-up redesign.',
+    'Partner Hub is where 90,000+ North American partners (employees) find store tools, pay, benefits and company news. It had to move to SharePoint Online before the old site lost support. I led UX strategy to turn that move into a ground-up redesign.',
   heroFigures: [
     {
       image: image(
@@ -159,7 +159,7 @@ const caseStudy: CaseStudy = {
             },
             {
               title: 'Partners',
-              text: '90,000+ people across North America who couldn’t lose access to their tools during the move.',
+              text: '90,000+ people across North America who used the site daily.',
             },
           ],
         },
@@ -179,14 +179,14 @@ const caseStudy: CaseStudy = {
         {
           type: 'steps',
           items: [
-            { title: 'Usage data', text: 'Partner Snapshot: what partners actually opened, before we started' },
-            { title: 'Interviews and surveys', text: 'With our UX researcher, to rank top tasks and pain points' },
-            { title: 'Task-first sitemap', text: 'I rebuilt the map around the top tasks partners came for' },
+            { title: 'Usage data', text: 'Reviewed usage data to understand what pages partners used and when' },
+            { title: 'Interviews and surveys', text: 'Discovered and ranked top tasks and pain points' },
+            { title: 'Task-first sitemap', text: 'Rebuilt around the top tasks to show when partners needed them' },
             {
               title: 'Tree testing',
               text: 'Store managers and shift supervisors found tasks in the new structure',
             },
-            { title: 'Iterate', text: 'Findings fed new versions of the sitemap' },
+            { title: 'Iterate', text: 'Research findings fueled the new versions of the sitemap' },
           ],
         },
         {
@@ -200,7 +200,7 @@ const caseStudy: CaseStudy = {
                 2240,
                 645,
               ),
-              caption: 'My sitemap, rebuilt around partners’ top tasks',
+              caption: 'Sitemap draft rebuilt around partners’ top tasks',
               width: 1120,
               grow: true,
             },
@@ -218,7 +218,7 @@ const caseStudy: CaseStudy = {
             {
               title: 'Put top tasks one tap from the home screen',
               paragraphs: [
-                'The home screen leads with links to the tools coffeehouse leaders use most, then the top alert with a way to see more, then stories that affect their coffeehouse. On a phone, the same tasks stack first.',
+                'The home screen leads with links to the tools coffeehouse leaders use most, then the top alerts, then stories that affect their coffeehouse. On a phone, the same tasks stack first.',
               ],
               figures: [
                 {
@@ -247,7 +247,7 @@ const caseStudy: CaseStudy = {
             {
               title: 'Replace mega menus with focused navigation and quick links',
               paragraphs: [
-                'Five top-level sections replaced the old mega menus. Each opens a short list of areas next to contextual quick links to that section’s most-used tools, so a store leader can get to Cash Management or My Daily from anywhere.',
+                'Five top-level sections replaced the old mega menus. Each opens a short list of areas next to contextual quick links to that area’s most-used tools, so a store leader can get to Cash Management or My Daily from anywhere.',
               ],
               figures: [
                 {
@@ -299,28 +299,32 @@ const caseStudy: CaseStudy = {
         },
         {
           type: 'scoreChart',
+          title: 'System Usability Scale (SUS) improvement',
           description:
-            'SUS score rose from 57, D Grade, in September 2023 to 76, B Grade, in April 2024. Industry average is 68.',
+            'SUS score rose 33%, from 57, D Grade, in September 2023 to 76, B Grade, in April 2024. Industry average is 68.',
           from: { value: 57, label: 'Sept 2023', detail: 'D Grade' },
           to: { value: 76, label: 'Apr 2024', detail: 'B Grade' },
           reference: { value: 68, label: 'Industry avg 68' },
-        },
-        {
-          type: 'stats',
-          spacing: 'large',
-          stats: [
-            { value: '+33%', label: 'SUS score' },
-            { value: '5.6 → 8.3', label: '“How much do you like Partner Hub?” out of 10' },
+          change: '(+33%)',
+          // Zoomed in: SUS scores rarely fall below 50, so 0 to 100 made the jump look small.
+          scale: { min: 50, max: 85 },
+          // Sauro-Lewis curved grading scale for SUS scores (F below 51.7, not labeled).
+          bands: [
+            { label: 'D', from: 51.7, to: 62.7 },
+            { label: 'C', from: 62.7, to: 72.6 },
+            { label: 'B', from: 72.6, to: 78.9 },
+            { label: 'A', from: 78.9, to: 100 },
           ],
         },
         {
           type: 'ratings',
           title: 'SUS question highlights, average rating out of 10',
           rows: [
-            { label: 'Easy to learn', before: 5.8, after: 7.8 },
-            { label: 'Confident using it', before: 5.6, after: 7.6 },
-            { label: 'Not cumbersome to use', before: 5.3, after: 7.5 },
-            { label: 'Consistent', before: 5.1, after: 7.2 },
+            { label: 'Likability', before: 5.6, after: 8.3 },
+            { label: 'Learnability', before: 5.8, after: 7.8 },
+            { label: 'Confidence', before: 5.6, after: 7.6 },
+            { label: 'Efficiency', before: 5.3, after: 7.5 },
+            { label: 'Consistency', before: 5.1, after: 7.2 },
           ],
           legend: { before: 'Old Partner Hub', after: 'New Partner Hub' },
         },

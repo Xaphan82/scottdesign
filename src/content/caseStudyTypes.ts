@@ -88,7 +88,8 @@ export type Block =
   /**
    * Images with an optional caption under the whole group.
    * row (default): side by side, wrapping on narrow screens. stack: one above the other.
-   * separator: a symbol between two figures, e.g. ⇄ (and ↓ when they stack on phones).
+   * separator: a symbol between two figures on wide screens (and another when they stack on phones,
+   * e.g. ↓). A list of symbols, e.g. ['→', '←'], is drawn one above the other.
    */
   | {
       type: 'figures'
@@ -96,7 +97,7 @@ export type Block =
       caption?: string
       spacing?: 'normal' | 'large'
       layout?: 'row' | 'stack'
-      separator?: { wide: string; narrow: string }
+      separator?: { wide: string | string[]; narrow: string }
     }
   /** Text on the left, one figure on the right (stacked on phones). */
   | { type: 'textWithFigure'; paragraphs: string[]; figure: Figure }
@@ -113,12 +114,20 @@ export type Block =
   /** A 0–100 scale showing a score moving from one value to another, with a reference mark. */
   | {
       type: 'scoreChart'
+      /** Mono label above the chart. */
+      title?: string
       /** What a screen reader says instead of reading the chart's pieces. */
       description: string
-      /** `detail` (e.g. the grade) follows the label after a dot; on phones it gets its own line. */
+      /** `detail` (e.g. the grade) goes on its own line below the label (e.g. the date). */
       from: { value: number; label: string; detail?: string }
       to: { value: number; label: string; detail?: string }
       reference: { value: number; label: string }
+      /** The overall change, e.g. (+33%), shown smaller beside the new score. */
+      change?: string
+      /** The part of the scale to show, e.g. 50 to 85. Leave out for the full 0 to 100. */
+      scale?: { min: number; max: number }
+      /** Shaded bands behind the line, e.g. letter grades: `label` shows from `from` up to `to`. */
+      bands?: { label: string; from: number; to: number }[]
     }
   /** Before/after bars, each rating out of 10. */
   | {

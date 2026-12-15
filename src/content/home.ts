@@ -28,7 +28,7 @@ export const howIWork = {
   items: [
     {
       title: 'Designs that ship',
-      text: "I scope with engineers from day one, so the design is buildable before it's polished.",
+      text: "I scope with engineers from day one, so the design is buildable before it’s polished.",
     },
     {
       title: 'Beyond the happy path',

@@ -7,60 +7,88 @@ type Point = { value: number; label: string; detail?: string }
 const at = (name: string, percent: number) => ({ [name]: `${percent}%` }) as CSSProperties
 
 /**
- * A 0–100 scale with a score moving from one value to another, plus a reference mark.
+ * A scale (0–100 unless `scale` says otherwise) with a score moving from one value to another,
+ * plus a reference mark. Optional: a title above it, the overall change (e.g. (+33%)) beside the
+ * new score, and shaded bands behind the line (e.g. letter grades).
  * The pieces are positioned in percent, so the chart stretches with the page.
  * Screen readers get one sentence (`description`) instead of the separate pieces.
  */
 export function ScoreChart({
+  title,
   description,
   from,
   to,
   reference,
+  change,
+  scale = { min: 0, max: 100 },
+  bands = [],
 }: {
+  title?: string
   description: string
   from: Point
   to: Point
   reference: Point
+  change?: string
+  scale?: { min: number; max: number }
+  bands?: { label: string; from: number; to: number }[]
 }) {
-  return (
-    <div className="score-chart" role="img" aria-label={description}>
-      <div className="score-chart__track" />
-      <div className="score-chart__range" style={{ ...at('--from', from.value), ...at('--to', to.value) }} />
-      <div className="score-chart__marker score-chart__marker--from" style={at('--at', from.value)} />
-      <div className="score-chart__marker score-chart__marker--to" style={at('--at', to.value)} />
-      <div className="score-chart__tick" style={at('--at', reference.value)} />
+  /** Where a score sits, as a percent of the chart's width (kept inside the chart). */
+  const pos = (value: number) => {
+    const percent = ((value - scale.min) / (scale.max - scale.min)) * 100
+    return Math.min(100, Math.max(0, percent))
+  }
 
-      <div className="score-chart__label score-chart__label--from" style={at('--at', from.value)}>
-        <p className="score-chart__value">{from.value}</p>
-        <Caption point={from} />
+  return (
+    <div className="score-chart-block">
+      {title && <p className="mono score-chart__title">{title}</p>}
+      <div className="score-chart" role="img" aria-label={description}>
+        {/* Bands go first so everything else is drawn on top of them. */}
+        {bands.map((band, i) => (
+          <div
+            key={band.label}
+            // Every other band is shaded, so neighbors are easy to tell apart.
+            className={`score-chart__band${i % 2 === 0 ? ' score-chart__band--shaded' : ''}`}
+            style={{ ...at('--from', pos(band.from)), ...at('--to', pos(band.to)) }}
+          >
+            <span className="mono score-chart__band-label">{band.label}</span>
+          </div>
+        ))}
+        <div className="score-chart__track" />
+        <div
+          className="score-chart__range"
+          style={{ ...at('--from', pos(from.value)), ...at('--to', pos(to.value)) }}
+        />
+        <div className="score-chart__marker score-chart__marker--from" style={at('--at', pos(from.value))} />
+        <div className="score-chart__marker score-chart__marker--to" style={at('--at', pos(to.value))} />
+        <div className="score-chart__tick" style={at('--at', pos(reference.value))} />
+
+        <div className="score-chart__label score-chart__label--from" style={at('--at', pos(from.value))}>
+          <p className="score-chart__value">{from.value}</p>
+          <Caption point={from} />
+        </div>
+        <div className="score-chart__label score-chart__label--to" style={at('--at', pos(to.value))}>
+          <p className="score-chart__value">
+            {to.value}
+            {change && <span className="score-chart__change">{change}</span>}
+          </p>
+          <Caption point={to} />
+        </div>
+        <p className="mono score-chart__axis score-chart__axis--reference" style={at('--at', pos(reference.value))}>
+          {reference.label}
+        </p>
+        <p className="mono score-chart__axis score-chart__axis--min">{scale.min}</p>
+        <p className="mono score-chart__axis score-chart__axis--max">{scale.max}</p>
       </div>
-      <div className="score-chart__label score-chart__label--to" style={at('--at', to.value)}>
-        <p className="score-chart__value">{to.value}</p>
-        <Caption point={to} />
-      </div>
-      <p className="mono score-chart__axis score-chart__axis--reference" style={at('--at', reference.value)}>
-        {reference.label}
-      </p>
-      <p className="mono score-chart__axis score-chart__axis--min">0</p>
-      <p className="mono score-chart__axis score-chart__axis--max">100</p>
     </div>
   )
 }
 
-/**
- * "Sept 2023 · D Grade" on one line. On phones the dot is hidden and the detail moves to a
- * second line (see Charts.css), because there isn't room beside the marker for both.
- */
+/** The date, with the detail (e.g. "D Grade") on a second line below it (see Charts.css). */
 function Caption({ point }: { point: Point }) {
   return (
     <p className="mono score-chart__caption">
       {point.label}
-      {point.detail && (
-        <>
-          <span className="score-chart__dot"> · </span>
-          <span className="score-chart__detail">{point.detail}</span>
-        </>
-      )}
+      {point.detail && <span className="score-chart__detail">{point.detail}</span>}
     </p>
   )
 }

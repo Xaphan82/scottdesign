@@ -39,7 +39,18 @@ export function BlockView({ block }: { block: Block }) {
     case 'outcome':
       return <Outcome paragraphs={block.paragraphs} stat={block.stat} spacing={block.spacing ?? 'normal'} />
     case 'scoreChart':
-      return <ScoreChart description={block.description} from={block.from} to={block.to} reference={block.reference} />
+      return (
+        <ScoreChart
+          title={block.title}
+          description={block.description}
+          from={block.from}
+          to={block.to}
+          reference={block.reference}
+          change={block.change}
+          scale={block.scale}
+          bands={block.bands}
+        />
+      )
     case 'ratings':
       return <Ratings title={block.title} rows={block.rows} legend={block.legend} />
     case 'quotes':

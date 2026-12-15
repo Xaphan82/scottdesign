@@ -50,6 +50,6 @@ export const notFound = {
 
 export const footer = {
   label: '// say hello',
-  headline: "Hiring a senior product designer? I'd like to hear about your team.",
+  headline: "Hiring a senior product designer? I’d like to hear about your team.",
   credit: 'Designed by me in Figma. Built in React and TypeScript, pairing with Claude Code.',
 } as const

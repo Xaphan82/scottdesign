@@ -1,9 +1,18 @@
-/* ---------- Score chart: a 0–100 scale ---------- */
-.score-chart {
-  position: relative;
-  height: 150px;
+/* ---------- Score chart: a score moving along a scale ---------- */
+.score-chart-block {
   max-width: 900px;
   margin-top: 56px;
+}
+
+/* Mono label above the chart, like the ratings chart's title. */
+.score-chart__title {
+  margin: 0 0 24px;
+  color: var(--text-3);
+}
+
+.score-chart {
+  position: relative;
+  height: 194px;
 }
 
 .score-chart > * {
@@ -11,21 +20,47 @@
   margin: 0;
 }
 
-/* The gray line from 0 to 100. */
+/* Shaded bands behind the line (letter grades), from --from to --to. Every other band is
+   tinted; each has a thin left edge so the boundaries stay visible between unshaded bands. */
+.score-chart__band {
+  left: var(--from);
+  width: calc(var(--to) - var(--from));
+  top: 90px;
+  height: 36px;
+  border-left: 1px solid var(--chart-line);
+}
+
+.score-chart__band--shaded {
+  background: rgba(26, 26, 26, 0.08);
+}
+
+/* The band's letter, in its lower-left corner (below the line). */
+.score-chart__band-label {
+  position: absolute;
+  left: 6px;
+  bottom: 3px;
+  font-size: 12px;
+  line-height: 1;
+  /* Darker than other chart labels so it keeps AA contrast on the shaded bands. */
+  color: var(--text-2);
+}
+
+/* The gray line across the chart. */
 .score-chart__track {
   left: 0;
   right: 0;
-  top: 70px;
+  top: 102px;
   height: 4px;
   border-radius: 2px;
-  background: var(--chart-track);
+  /* Darker than --chart-track so the line still shows on the shaded grade bands. */
+  background: var(--chart-line);
 }
 
 /* The orange stretch from the old score to the new one. */
 .score-chart__range {
   left: var(--from);
   width: calc(var(--to) - var(--from));
-  top: 70px;
+  top: 102px;
   height: 4px;
   background: var(--accent);
 }
@@ -33,7 +68,7 @@
 /* Round markers, centered on their value. */
 .score-chart__marker {
   left: var(--at);
-  top: 63px;
+  top: 95px;
   width: 18px;
   height: 18px;
   margin-left: -9px;
@@ -52,17 +87,19 @@
 /* The reference mark (industry average). */
 .score-chart__tick {
   left: var(--at);
-  top: 58px;
+  top: 90px;
   width: 2px;
   height: 28px;
   margin-left: -1px;
   background: var(--text);
 }
 
-/* The old score sits to the left of its marker, the new one to the right. */
+/* The old score's label ends at its marker (right-aligned); the new one starts at its marker
+   (left-aligned), so the two labels point toward each other. */
 .score-chart__label {
   left: var(--at);
   top: 0;
+  white-space: nowrap;
 }
 
 .score-chart__label--from {
@@ -85,13 +122,25 @@
   margin: 0;
 }
 
+/* The overall change, e.g. "76 (+33%)": smaller, beside the new score. */
+.score-chart__change {
+  margin-left: 8px;
+  font-size: 18px;
+  letter-spacing: 0;
+}
+
 .score-chart__caption {
   margin: 8px 0 0;
   color: inherit;
 }
 
+/* The grade goes on its own line, below the date. */
+.score-chart__detail {
+  display: block;
+}
+
 .score-chart__axis {
-  top: 100px;
+  top: 144px;
   color: var(--text-3);
 }
 
@@ -193,35 +242,27 @@
     font-size: 26px;
   }
 
-  /* No room beside the markers for "Apr 2024 · B Grade", so the grade gets its own line… */
-  .score-chart__dot {
-    display: none;
+  .score-chart__change {
+    margin-left: 6px;
+    font-size: 15px;
   }
 
-  .score-chart__detail {
-    display: block;
+  /* Not enough room left of the old score's marker for "Sept 2023", so its label lines up
+     with the left end of the chart instead (still above the marker). */
+  .score-chart__label--from {
+    left: 0;
+    transform: none;
+    padding-right: 0;
+    text-align: left;
   }
 
-  /* …and everything below the captions moves down one line (18px) to make room. */
-  .score-chart {
-    height: 168px;
-  }
-
-  .score-chart__track,
-  .score-chart__range {
-    top: 88px;
-  }
-
-  .score-chart__marker {
-    top: 81px;
-  }
-
-  .score-chart__tick {
-    top: 76px;
-  }
-
-  .score-chart__axis {
-    top: 118px;
+  /* Same on the right: no room beside the new score's marker for "76 (+33%)", so its label
+     lines up with the right end of the chart. */
+  .score-chart__label--to {
+    left: auto;
+    right: 0;
+    padding-left: 0;
+    text-align: right;
   }
 
   .ratings {

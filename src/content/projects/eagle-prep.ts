@@ -118,7 +118,7 @@ const caseStudy: CaseStudy = {
             },
             {
               title: 'Unclear steps cause errors',
-              text: "When steps and responsibilities weren't clear, the result was mistakes and extra training.",
+              text: "When steps and responsibilities weren’t clear, the result was mistakes and extra training.",
             },
             {
               title: 'Made to work, not to test or repair',
@@ -146,7 +146,7 @@ const caseStudy: CaseStudy = {
             {
               image: image(
                 'workflow-sticky-notes.webp',
-                "Sticky notes arranged in columns, mapping each department's steps in sequence",
+                "Sticky notes arranged in columns, mapping each department’s steps in sequence",
                 830,
                 403,
               ),
@@ -257,12 +257,12 @@ const caseStudy: CaseStudy = {
                     value: '001B638445E7',
                     state: 'error',
                     message:
-                      "This isn't a valid MAC address. Use six pairs separated by colons, for example 00:1B:63:84:45:E7.",
+                      "This isn’t a valid MAC address. Use six pairs separated by colons, for example 00:1B:63:84:45:E7.",
                   },
                   { label: 'Bluetooth MAC address', value: 'Waiting for scan…', state: 'waiting' },
                 ],
               },
-              caption: 'A bad scan says what’s wrong and how to fix it',
+              caption: 'A bad scan says what is wrong and how to fix it',
             },
             {
               title: 'Group the tools each department needs after assembly',
@@ -319,13 +319,13 @@ const caseStudy: CaseStudy = {
     },
     {
       id: 'reflection',
-      navLabel: "What I'd do today",
-      label: "// what I'd do today",
+      navLabel: "What I’d do today",
+      label: "// what I’d do today",
       title: 'Taking it further',
       blocks: [
         {
           type: 'paragraphs',
-          paragraphs: ["With what I've learned since, here's what I'd add now:"],
+          paragraphs: ["With what I’ve learned since, here’s what I’d add now:"],
         },
         {
           type: 'numberedList',
@@ -341,7 +341,7 @@ const caseStudy: CaseStudy = {
             },
             {
               title: 'A view of the whole batch',
-              text: "Assemblers build five or more at a time, so show every unit's progress side by side.",
+              text: "Assemblers build five or more at a time, so show every unit’s progress side by side.",
             },
             {
               title: 'Measure errors, not just time',
@@ -376,7 +376,7 @@ export const eaglePrep: Project = {
     problem:
       'Three departments shared a manufacturing tool with 15 unordered functions and unexplained failures.',
     whatIDid:
-      "I mapped each department's steps and designed a three-step workflow built for bar code scanners.",
+      "I mapped each department’s steps and designed a three-step workflow built for bar code scanners.",
     result: 'Assembly time dropped by 51%, and every scan error now explains how to fix it.',
     trickyPart:
       'Assemblers build five units at a time with a scanner in hand, so every extra click is multiplied.',

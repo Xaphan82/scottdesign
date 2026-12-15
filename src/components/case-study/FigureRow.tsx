@@ -10,8 +10,8 @@ type FigureRowProps = {
   eager?: boolean
   /** row (default): side by side, wrapping on narrow screens. stack: one above the other. */
   layout?: 'row' | 'stack'
-  /** A symbol between the figures: `wide` on wide screens, `narrow` on phones. */
-  separator?: { wide: string; narrow: string }
+  /** A symbol between the figures: `wide` on wide screens (a list is stacked), `narrow` on phones. */
+  separator?: { wide: string | string[]; narrow: string }
 }
 
 /**
@@ -28,7 +28,11 @@ export function FigureRow({ figures, className, eager = false, layout = 'row', s
           {separator && index > 0 && (
             // Decorative: the caption under the row says the same thing in words.
             <span className="figure-row__separator" aria-hidden="true">
-              <span className="figure-row__separator-wide">{separator.wide}</span>
+              <span className="figure-row__separator-wide">
+                {[separator.wide].flat().map((symbol) => (
+                  <span key={symbol}>{symbol}</span>
+                ))}
+              </span>
               <span className="figure-row__separator-narrow">{separator.narrow}</span>
             </span>
           )}

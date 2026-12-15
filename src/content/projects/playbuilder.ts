@@ -34,7 +34,7 @@ function before(file: string, alt: string): ImageInfo {
 const caseStudy: CaseStudy = {
   title: shared.headline,
   intro:
-    'Playbuilder is the iPad app that Starbucks store leaders use to place partners in to positions and set their routines, called a play. I led UX design for a faster way to adjust a play mid-shift: right on the coffeehouse floor map.',
+    'Playbuilder is the iPad app that Starbucks store leaders use to place partners (employees) in to positions and set their routines, called a play. I led UX design for a faster way to adjust a play mid-shift, right on the coffeehouse floor map.',
   heroFigures: [
     {
       image: ipad(
@@ -73,7 +73,7 @@ const caseStudy: CaseStudy = {
     },
     {
       lead: 'Approach.',
-      text: 'Interviews and surveys with store partners, then multiple rounds of usability testing on iPad prototypes, in coffeehouses.',
+      text: 'Interviews and surveys with store partners, then usability testing on iPad prototypes in coffeehouses.',
     },
     {
       lead: 'Result.',
@@ -94,7 +94,8 @@ const caseStudy: CaseStudy = {
         },
         {
           type: 'figures',
-          separator: { wide: '⇄', narrow: '↓' },
+          // Two arrows, one above the other: to the list and back.
+          separator: { wide: ['→', '←'], narrow: '↓' },
           figures: [
             {
               image: before('before-floor-map.webp', 'The original Playbuilder home screen: a floor map with three assigned partners'),
@@ -204,7 +205,7 @@ const caseStudy: CaseStudy = {
                 },
                 {
                   image: ipad('drag-partner.webp', 'Dragging a partner to a new position on the floor map', 'small'),
-                  caption: 'Positions show what’s open as you drag',
+                  caption: 'Positions show what is open as you drag',
                   width: 360,
                 },
               ],
