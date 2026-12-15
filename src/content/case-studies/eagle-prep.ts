@@ -28,7 +28,7 @@ export const eaglePrep: CaseStudy = {
     },
   ],
   atAGlance: [
-    { label: 'Role', value: 'Sole UX designer, research through developer handoff' },
+    { label: 'Role', value: 'UX designer and researcher from concept to handoff' },
     { label: 'Team', value: 'Product managers, engineers, software QA' },
     { label: 'Timeline', value: '6-month MVP, 2019–2020' },
     { label: 'Tools', value: 'Sketch, InVision, Adobe InDesign' },

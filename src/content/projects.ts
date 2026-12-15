@@ -79,7 +79,7 @@ export const projects: readonly Project[] = [
       statLabel: 'Yearly licensing cost removed',
       headline: 'Cut $5M a year in licensing by redesigning a core store app.',
       problem:
-        'A licensed iPad app cost about $5M a year, the cost grew with every device, and partners struggled to find anything in it.',
+        'A licensed iPad app cost about $5M a year, the cost grew with every device, and partners struggled to find what they needed quickly.',
       whatIDid:
         'I scoped a consultant’s ambitious concept down to two templates, clear categories, and search on every screen.',
       result: 'Shipped on time and on budget, before the license ran out.',
@@ -124,11 +124,11 @@ export const projects: readonly Project[] = [
       problem:
         'Every change to a play meant leaving the floor map for a long list of partners, with many repeated taps.',
       whatIDid:
-        'I led UX design for changing a play right on the floor map, with drag and drop and a tap option for accessibility.',
+        'I led UX design for changing a play on the floor map, with drag and drop and a tap option for accessibility.',
       result:
         'Deploying partners took 73% less time, and the right partners were above the fold 90% of the time.',
       trickyPart:
-        'Playcallers change plays mid-rush, so every change has to take seconds and work for partners who can’t drag.',
+        'Playcallers change plays mid-rush, so every change must be easily done in seconds.',
       cta: 'See how deploy time dropped 73%',
       quickLook: {
         role: 'Lead UX designer',
@@ -233,7 +233,7 @@ export const projects: readonly Project[] = [
         'Assemblers build five units at a time with a scanner in hand, so every extra click is multiplied.',
       cta: 'See the workflow behind 51%',
       quickLook: {
-        role: 'Sole UX designer, research through developer handoff',
+        role: 'UX designer and researcher from concept to handoff',
         teamAndTimeline: 'Product managers, engineers, software QA · 6-month MVP',
         keyDecision:
           'Make scanning the main input. Each scan is checked as it happens, and a bad scan shows the correct format instead of just failing.',

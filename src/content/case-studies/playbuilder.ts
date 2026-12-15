@@ -180,7 +180,7 @@ export const playbuilder: CaseStudy = {
           type: 'decisions',
           items: [
             {
-              title: 'Flex the recommended play right on the floor map',
+              title: 'Flex the recommended play on the floor map',
               paragraphs: [
                 'The recommended play stays the starting point. Flex Play turns the map into the workspace: partners drag straight into positions, and the map shows which positions are open and how many remain as you move them.',
               ],

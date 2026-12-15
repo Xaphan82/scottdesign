@@ -14,7 +14,7 @@ export const storeResources: CaseStudy = {
   slug: 'store-resources',
   title: 'Cut $5M a year in licensing by redesigning a core store app',
   intro:
-    "Store Resources is the iPad app partners in about 11,000 Starbucks coffeehouses. It's used to find recipes, promotions, standards and training. I designed its replacement, built in-house, to retire a costly licensed app by a fixed date and fixed some of its biggest usability problems along the way.",
+    "Store Resources is the primary reference app for Starbucks partners (employees) in about 11,000 Starbucks coffeehouses. It's used to find recipes, promotions, standards and training. I designed its replacement, built in-house, to retire a costly licensed app by a fixed date and resolve some of its biggest usability issues along the way.",
   heroFigures: [
     {
       image: ipad(
@@ -44,7 +44,7 @@ export const storeResources: CaseStudy = {
   inShort: [
     {
       lead: 'Problem.',
-      text: 'The old licensed app cost about $5M a year, climbed with every device, and partners struggled to find anything in it.',
+      text: 'The old licensed app cost about $5M a year, climbed with every device, and partners struggled to find what they needed quickly.',
     },
     {
       lead: 'Approach.',
@@ -117,9 +117,9 @@ export const storeResources: CaseStudy = {
         {
           type: 'steps',
           items: [
-            { title: 'Audit', text: 'Usage data and the old app’s structure, content and search' },
+            { title: 'Data audit', text: 'Usage data and the old app’s structure, content and search' },
+            { title: 'Concept review', text: 'Tested well, but too complex to build by the deadline' },
             { title: 'Tree test', text: 'A new navigation tested with store partners' },
-            { title: 'Agency concept', text: 'Tested well, but too complex to build by the deadline' },
             { title: 'Two templates', text: 'Rebuilt the design around what the CMS and team could ship' },
             { title: 'Prototypes in stores', text: 'Figma prototypes tested with partners in coffeehouses' },
           ],
@@ -173,7 +173,7 @@ export const storeResources: CaseStudy = {
             {
               title: 'Categories partners recognize',
               paragraphs: [
-                'Seven top-level categories, checked in the tree test, run from Beverage and Food to Training and Equipment. They live in a menu that opens from every screen, so partners can jump between areas without starting over.',
+                'Seven top-level categories, confirmed by tree testing, run from Beverage and Food to Training and Equipment. They live in a menu that opens from every screen, so partners can jump between areas without starting over.',
               ],
               figures: [
                 {
