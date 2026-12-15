@@ -29,7 +29,7 @@ function image(file: string, alt: string, width: number, height: number): ImageI
 const caseStudy: CaseStudy = {
   title: shared.headline,
   intro:
-    'I redesigned the software Digital Control uses to set up, test and configure its AIM device in manufacturing, turning a flat list of 15 functions into a three-step process with real-time scan feedback.',
+    'I redesigned the software Digital Control uses to set up, test and configure its flagship device in manufacturing, turning a flat list of 15 functions into a three-step process with real-time scan feedback.',
   narrowIntro: true,
   heroFigures: [
     {
@@ -52,18 +52,18 @@ const caseStudy: CaseStudy = {
   ],
   stats: [
     shared.mainStat,
-    { value: '15 → 3', label: 'Loose functions to guided steps' },
-    { value: '3', label: 'Departments on one workflow' },
+    { value: '15 → 3', label: 'Unordered functions to guided steps' },
+    { value: '3', label: 'Departments using one workflow' },
   ],
   statMinWidth: 200,
   inShort: [
     {
       lead: 'Problem.',
-      text: 'Three departments shared one tool with 15 unordered functions and failures that explained nothing.',
+      text: 'Three departments shared one tool with 15 unordered functions and error messages that explained little.',
     },
     {
       lead: 'Approach.',
-      text: 'Interviews and a day on the floor with each department, then a shared map of who does what, in what order.',
+      text: 'Interviews and a day on the floor with each department, then a shared map of who does what, and in what order.',
     },
     {
       lead: 'Result.',
