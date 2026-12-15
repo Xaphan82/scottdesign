@@ -9,6 +9,8 @@ export const site = {
   role: 'Senior product designer',
   email: 'contact@scottdesign.info',
   linkedInUrl: 'https://www.linkedin.com/in/scottdandersen/',
+  /** This site's code, linked from the footer. */
+  githubUrl: 'https://github.com/Xaphan82/scottdesign',
   /** Served from public/, so the path starts at the site root. */
   resumeUrl: '/Scott-Andersen-Resume.pdf',
   location: 'Seattle, WA',
@@ -36,6 +38,10 @@ export const linkText = {
   linkedIn: 'LinkedIn',
   /** What screen readers hear for the LinkedIn link. */
   linkedInLabel: 'LinkedIn (opens in a new tab)',
+  /** After the footer's credit line. */
+  github: 'See the code',
+  /** What screen readers hear for the GitHub link. */
+  githubLabel: 'See the code on GitHub (opens in a new tab)',
 } as const
 
 /** The page shown for an address that doesn't exist. */

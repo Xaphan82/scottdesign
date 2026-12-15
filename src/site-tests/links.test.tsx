@@ -17,7 +17,10 @@ import { siteFileExists } from '../test/files'
 import { renderPage, sitePaths } from '../test/renderPage'
 
 /** The only outside addresses the site links to. A new one should be added here on purpose. */
-const EXTERNAL_LINKS: string[] = [site.linkedInUrl]
+const EXTERNAL_LINKS: string[] = [site.linkedInUrl, site.githubUrl]
+
+/** New-tab links that skip the ↗ arrow on purpose: the footer's small "See the code" link. */
+const NO_ARROW_LINKS: string[] = [site.githubUrl]
 
 const BASE = 'https://scottdesign.info'
 
@@ -76,8 +79,11 @@ describe.each(sitePaths)('links on %s', (pagePath) => {
       if (link.getAttribute('target') === '_blank') {
         // A link that opens a new tab mustn't give that tab control of this one…
         expect(link.getAttribute('rel') ?? '', which).toMatch(/\bnoopener\b/)
-        // …and shows the ↗ arrow and tells screen readers it opens a new tab.
-        expect(link.querySelector('.new-tab-link__icon'), `no ↗ arrow: ${which}`).not.toBeNull()
+        // …and shows the ↗ arrow (unless it's on the list above) and tells screen readers
+        // it opens a new tab.
+        if (!NO_ARROW_LINKS.includes(href)) {
+          expect(link.querySelector('.new-tab-link__icon'), `no ↗ arrow: ${which}`).not.toBeNull()
+        }
         expect(link, which).toHaveAccessibleName(expect.stringContaining('opens in a new tab'))
       }
     }

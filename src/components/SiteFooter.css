@@ -37,6 +37,18 @@
   color: var(--text-3);
 }
 
+/* "See the code ↗" after the credit line: same gray mono text, underlined so it reads as a
+   link, orange on hover like the site's other links. */
+.site-footer__code-link {
+  color: inherit;
+  text-underline-offset: 3px;
+  white-space: nowrap;
+}
+
+.site-footer__code-link:hover {
+  color: var(--accent);
+}
+
 /* ---------- Phones ---------- */
 @media (max-width: 767px) {
   .site-footer {
