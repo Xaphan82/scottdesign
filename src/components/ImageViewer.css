@@ -62,7 +62,7 @@
   font-size: 15px;
   line-height: 1.5;
   /* Light gray: readable on the dark overlay (contrast above AA). */
-  color: #d4d4cf;
+  color: var(--overlay-text);
 }
 
 .image-viewer__title {
@@ -80,8 +80,8 @@
   right: 8px;
   display: grid;
   place-items: center;
-  width: 48px;
-  height: 48px;
+  width: var(--control-size);
+  height: var(--control-size);
   padding: 0;
   border: 0;
   border-radius: var(--radius);
@@ -91,7 +91,7 @@
 }
 
 .image-viewer__close:hover {
-  background: rgba(255, 255, 255, 0.12);
+  background: var(--overlay-hover);
 }
 
 /* A white focus ring shows up better than orange on the dark overlay. */

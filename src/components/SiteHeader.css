@@ -60,8 +60,8 @@
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    width: 48px;
-    height: 48px;
+    width: var(--control-size);
+    height: var(--control-size);
     /* Pulls the button right so the visible icon lines meet the 24px side margin. */
     margin-right: -12px;
     padding: 0;
@@ -101,7 +101,7 @@
     position: fixed;
     inset: 0;
     z-index: 9;
-    background: rgba(241, 241, 238, 0.7);
+    background: var(--scrim);
   }
 }
 

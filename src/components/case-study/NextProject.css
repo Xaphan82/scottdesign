@@ -11,7 +11,7 @@
 }
 
 .next-project__headline {
-  font-size: clamp(30px, 3.06vw, 44px);
+  font-size: var(--text-h2-compact);
   font-weight: 500;
   letter-spacing: -0.03em;
   line-height: 1.1;

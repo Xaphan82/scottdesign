@@ -67,7 +67,11 @@
   --chart-track: #e0e0db; /* empty part of a bar or scale */
   --chart-before: #8f8f89; /* "before" values in charts */
   --chart-line: #c4c4be; /* score chart line and grade band edges, visible on shaded bands */
+  --chart-band: rgba(26, 26, 26, 0.08); /* shaded grade bands in the score chart */
   --overlay: #1a1a1a; /* behind an enlarged image (same as --text) */
+  --overlay-text: #d4d4cf; /* captions on the overlay (contrast above AA) */
+  --overlay-hover: rgba(255, 255, 255, 0.12); /* close button hover on the overlay */
+  --scrim: rgba(241, 241, 238, 0.7); /* --bg at 70%: dims the page behind the phone menu */
 
   /* Type */
   --font-sans: 'Inter Tight', 'Inter Tight Fallback', system-ui, sans-serif;
@@ -75,10 +79,23 @@
   --mono-size: 13px;
   --mono-tracking: 0.02em;
 
+  /* Type scale for sizes used in more than one place. Each grows smoothly from its phone
+     size (first number) to its desktop size (last number) as the window widens. */
+  --text-h1: clamp(36px, 6vw, 76px); /* case study and 404 page titles */
+  --text-h2: clamp(32px, 3.06vw, 44px); /* home section headings */
+  --text-h2-compact: clamp(30px, 3.06vw, 44px); /* case study section headings, "Next" headline */
+  --text-h3: clamp(24px, 2.1vw, 30px); /* card headlines, About lead, decision titles */
+  --text-body: clamp(17px, 1.32vw, 19px); /* case study and 404 body copy */
+
   /* Layout */
   --content-max: 1120px; /* width of the content itself, not counting side padding */
   --gutter: 32px; /* side padding */
   --radius: 8px;
+  --radius-pill: 999px; /* fully round ends, e.g. the copy-email button */
+
+  /* Sizes */
+  --tap-target: 44px; /* smallest comfortable touch area */
+  --control-size: 48px; /* buttons and icon buttons (menu, close) */
 
   /* How far below the top of the window an in-page link lands:
      sticky header (about 65px) + 32px of breathing room. */
@@ -216,8 +233,8 @@ button {
   position: absolute;
   left: 50%;
   top: 50%;
-  width: max(100%, 44px);
-  height: max(100%, var(--tap-height, 44px));
+  width: max(100%, var(--tap-target));
+  height: max(100%, var(--tap-height, var(--tap-target)));
   transform: translate(-50%, -50%);
 }
 

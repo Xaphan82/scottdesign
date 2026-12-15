@@ -31,7 +31,7 @@
 }
 
 .score-chart__band--shaded {
-  background: rgba(26, 26, 26, 0.08);
+  background: var(--chart-band);
 }
 
 /* The band's letter, in its lower-left corner (below the line). */

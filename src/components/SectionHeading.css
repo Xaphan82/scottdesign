@@ -4,8 +4,7 @@
 }
 
 .section-heading__title {
-  /* 32px on phones growing to 44px on wide screens. */
-  font-size: clamp(32px, 3.06vw, 44px);
+  font-size: var(--text-h2);
   font-weight: 500;
   letter-spacing: -0.03em;
   line-height: 1.12;
@@ -26,7 +25,7 @@
 
 /* ---------- Case study version ---------- */
 .section-heading--case-study .section-heading__title {
-  font-size: clamp(30px, 3.06vw, 44px);
+  font-size: var(--text-h2-compact);
   margin-bottom: 32px;
   max-width: 760px;
 }

@@ -23,6 +23,6 @@
   }
 
   .contact-links__row {
-    min-height: 44px;
+    min-height: var(--tap-target);
   }
 }

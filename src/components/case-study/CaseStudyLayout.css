@@ -19,7 +19,7 @@
 }
 
 .case-intro__title {
-  font-size: clamp(36px, 6vw, 76px);
+  font-size: var(--text-h1);
   font-weight: 500;
   letter-spacing: -0.035em;
   line-height: 1.04;
@@ -132,7 +132,7 @@
 .case-summary__links li {
   display: flex;
   align-items: flex-start;
-  min-height: 44px;
+  min-height: var(--tap-target);
 }
 
 /* Nothing follows the last link, so its row doesn't need the extra height. */

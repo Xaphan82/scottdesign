@@ -7,7 +7,7 @@
   height: 32px;
   padding: 0;
   border: 1px solid var(--line);
-  border-radius: 999px;
+  border-radius: var(--radius-pill);
   background: transparent;
   color: var(--text);
   cursor: pointer;
@@ -29,7 +29,7 @@
 /* Bigger on phones so it's an easy tap target. */
 @media (max-width: 767px) {
   .copy-email {
-    width: 44px;
-    height: 44px;
+    width: var(--tap-target);
+    height: var(--tap-target);
   }
 }
