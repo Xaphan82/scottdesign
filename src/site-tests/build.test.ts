@@ -65,6 +65,10 @@ describe.each(allPageMeta.map((page) => [page.path, page] as const))('built page
   test('loads the app', () => {
     expect(htmlFor(pagePath)).toMatch(/<script type="module" crossorigin src="\/assets\/[^"]+\.js"><\/script>/)
   })
+
+  test('loads Cloudflare Web Analytics once', () => {
+    expect(htmlFor(pagePath).match(/static\.cloudflareinsights\.com\/beacon\.min\.js/g)).toHaveLength(1)
+  })
 })
 
 test('case study pages are files, not folders (a folder would redirect to an address ending in /)', () => {

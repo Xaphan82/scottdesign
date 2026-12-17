@@ -82,9 +82,37 @@ function linkPreviews(): Plugin {
   }
 }
 
+/*
+ * Cloudflare Web Analytics: counts real visitors (people whose browser runs the page), without
+ * cookies. Added only to built pages (`apply: 'build'`), so browsing the local dev server isn't
+ * counted. The token isn't a secret: it only tells Cloudflare which site the visit belongs to.
+ * Visits show in the Cloudflare dashboard under Analytics & Logs → Web Analytics.
+ */
+const WEB_ANALYTICS_TOKEN = '189e71acd1ed4e93b2105f51a23b3a25'
+
+function webAnalytics(): Plugin {
+  return {
+    name: 'web-analytics',
+    apply: 'build',
+    transformIndexHtml() {
+      return [
+        {
+          tag: 'script',
+          attrs: {
+            type: 'module',
+            src: 'https://static.cloudflareinsights.com/beacon.min.js',
+            'data-cf-beacon': JSON.stringify({ token: WEB_ANALYTICS_TOKEN }),
+          },
+          injectTo: 'body',
+        },
+      ]
+    },
+  }
+}
+
 // https://vite.dev/config/
 export default defineConfig({
-  plugins: [react(), linkPreviews()],
+  plugins: [react(), linkPreviews(), webAnalytics()],
   // Tests (npm test). They run in jsdom, a simulated browser, so pages can be drawn and clicked.
   test: {
     environment: 'jsdom',

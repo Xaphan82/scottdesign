@@ -145,4 +145,6 @@ Layout
 
 ## Not in scope
 
-No separate About page (About is a home section), no blog, no CMS, no analytics, no contact form, no dark mode.
+No separate About page (About is a home section), no blog, no CMS, no contact form, no dark mode.
+Analytics: only Cloudflare Web Analytics (cookie-free; Scott added it after launch, Dec 2026). It's injected into
+built pages by the `webAnalytics` plugin in `vite.config.ts`; add no other analytics or tracking.
